@@ -2,11 +2,11 @@ import os
 from pathlib import Path
 import unittest
 
-from backend.famidas.euro_convert import (CONCRETE_MAP, REBAR_MAP, PRESTRESS_MAP, convert)
-from backend.famidas.euro import design
-from backend.famidas.midas import build_plan
-from backend.famidas.model import build_model
-from backend.famidas.source import import_project
+from famidas.euro_convert import (CONCRETE_MAP, REBAR_MAP, PRESTRESS_MAP, convert)
+from famidas.euro import design
+from famidas.midas import build_plan
+from famidas.model import build_model
+from famidas.source import import_project
 
 
 class MaterialMappingTests(unittest.TestCase):

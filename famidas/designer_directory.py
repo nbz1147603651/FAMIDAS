@@ -221,7 +221,7 @@ def capture_directory(path):
     p.update(drawings)
     p["survey_tracks"] = survey_tracks(p["setting_out"])
     # Attach a signed-off observation only to the exact file revisions reviewed.
-    catalog_dir = Path(__file__).resolve().parents[2]/"examples"
+    catalog_dir = Path(__file__).resolve().parents[1]/"examples"
     for catalog in sorted(catalog_dir.glob("*图纸核对.json")):
         review = json.loads(catalog.read_text(encoding="utf-8"))
         refs = review.get("reviewed_files",[])

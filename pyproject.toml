@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "famidas"
+version = "0.1.0"
+description = "方案迈大师 · 桥梁计算工作台"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+
+# The workbench itself runs on the standard library alone: the HTTP server is
+# `http.server`, the store is `sqlite3` and the templates are Jinja2.
+dependencies = [
+    "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+# Only the hydrology module needs these; the structural workbench does not.
+hydro = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "shapely>=2.0",
+    "ezdxf>=1.1",
+    "pymupdf>=1.24",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+famidas-workbench = "famidas.server:main"
+
+[tool.setuptools.packages.find]
+include = ["famidas*"]
+
+[tool.setuptools.package-data]
+famidas = ["templates/*.j2", "hydro/report/templates/*.j2", "hydro/hms/templates/*", "hydro/report/*.json"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+# The package lives at the repository root, so the root is the import root.
+# Tests and the server therefore import exactly the same module objects.
+pythonpath = ["."]
+addopts = "-ra"
+filterwarnings = [
+    "error::DeprecationWarning:famidas.*",
+]

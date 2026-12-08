@@ -1,6 +1,6 @@
 """Scripts that run inside the QGIS Python runtime.
 
-The scripts are started by :mod:`backend.famidas.hydro.gis.runner` as
+The scripts are started by :mod:`famidas.hydro.gis.runner` as
 
     python-qgis.bat <script>.py <params.json>
 

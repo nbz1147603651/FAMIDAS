@@ -12,6 +12,7 @@ Rules that the rest of the module relies on:
 from __future__ import annotations
 
 import hashlib
+import importlib
 import json
 import shutil
 import sys
@@ -453,12 +454,17 @@ def load_default_stages():
 
     Each group is optional so the module can be developed and tested one runtime
     at a time; the pipeline reports what is missing instead of crashing.
+
+    The groups are imported through the package they belong to, so the result
+    is the same object graph no matter how the application was started. A
+    hardcoded module path here used to load a second, independent copy of the
+    stage classes when the workbench ran under its own package name.
     """
     stages: list[Stage] = []
     errors: dict[str, str] = {}
     for module_name in ("gis.stages", "hms.stages", "report.stages"):
         try:
-            module = __import__(f"backend.famidas.hydro.{module_name}", fromlist=["stages"])
+            module = importlib.import_module(f".{module_name}", __package__)
             stages.extend(module.stages())
         except Exception as exc:  # noqa: BLE001 - a missing group must not break the API
             errors[module_name] = f"{type(exc).__name__}: {exc}"

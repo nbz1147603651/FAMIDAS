@@ -6,7 +6,6 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "backend"))
 from famidas.euro import design
 from famidas.midas import build_plan, isolated_section_plan, MidasError, run_plan
 from famidas.midas_geometry import compare_section_props

@@ -2,11 +2,11 @@ import math
 import unittest
 from pathlib import Path
 
-from backend.famidas.euro import design
-from backend.famidas.model import build_model
-from backend.famidas.report import render_report
-from backend.famidas.source import import_project
-from backend.famidas.verification import cracked_stress, rectangular_resistance, shear_resistance
+from famidas.euro import design
+from famidas.model import build_model
+from famidas.report import render_report
+from famidas.source import import_project
+from famidas.verification import cracked_stress, rectangular_resistance, shear_resistance
 
 
 def example():

@@ -7,14 +7,14 @@ import time
 import unittest
 from pathlib import Path
 
-from backend.famidas.hydro import contracts as C
-from backend.famidas.hydro import numerics as N
-from backend.famidas.hydro.envprobe import Environment, Tool, probe
-from backend.famidas.hydro.layout import STAGES, HydroPaths, downstream_of
-from backend.famidas.hydro.pipeline import Pipeline, _implementation_digest
-from backend.famidas.hydro.processes import Stopped, run_managed, terminate_all
-from backend.famidas.hydro.stage import Stage, StageContext
-from backend.famidas.hydro.store import HydroStore
+from famidas.hydro import contracts as C
+from famidas.hydro import numerics as N
+from famidas.hydro.envprobe import Environment, Tool, probe
+from famidas.hydro.layout import STAGES, HydroPaths, downstream_of
+from famidas.hydro.pipeline import Pipeline, _implementation_digest
+from famidas.hydro.processes import Stopped, run_managed, terminate_all
+from famidas.hydro.stage import Stage, StageContext
+from famidas.hydro.store import HydroStore
 
 
 def valid_project(**overrides):

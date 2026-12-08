@@ -1,0 +1,10 @@
+refactor: 统一导入根并修复水文阶段加载
+
+- backend/famidas 移到仓库根 famidas/，消除 famidas.* 与 backend.famidas.*
+  两个导入根并存导致同一文件被加载两次的问题
+- hydro/pipeline.py 改用 importlib 相对导入加载阶段组，
+  阶段基类与实现同源，不再出现基类与实现分属两份模块对象的情况
+- 补齐 assembly/core/ingest/solver 的 __init__.py
+- 删除遮蔽 report.py 的空 report/ 目录与 hms/ 遗留空目录
+- 新增 pyproject.toml（打包元数据 + pytest 配置）与 tests/test_import_root.py，
+  锁定单一导入根这一不变量

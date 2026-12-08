@@ -2,10 +2,10 @@ import os
 from pathlib import Path
 import unittest
 
-from backend.famidas.geometry import polygon_properties, section_expression
-from backend.famidas.model import build_model
-from backend.famidas.section_export import section_at, section_dxf
-from backend.famidas.source import import_project
+from famidas.geometry import polygon_properties, section_expression
+from famidas.model import build_model
+from famidas.section_export import section_at, section_dxf
+from famidas.source import import_project
 
 
 ROOT = Path(__file__).resolve().parents[1]

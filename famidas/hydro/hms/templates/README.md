@@ -3,7 +3,7 @@
 这些文件是 **HEC-HMS 4.14 组件文件的原始片段**，用来固定 FAMIDAS 生成的
 `.hms` / `.basin` / `.met` / `.gage` / `.control` / `.run` 的语法。
 
-`backend/famidas/hydro/hms/project_writer.py` 按这些片段实现写文件函数；片段本身
+`famidas/hydro/hms/project_writer.py` 按这些片段实现写文件函数；片段本身
 不被程序读取，程序不依赖模板目录的存在——这样模板可以永远保持"原始证据"，
 而写文件逻辑仍然可以用纯函数做单元测试。
 

@@ -4,9 +4,6 @@ import sys
 import unittest
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "backend"))
-
 from famidas.assembly.bridge import add_foundation_restraints, build_bridge
 from famidas.assembly.project import discover, summarise
 from famidas.solver.bridge_loads import load_tables

@@ -17,7 +17,7 @@ from .midas import build_plan
 from .model import build_model
 from .source import import_project
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 STANDARDS = {"EUROCODE", "AASHTO", "CHINA"}
 
 

@@ -20,7 +20,7 @@ from .layout import STAGES, HydroPaths
 from .pipeline import Pipeline, load_default_stages
 from .store import HydroStore
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def default_root():

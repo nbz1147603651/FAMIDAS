@@ -14,13 +14,13 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta
 
-from backend.famidas.hydro import contracts as C
-from backend.famidas.hydro.envprobe import Environment
-from backend.famidas.hydro.layout import HydroPaths
-from backend.famidas.hydro.report import summarise, validate
-from backend.famidas.hydro.report.render import escape_latex, scan_placeholders
-from backend.famidas.hydro.report.stages import stages
-from backend.famidas.hydro.stage import StageContext
+from famidas.hydro import contracts as C
+from famidas.hydro.envprobe import Environment
+from famidas.hydro.layout import HydroPaths
+from famidas.hydro.report import summarise, validate
+from famidas.hydro.report.render import escape_latex, scan_placeholders
+from famidas.hydro.report.stages import stages
+from famidas.hydro.stage import StageContext
 
 HAS_LATEX = shutil.which("latexmk") is not None
 

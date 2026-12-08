@@ -458,7 +458,7 @@ def create_synthetic_dem(destination, runner, cells=500, pixel_size=5.0,
                          threshold_km2=0.02):
     """Write the synthetic DEM and the bridge table into ``destination``.
 
-    ``runner`` is a :class:`~backend.famidas.hydro.gis.runner.QgisRunner`; the
+    ``runner`` is a :class:`~famidas.hydro.gis.runner.QgisRunner`; the
     GeoTIFF is produced in the QGIS runtime because the backend has no GDAL.
     The bridge positions are taken from the drainage of GRASS - the same
     algorithm that the pipeline uses in S02 - so that the test case never

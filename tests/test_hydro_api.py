@@ -4,10 +4,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from backend.famidas.hydro import contracts as C
-from backend.famidas.hydro.api import HydroService, handle
-from backend.famidas.hydro.envprobe import Environment, Tool
-from backend.famidas.hydro.pipeline import Pipeline
+from famidas.hydro import contracts as C
+from famidas.hydro.api import HydroService, handle
+from famidas.hydro.envprobe import Environment, Tool
+from famidas.hydro.pipeline import Pipeline
 
 
 class FakeHandler:

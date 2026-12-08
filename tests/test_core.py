@@ -4,9 +4,6 @@ import sys
 import unittest
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "backend"))
-
 from famidas.core import section_fibre as sf
 from famidas.codes.eurocode import g1, g2
 from famidas.solver import midas_bridge as mb

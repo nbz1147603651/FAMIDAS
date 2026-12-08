@@ -3,10 +3,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from backend.famidas.latex_report import latex_escape, render_tex, render_pdf
-from backend.famidas.euro import design
-from backend.famidas.model import build_model
-from backend.famidas.source import import_project
+from famidas.latex_report import latex_escape, render_tex, render_pdf
+from famidas.euro import design
+from famidas.model import build_model
+from famidas.source import import_project
 
 ROOT = Path(__file__).resolve().parents[1]
 HAS_LATEX = shutil.which("latexmk") is not None
@@ -44,7 +44,7 @@ class LatexRenderTests(unittest.TestCase):
 
     @unittest.skipUnless(HAS_LATEX, "本机未安装 latexmk/xelatex")
     def test_demo_compiles_to_pdf(self):
-        from backend.famidas.benchmark import benchmark
+        from famidas.benchmark import benchmark
         p, m, r = demo()
         with tempfile.TemporaryDirectory() as d:
             pdf, tex = render_pdf(p, m, r, {"benchmark": benchmark(p, m, r)}, Path(d))

@@ -13,10 +13,10 @@ import unittest
 
 import numpy as np
 
-from backend.famidas.hydro.gis import synthetic
-from backend.famidas.hydro.gis import stages as G
-from backend.famidas.hydro.gis.runner import parse_help_parameters
-from backend.famidas.hydro.gis.scripts import d8path
+from famidas.hydro.gis import synthetic
+from famidas.hydro.gis import stages as G
+from famidas.hydro.gis.runner import parse_help_parameters
+from famidas.hydro.gis.scripts import d8path
 
 INTEGRATION = os.getenv("FAMIDAS_HYDRO_GIS_INTEGRATION") == "1"
 
@@ -298,12 +298,12 @@ class QgisIntegrationTests(unittest.TestCase):
     def test_pipeline_runs_s00_to_s05(self):
         import shutil
         import tempfile
-        from backend.famidas.hydro import contracts as C
-        from backend.famidas.hydro.envprobe import probe_cached
-        from backend.famidas.hydro.gis.runner import QgisRunner
-        from backend.famidas.hydro.layout import HydroPaths
-        from backend.famidas.hydro.pipeline import Pipeline
-        from backend.famidas.hydro.store import HydroStore
+        from famidas.hydro import contracts as C
+        from famidas.hydro.envprobe import probe_cached
+        from famidas.hydro.gis.runner import QgisRunner
+        from famidas.hydro.layout import HydroPaths
+        from famidas.hydro.pipeline import Pipeline
+        from famidas.hydro.store import HydroStore
 
         folder = tempfile.mkdtemp(prefix="hydro_gis_it_")
         self.addCleanup(shutil.rmtree, folder, True)

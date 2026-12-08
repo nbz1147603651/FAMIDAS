@@ -43,7 +43,7 @@ DEM 只能给出地形与几何。系统**不会**从 DEM 推断 CN、Lag、设�
 | HMS 示例 | `samples.zip` 含 castro / river_bend / tenk / tifton 四个完整示例工程（`.hms/.basin/.met/.control/.run/.gage/.dss`） | 作为 4.14 文件格式的权威参考（"锁定真实模板"） |
 | DSS 工具 | 未安装 HEC-DSSVue；`hecdss` pip 包未安装 | DSS 读写统一走 **HMS 自带 Jython 的 `hec.heclib.dss.HecDss`**，无需额外安装 |
 | LaTeX | `D:\texlive\2024`（xelatex、latexmk 在 PATH） | 报告用 latexmk -xelatex |
-| 后端 | `backend/famidas`（标准库 HTTP 服务，SQLite 工作区），POST 体上限 **32 MiB**，`allow_nan=False` | DEM 走**本机路径接入**，不上传 |
+| 后端 | `famidas`（标准库 HTTP 服务，SQLite 工作区），POST 体上限 **32 MiB**，`allow_nan=False` | DEM 走**本机路径接入**，不上传 |
 | 前端 | `frontend`（React 19 + Vite 6 + TS），`/api` 代理到 `127.0.0.1:8765` | 新增页面沿用 hash 路由与现有组件风格 |
 | 后端 Python | 3.13.2，已有 numpy / pandas / matplotlib / jinja2 / PyMuPDF / shapely；**无 GDAL/rasterio** | 栅格/矢量计算全部放进 QGIS Python；后端只做编排、校验、统计、出图与排版 |
 
@@ -83,7 +83,7 @@ DEM 只能给出地形与几何。系统**不会**从 DEM 推断 CN、Lag、设�
 - 跨进程只传**文件 + JSON/CSV 契约**，不共享内存、不共享解释器。
 - 后端不 import 任何 GIS/HMS 库；QGIS/HMS 脚本不 import 后端包（通过参数文件与输出契约通信）。
 
-### 4.2 模块划分（`backend/famidas/hydro/`）
+### 4.2 模块划分（`famidas/hydro/`）
 
 ```
 hydro/

@@ -4,9 +4,6 @@ import sys
 import unittest
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "backend"))
-
 from famidas.assembly.bridge import align_girder, build_bridge, connect_bearings, merge
 from famidas.ingest.workplane import degenerate_axis, interpolate, is_custom_plane
 from famidas.source import import_project

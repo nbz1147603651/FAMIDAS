@@ -30,9 +30,9 @@ import sys
 import time
 from pathlib import Path
 
-from backend.famidas.hydro.api import HydroService
-from backend.famidas.hydro.gis.runner import QgisRunner
-from backend.famidas.hydro.gis.synthetic import create_synthetic_dem
+from famidas.hydro.api import HydroService
+from famidas.hydro.gis.runner import QgisRunner
+from famidas.hydro.gis.synthetic import create_synthetic_dem
 
 REVIEW_NOTE = "合成 DEM 冒烟：自动确认（测试数据，不是项目结论）"
 PROJECT_ID = "e2e_synthetic"
@@ -134,7 +134,7 @@ def main(argv=None):
 
     started = time.time()
     pipeline = service.pipeline
-    from backend.famidas.hydro.layout import STAGES
+    from famidas.hydro.layout import STAGES
     if args.stop_after and args.stop_after not in STAGES:
         print(f"未知阶段：{args.stop_after}")
         return 2

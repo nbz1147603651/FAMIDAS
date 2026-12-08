@@ -12,14 +12,14 @@ import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from backend.famidas.hydro.hms import dss
-from backend.famidas.hydro.hms import launcher
-from backend.famidas.hydro.hms import project_writer as pw
-from backend.famidas.hydro.contracts import ContractError, read_csv_rows
-from backend.famidas.hydro.envprobe import Environment, find_hms_home
-from backend.famidas.hydro.hms import stages as hms_stages
-from backend.famidas.hydro.layout import RunLayout
-from backend.famidas.hydro.stage import StageContext
+from famidas.hydro.hms import dss
+from famidas.hydro.hms import launcher
+from famidas.hydro.hms import project_writer as pw
+from famidas.hydro.contracts import ContractError, read_csv_rows
+from famidas.hydro.envprobe import Environment, find_hms_home
+from famidas.hydro.hms import stages as hms_stages
+from famidas.hydro.layout import RunLayout
+from famidas.hydro.stage import StageContext
 
 HMS_HOME = find_hms_home()
 RUN_HMS = os.getenv("FAMIDAS_HMS_TESTS") == "1" and HMS_HOME is not None
