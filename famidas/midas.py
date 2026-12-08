@@ -247,7 +247,7 @@ def build_plan(project, model, design):
         db.update(load_db)
         for table in ("UNIT", "MATL", "SECT", "NODE", "ELEM", "RIGD", "ELNK", "CONS", "NSPR",
                       "STLD", "TDNT", "TDNA", "TDPL", "BODF", "BMLD", "CNLD", "ETMP", "MVCD", "LLAN",
-                      "MVHL", "MVLDeu", "LCOM-GEN"):
+                      "MVHL", "MVLDeu", "LCOM-GEN", "LCOM-CONC"):
             if db[table]:
                 method = "PUT" if table in ("UNIT", "MVCD") else "POST"
                 requests.append(_request(table, method, "/db/" + table.lower(), {"Assign": db[table]}))

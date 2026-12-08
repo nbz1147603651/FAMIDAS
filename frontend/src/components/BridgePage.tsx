@@ -27,6 +27,17 @@ export interface BearingLink {
   gap_m: number
   stiffness: number[]
   stages?: string[]
+  bearing_family?: string
+  bearing_scheme?: string
+}
+
+export interface BridgeSystem {
+  superstructure: {key: string; label: string; reasons?: string[]; analysis_model?: string; bearing_layout?: string; checks?: string[]}
+  piers: {key: string; label: string; member: string; bearing_count?: number; reasons?: string[]}[]
+  abutments: {key: string; label: string; member: string; bearing_count?: number; reasons?: string[]}[]
+  foundations: {key: string; label: string; member: string; checks?: string[]; reasons?: string[]}[]
+  gaps: string[]
+  checks: string[]
 }
 
 export interface BridgeView {
@@ -53,7 +64,9 @@ export interface BridgeView {
     rubber_thickness_m: number
     shear_modulus_kN_m2: number
     compression_modulus_kN_m2: number
+    layout?: {name?: string; family?: string; scheme?: string; stiffness?: number[]}[]
   }
+  system?: BridgeSystem
   issues: string[]
   assumptions: string[]
   blockers: string[]
@@ -181,6 +194,23 @@ function BridgeCard({bridge, onBuild, busy}: {bridge: BridgeView; onBuild: () =>
         </Card>
       </div>
 
+      {bridge.system && (
+        <Card title="结构体系识别" icon={<ShieldCheck/>} hint="按方案设计师构件体系判定">
+          <Facts rows={[
+            ['上部结构', bridge.system.superstructure?.label ?? '未识别'],
+            ['计算模型', bridge.system.superstructure?.analysis_model ?? '—'],
+            ['支座布置', bridge.system.superstructure?.bearing_layout ?? '—'],
+            ['桥墩体系', bridge.system.piers?.map(p => p.label).join('、') || '未识别'],
+            ['桥台体系', bridge.system.abutments?.map(a => a.label).join('、') || '未识别'],
+            ['基础体系', bridge.system.foundations?.map(f => f.label).join('、') || '未识别'],
+            ['应做验算', bridge.system.checks?.join('、') || '—'],
+          ]}/>
+          {bridge.system.gaps?.length > 0 && (
+            <Notice tone="warn" title="体系识别缺口" items={bridge.system.gaps}/>
+          )}
+        </Card>
+      )}
+
       <Card title="支座连接与刚度" icon={<Link2/>}
             hint={`${bridge.bearing_links.length} 个支座`}>
         {bridge.bearing ? (
@@ -201,14 +231,25 @@ function BridgeCard({bridge, onBuild, busy}: {bridge: BridgeView; onBuild: () =>
           columns={[
             {key: 'name', header: '支座', render: r => <b>{r.name}</b>},
             {key: 'seat', header: '位置', render: r => display(r.seat)},
+            {key: 'bearing_scheme', header: '体系',
+             render: r => <Chip verdict={r.bearing_scheme === '固定' ? 'info' : 'idle'}>
+               {r.bearing_scheme ?? r.bearing_family ?? '—'}
+             </Chip>},
             {key: 'i', header: '主梁节点', numeric: true},
             {key: 'j', header: '下部节点', numeric: true},
             {key: 'gap_m', header: '间距 m', numeric: true, render: r => quantity(r.gap_m)},
+            {key: 'stiffness', header: '刚度 kN/m',
+             render: r => <StiffnessRow values={r.stiffness ?? []}/>},
             {key: 'stages', header: '施工阶段',
              render: r => <span className="muted">{(r.stages ?? []).join('、') || '—'}</span>},
           ]}
           rowKey={r => String(r.id)}
           empty="未建立支座连接，上下部结构相互独立。"
+        />
+        <Notice
+          tone="info"
+          title="支座体系按位置自动布置"
+          items={['固定支座承担全部水平力，其余支座导向或伸缩；全桥同一种支座会锁死伸缩缝或缺少纵向约束。布置须与伸缩缝位置核对。']}
         />
       </Card>
 

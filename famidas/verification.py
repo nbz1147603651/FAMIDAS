@@ -5,6 +5,8 @@ from itertools import accumulate
 from math import isfinite, nextafter, pi, sqrt
 import re
 
+from .core.formula import Trace
+
 
 def _positive(value, field):
     try:
@@ -346,6 +348,162 @@ def _fibre_result(kind, label, element, station, section, material, project, sam
     return point
 
 
+def _reactions(table):
+    """The reactions of the model, grouped by node and load combination."""
+    unit = {"kn": 1, "n": 0.001, "mn": 1000}.get(str(table.get("FORCE")).lower())
+    dist = {"m": 1, "mm": 0.001, "cm": 0.01}.get(str(table.get("DIST")).lower())
+    out = defaultdict(dict)
+    if not unit or not dist:
+        return out
+    for row in rows(table):
+        node = row.get("node")
+        case = _combination(row.get("load"))
+        if node is None or not case:
+            continue
+        try:
+            out[str(node)][case] = {
+                "fx": _read(row, "fx") * unit, "fy": _read(row, "fy") * unit,
+                "fz": _read(row, "fz") * unit,
+                "mx": _read(row, "mx") * unit * dist,
+                "my": _read(row, "my") * unit * dist,
+                "mz": _read(row, "mz") * unit * dist,
+            }
+        except (ValueError, TypeError, KeyError):
+            continue
+    return out
+
+
+def _bearing_checks(project, model, tables, combinations):
+    """The serviceability checks of the bearings, EN 1337.
+
+    The reactions of the analysis drive the check: the shear strain of the
+    rubber, the rotation of the bearing, the eccentricity of the reaction and
+    the horizontal movement. A bearing whose analysis has not come back yet
+    is reported as waiting for the solution rather than as satisfied.
+    """
+    from .codes import bearings
+    reactions = _reactions(tables.get("reactions", {}))
+    ids = {c["name"] for c in combinations if c["family"] == "ULS"}
+    checks = []
+    for support in model.get("supports", []):
+        pad = support.get("pad")
+        node = support.get("node")
+        if not pad or node is None:
+            continue
+        name = support.get("name") or f"支座 {node}"
+        trace = Trace(title=f"{name} · EN 1337")
+        try:
+            area = _positive(pad["area_m2"], "支座橡胶有效面积")
+            thickness = _positive(pad["rubber_thickness_m"], "橡胶层总厚")
+            shear_modulus = float(pad.get("shear_modulus_kN_m2", 900.0))
+            compression_modulus = float(pad.get("effective_compression_modulus_kN_m2", 500000.0))
+        except (KeyError, ValueError) as exc:
+            checks.append({"item": name, "kind": "bearing", "status": "待补资料",
+                           "detail": f"支座参数不完整：{exc}"})
+            continue
+        cases = reactions.get(str(node), {})
+        governing = None
+        for case, value in cases.items():
+            if ids and case not in ids:
+                continue
+            if governing is None or abs(value["fz"]) > abs(governing[1]["fz"]):
+                governing = (case, value)
+        if governing is None:
+            checks.append({"item": name, "kind": "bearing", "status": "待求解",
+                           "detail": "尚无该支座反力，待 MIDAS 求解回传"})
+            continue
+        case, value = governing
+        family = support.get("family") or support.get("bearing_family") or "ELASTOMERIC"
+        result = bearings.bearing_check(
+            family, area, thickness, shear_modulus, compression_modulus,
+            vertical_kN=value["fz"], horizontal_kN=max(abs(value["fx"]), abs(value["fy"])),
+            moment_kNm=max(abs(value["mx"]), abs(value["my"]), abs(value["mz"])),
+            trace=trace)
+        if len(trace):
+            result["trace"] = trace.as_dict()
+        ratio = max((item["ratio"] for item in result["checks"]
+                     if item["ratio"] is not None), default=None)
+        checks.append({"item": name, "kind": "bearing", "status": result["status"],
+                       "controlling": case, "ratio": ratio,
+                       "detail": "、".join(
+                           f"{item['name']} {item['value']:.4g}/{item['limit']:.4g}"
+                           for item in result["checks"]),
+                       "checks": result["checks"],
+                       "evidence": result["evidence"].as_dict()})
+    return checks
+
+
+def _foundation_checks(project):
+    """The checks of the foundations, EN 1997-1.
+
+    The project describes every foundation it knows: a pile group with its
+    soil layers, or a spread foundation with its bearing capacity. A
+    foundation without its geotechnical data is reported as waiting for the
+    report rather than being checked against an assumed value.
+    """
+    from .codes.eurocode import foundation
+    checks = []
+    for record in project.get("foundations", []) or []:
+        name = record.get("name") or "基础"
+        trace = Trace(title=f"{name} · EN 1997-1")
+        try:
+            kind = str(record.get("type", "pile_group"))
+            if kind in ("pile_group", "pile", "piles"):
+                capacity = foundation.pile_axial_capacity(
+                    record.get("layers", []), record["diameter_m"],
+                    base_area_m2=record.get("base_area_m2"),
+                    qb_kpa=record.get("qb_kpa"),
+                    gamma_r=record.get("gamma_r", 1.4), trace=trace)
+                group = None
+                count = int(record.get("pile_count", 1))
+                if count > 1:
+                    group = foundation.pile_group_capacity(
+                        capacity["design_kN"], count, record["spacing_m"],
+                        record["diameter_m"], gamma_r=record.get("gamma_r", 1.4),
+                        trace=trace)
+                demand = abs(float(record.get("vertical_kN", 0.0)))
+                resistance = group["group_design_kN"] if group else capacity["design_kN"]
+                ratio = demand / resistance if resistance else None
+                status = ("超限" if ratio and ratio > 1 else
+                          "满足" if ratio is not None else "待补资料")
+                checks.append({"item": name, "kind": "foundation", "status": status,
+                               "demand": demand, "resistance": resistance,
+                               "ratio": ratio,
+                               "detail": f"单桩 {capacity['design_kN']:.1f} kN"
+                                         + (f"，群桩 {resistance:.1f} kN" if group else "")
+                                         + "（EN 1997-1 附录 D）",
+                               "trace": trace.as_dict(),
+                               "evidence": capacity["evidence"].as_dict()})
+                continue
+            if kind in ("spread", "footing", "cap"):
+                result = foundation.spread_bearing_capacity(
+                    record["width_m"], record["length_m"], record["embedment_m"],
+                    record["cohesion_kpa"], record["surcharge_kpa"],
+                    record["gamma_kn_m3"], record["phi_deg"],
+                    vertical_kN=record.get("vertical_kN"),
+                    moment_kNm=record.get("moment_kNm"),
+                    gamma_r=record.get("gamma_r", 1.4), trace=trace)
+                demand = abs(float(record.get("vertical_kN", 0.0)))
+                resistance = result["bearing_capacity_kN"]
+                ratio = demand / resistance if resistance else None
+                status = ("超限" if ratio and ratio > 1 else
+                          "满足" if ratio is not None else "待补资料")
+                checks.append({"item": name, "kind": "foundation", "status": status,
+                               "demand": demand, "resistance": resistance,
+                               "ratio": ratio,
+                               "detail": f"极限承载力 {result['qult_kpa']:.1f} kPa，"
+                                         f"偏心折减 {result['reduction']:.3f}",
+                               "trace": trace.as_dict(),
+                               "evidence": result["evidence"].as_dict()})
+                continue
+            checks.append({"item": name, "kind": "foundation", "status": "待补资料",
+                           "detail": f"未知的基础形式 {kind}"})
+        except (KeyError, ValueError, TypeError) as exc:
+            checks.append({"item": name, "kind": "foundation", "status": "待补资料",
+                           "detail": f"基础参数不足：{exc}"})
+    return checks
+
+
 def check_model(project, model, combinations, results):
     model = model or {}
     tables = (results or {}).get("tables", {})
@@ -437,6 +595,8 @@ def check_model(project, model, combinations, results):
             checks.extend(_service_stresses(project,section,material,station,elem["id"],spec.get("name","控制截面"),
                                             char_samples.get((elem_id, ratio), []),char_ids,char_moving))
     checks.extend(_deflections(project, model, tables.get("displacements", {}), combinations))
+    checks.extend(_bearing_checks(project, model, tables, combinations))
+    checks.extend(_foundation_checks(project))
     coverage = [
         {"item":"持久状况作用组合", "status":"已生成" if combinations else "待补资料", "detail":"STR 与三种正常使用组合，须复核国家附录、源作用的完整性和适用性。"},
         {"item":"主梁纵向抗弯", "status":"已列控制截面" if any(c.get("kind")=="flexure" for c in checks) else "待补资料", "detail":"默认核对支点、跨中及每跨各截面类型的已采样内力极值。网格间的真实极值和构造突变需复核。"},
@@ -444,7 +604,10 @@ def check_model(project, model, combinations, results):
         {"item":"交通与疲劳", "status":"待专项验算", "detail":"车道布置、移动包络、疲劳荷载模型、应力幅与累积损伤。"},
         {"item":"正常使用与耐久性", "status":"部分实现", "detail":"支持特征组合下单筋矩形开裂换算截面的混凝土及钢筋应力、项目指定的支承弦相对挠度。整体开裂刚度、徐变历程及裂缝宽度另核。"},
         {"item":"预应力与施工阶段", "status":"待核适用性", "detail":"束形、张拉顺序、锚固区、即时及长期损失、收缩徐变与施工转换。"},
-        {"item":"横向、局部与下部结构", "status":"待专项验算", "detail":"桥面板、横隔板、集中承压、支座反力与位移、墩台和基础。"},
-        {"item":"其他设计状况", "status":"待核适用性", "detail":"EQU、GEO、偶然、抗震、水文与施工期作用按项目条件补入。"},
+        {"item":"支座连接", "status":"已按反力验算" if any(c.get("kind")=="bearing" for c in checks) else "待补资料",
+         "detail":"按 EN 1337 核对橡胶支座剪切应变、支座转角、反力偏心距与水平位移；固定、导向与伸缩支座的布置须与伸缩缝位置一致。"},
+        {"item":"下部结构与基础", "status":"已按地勘验算" if any(c.get("kind")=="foundation" for c in checks) else "待补资料",
+         "detail":"按 EN 1997-1 附录 D 核对单桩竖向承载力与群桩折减，按 §7.2 核对浅基础承载力；墩柱二阶效应与承台冲切须另行给出。"},
+        {"item":"横向、局部与其他", "status":"待专项验算", "detail":"桥面板、横隔板、集中承压、横向分布与构造突变；其他设计状况按项目条件补入。"},
     ]
     return checks, coverage

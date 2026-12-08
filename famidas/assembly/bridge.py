@@ -405,8 +405,8 @@ def add_foundation_restraints(merged, girder_role="superstructure",
     return restraints
 
 
-def assign_bearing_stiffness(merged, links, bearing_type="ELASTOMERIC",
-                             area_m2=0.12, rubber_thickness_m=0.045,
+def assign_bearing_stiffness(merged, links, bearing_type=None, area_m2=0.12,
+                             rubber_thickness_m=0.045,
                              shear_modulus_kN_m2=900.0,
                              compression_modulus_kN_m2=500000.0):
     """Give every bearing link a stiffness from the bearing selection.
@@ -414,21 +414,46 @@ def assign_bearing_stiffness(merged, links, bearing_type="ELASTOMERIC",
     The bearing stiffness is the one thing that makes the difference between
     a model where the girder floats on rigid supports and a model that
     reproduces how the bridge actually behaves.
+
+    When no type is named, the layout is worked out from the position of the
+    supports: one fixed bearing takes the horizontal force, the intermediate
+    supports guide the girder and the ends let it slide. A continuous bridge
+    whose every support is fixed has no expansion joint, and a bridge whose
+    every support slides has no longitudinal restraint; both are wrong, and
+    both are common.
     """
     from ..codes.bearings import horizontal_stiffness_profile
-    profile = horizontal_stiffness_profile(
-        bearing_type, area_m2, rubber_thickness_m,
-        shear_modulus_kN_m2, compression_modulus_kN_m2)
-    stiffness = profile["stiffness"]
+    from ..systems import bearing_scheme
+    families = {}
+    if bearing_type:
+        profile = horizontal_stiffness_profile(
+            bearing_type, area_m2, rubber_thickness_m,
+            shear_modulus_kN_m2, compression_modulus_kN_m2)
+        families[profile["family"]] = profile
+    else:
+        bearing_scheme(links, merged.get("nodes", []))
+        for link in links:
+            family = link.get("bearing_family") or "GUIDED"
+            if family not in families:
+                families[family] = horizontal_stiffness_profile(
+                    family, area_m2, rubber_thickness_m,
+                    shear_modulus_kN_m2, compression_modulus_kN_m2)
     for link in links:
-        link["stiffness"] = list(stiffness)
+        profile = families.get(link.get("bearing_family")) or next(iter(families.values()))
+        link["stiffness"] = list(profile["stiffness"])
         link["bearing_family"] = profile["family"]
         link["bearing_kind"] = profile["kind"]
-    merged["bearing"] = {"family": profile["family"], "kind": profile["kind"],
-                         "stiffness": stiffness, "area_m2": area_m2,
+    default = next(iter(families.values()))
+    merged["bearing"] = {"family": default["family"], "kind": default["kind"],
+                         "stiffness": default["stiffness"], "area_m2": area_m2,
                          "rubber_thickness_m": rubber_thickness_m,
                          "shear_modulus_kN_m2": shear_modulus_kN_m2,
-                         "compression_modulus_kN_m2": compression_modulus_kN_m2}
+                         "compression_modulus_kN_m2": compression_modulus_kN_m2,
+                         "layout": [{"name": link.get("name"),
+                                     "family": link.get("bearing_family"),
+                                     "scheme": link.get("bearing_scheme"),
+                                     "stiffness": link.get("stiffness")}
+                                    for link in links]}
     return links
 
 

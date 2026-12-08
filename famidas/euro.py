@@ -4,6 +4,7 @@ from __future__ import annotations
 from itertools import combinations, product
 from math import isfinite
 
+from .codes.eurocode import actions as action_models
 from .verification import check_model
 from .project_codes import use_project_package
 
@@ -19,14 +20,11 @@ SOURCES = [
 
 # First-generation EN 1990 A2, road bridges, persistent STR set B.
 # National choices and project traffic conditions can change these values.
-# Entries are ψ0, ψ1, ψ2 and γQ, in that order.
-ACTION_FACTORS = {
-    "traffic_ts": (0.75, 0.75, 0.0, 1.35),
-    "traffic_udl": (0.40, 0.40, 0.0, 1.35),
-    "traffic_lm2": (0.0, 0.75, 0.0, 1.35),
-    "wind": (0.6, 0.2, 0.0, 1.5),
-    "temperature": (0.6, 0.6, 0.5, 1.5),
-}
+# Entries are ψ0, ψ1, ψ2 and γQ, in that order. The coefficients live in the
+# action catalogue so that the combination engine and the MIDAS publisher
+# read the same numbers; the table below is only a view of it.
+ACTION_FACTORS = {key: (model.psi0, model.psi1, model.psi2, model.gamma_q)
+                  for key, model in action_models.ACTIONS.items()}
 TRAFFIC_LM1 = {"traffic_ts", "traffic_udl", "traffic_lm1"}
 FAMILIES = {
     "ULS": "承载能力 · STR 持久/短暂",
@@ -248,6 +246,31 @@ def build_combinations(cases, profile):
     return out
 
 
+def _describe_case(case):
+    """A load case with the coefficients of its action attached.
+
+    The engineer has to see, next to the name of the case, which Eurocode
+    action it stands for, which ψ factors and which partial factor were
+    used, and how the case will be written into Civil NX.
+    """
+    if not isinstance(case, dict):
+        return case
+    described = dict(case)
+    model = action_models.action(case.get("action"))
+    if model is not None:
+        described["action_label"] = model.label
+        described["standard"] = model.standard
+        described["clause"] = model.clause
+        described["psi0"] = case.get("psi0", model.psi0)
+        described["psi1"] = case.get("psi1", model.psi1)
+        described["psi2"] = case.get("psi2", model.psi2)
+        described["gamma_q"] = case.get("gamma_q", model.gamma_q)
+        described["factor_source"] = model.source
+        described["midas_type"] = model.midas_type
+        described["moving"] = model.moving
+    return described
+
+
 def design(project, model, results=None, standard=None):
     """Return JSON-serializable input, rules, evidence and missing verifications."""
     selected = str(standard or project.get("standard") or "EUROCODE").upper()
@@ -267,6 +290,9 @@ def design(project, model, results=None, standard=None):
               "edition": edition if available else None,
               "load_cases": cases, "combinations": [], "checks": [], "coverage": [],
               "errors": [], "warnings": [], "sources": SOURCES if available else []}
+    if available:
+        output["load_cases"] = [_describe_case(case) for case in cases]
+        output["action_catalogue"] = action_models.catalogue()
     if not available:
         output["profile"] = {}
         if selected in ("AASHTO", "CHINA"):
@@ -306,7 +332,7 @@ def design(project, model, results=None, standard=None):
         output["errors"].append(str(exc))
     if not profile["national_annex"]:
         output["warnings"].append("当前使用第一代欧标公路桥示范参数。项目所在地、国家附录及参数差异待核定。")
-    if any(str(c.get("action")) == "traffic_jtg" for c in cases if isinstance(c, dict)):
+    if any(str(c.get("action")) in ("traffic_jtg", "traffic") for c in cases if isinstance(c, dict)):
         output["warnings"].append(
             "源模型的公路-I 级车辆荷载尚未转换为欧标 LM1。当前组合仅按一般变量作用处理，"
             "车道划分、轴组与均布荷载须按 EN 1991-2 重新定义后方可用于正式验算。")

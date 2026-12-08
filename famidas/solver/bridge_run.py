@@ -26,16 +26,16 @@ def combination(name, terms, key="1"):
                                                      "FACTOR": factor}
                                                     for case, analysis, factor in terms]}}})
 
-
 def result_tables(element_ids, node_ids, support_nodes, case_names):
     """The result tables a verification needs.
 
     Civil names a load case in a result request by its name followed by the
-    analysis type in brackets, so a static case is `NAME(ST)`. A bare name
-    returns an empty table.
+    analysis type in brackets, so a static case is `NAME(ST)` and a moving
+    load case is `NAME(MV)`. A bare name returns an empty table.
     """
     tables = []
-    qualified = [f"{name}(ST)" for name in case_names]
+    qualified = [f"{name}({analysis})" if analysis else f"{name}(ST)"
+                 for name, analysis in case_names]
     for key, name, kind, keys, components, parts in (
         ("beam_forces", "BeamForce", "BEAMFORCE", list(element_ids),
          ["Elem", "Load", "Part", "Axial", "Shear-y", "Shear-z", "Torsion",
@@ -65,6 +65,12 @@ def build_full_plan(bridge, design=None, extra_cases=None, combinations=None):
 
     The plan always starts with the empty document check and ends with the
     result tables, so it can be handed to the runner unchanged.
+
+    The load part of the plan follows the order Civil needs: the static load
+    cases, then the moving load code, the lanes and the moving load cases,
+    then the load combinations. The combinations are written twice: once as
+    general combinations, which the result tables read, and once as concrete
+    design combinations, which the EN 1992 check reads.
     """
     design = design or {"standard": "EUROCODE", "load_cases": [], "combinations": []}
     plan = build_bridge_plan(bridge, design)
@@ -72,6 +78,7 @@ def build_full_plan(bridge, design=None, extra_cases=None, combinations=None):
     # build_bridge_plan has already appended.
     requests = plan["requests"]
     from .bridge_loads import load_tables
+    from .midas_actions import combination_tables, moving_tables
     db, case_names, skipped = load_tables(bridge, plan["blockers"], plan["assumptions"])
     for table in ("STLD", "BODF", "BMLD", "CNLD", "ETMP", "SDSP"):
         if db.get(table):
@@ -81,25 +88,47 @@ def build_full_plan(bridge, design=None, extra_cases=None, combinations=None):
     plan["skipped_loads"] = skipped
     for name in skipped:
         plan["assumptions"].append(f"荷载未写入：{name}")
+    # The moving load part: the standard, the lanes and the cases.
+    source_cases = list(bridge.get("load_cases", []))
+    for extra in extra_cases or []:
+        source_cases.append(extra)
+    moving_db, moving_names, moving_notes = moving_tables(source_cases, bridge)
+    for table in ("MVCD", "LLAN", "MVLDeu"):
+        if moving_db.get(table):
+            requests.append(request(table, "POST", "/db/" + table.lower(),
+                                    {"Assign": moving_db[table]}))
+    plan["moving_load_cases"] = moving_names
+    for note in moving_notes:
+        plan["assumptions"].append(f"移动荷载：{note}")
     # The combinations are built from the cases that were actually written,
     # so a combination never references a load the model does not carry.
     from .combinations import build_combinations
-    by_name = {c.get("name"): c for c in bridge.get("load_cases", [])}
+    by_name = {c.get("name"): c for c in source_cases}
     classified = []
     for name in case_names:
         case = dict(by_name.get(name, {"name": name, "kind": "permanent", "action": ""}))
         case["name"] = name
         classified.append(case)
+    for name in moving_names:
+        case = dict(by_name.get(name, {"name": name, "kind": "variable", "action": ""}))
+        case["name"] = name
+        case["analysis"] = "MV"
+        classified.append(case)
     combos = combinations or build_combinations(classified)
     plan["combinations"] = combos
-    for number, spec in enumerate(combos, 1):
-        requests.append(combination(spec["name"],
-                                    [(t["case"], t.get("analysis", "ST"), t["factor"])
-                                     for t in spec["terms"]], key=number))
+    general, concrete = combination_tables(combos)
+    if general:
+        requests.append(request("LCOM-GEN", "POST", "/db/lcom-gen",
+                                {"Assign": general}))
+    if concrete:
+        requests.append(request("LCOM-CONC", "POST", "/db/lcom-conc",
+                                {"Assign": concrete}))
     requests.append(request("保存模型与工况", "POST", "/doc/save", {}))
     requests.append(request("运行 Civil 分析", "POST", "/doc/anal", {}))
     element_ids = [e["id"] for e in bridge.get("elements", [])]
     node_ids = [n["id"] for n in bridge.get("nodes", [])]
     support_nodes = [s["node"] for s in bridge.get("supports", []) if s.get("node")]
-    requests.extend(result_tables(element_ids, node_ids, support_nodes, case_names))
+    requested = [(name, "ST") for name in case_names]
+    requested.extend((name, "MV") for name in moving_names)
+    requests.extend(result_tables(element_ids, node_ids, support_nodes, requested))
     return plan

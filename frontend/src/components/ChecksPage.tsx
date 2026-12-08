@@ -21,6 +21,8 @@ const CHECK_KIND: Record<string, string> = {
   punching: '冲切',
   service_stress: '开裂应力',
   deflection: '挠度',
+  bearing: '支座',
+  foundation: '基础',
 }
 
 const KIND_LABEL = (kind: string) => CHECK_KIND[kind] ?? kind

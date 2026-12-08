@@ -116,12 +116,14 @@ Python 加载成两个不同的模块对象：阶段类的基类来自一份拷�
 | 模块 | 覆盖范围 |
 |---|---|
 | `__init__.py` | 规范登记表。`resolve(standard, edition)` 返回规范包，`describe` 返回可读名称 |
+| `eurocode/actions.py` | EN 1991 作用目录：ψ 与 γ 的唯一出处，MIDAS 荷载工况类型与车道几何 |
 | `eurocode/g1.py` | EN 1992-1-1:2004（第一代）截面验算 |
 | `eurocode/g2.py` | EN 1992-1-1:2023（第二代）截面验算：剪切、扭转、冲切 |
+| `eurocode/foundation.py` | EN 1997-1 基础：单桩承载力、群桩折减与沉降、浅基础承载力；EN 1992-1-1 柱二阶效应 |
 | `eurocode/__init__.py` | 两代欧标的注册表，`EDITIONS` 按版本号取包 |
 | `aashto/__init__.py` | AASHTO LRFD 规则包 |
 | `china/__init__.py` | JTG 3362-2018 规则包 |
-| `bearings.py` | EN 1337 支座：刚度、剪切应变、转动限值、水平位移限值 |
+| `bearings.py` | EN 1337 支座：刚度、剪切应变、转动限值、水平位移限值与服务性验算 |
 
 `g2` 是当前基线；`g1` 保留是因为它是既有计算书所依据的一代，且本地有标准
 原文可逐条核对。
@@ -141,6 +143,7 @@ Python 加载成两个不同的模块对象：阶段类的基类来自一份拷�
 | `midas.py` `midas_io.py` `midas_geometry.py` `midas_loads.py` | MIDAS API 交互：请求构造、回读、几何比对、荷载表 |
 | `designer_directory.py` `drawing_geometry.py` `bridge_doctor.py` `geometry.py` | 方案设计师工程与图纸读取 |
 | `project_codes.py` | 规范版本与出处 |
+| `systems.py` | 结构体系识别：按方案设计师构件体系判定上部结构、桥墩、桥台与基础，并给出支座布置方案 |
 | `survey.py` `section_export.py` | 放样表与截面 DXF 导出 |
 | `workspace.py` | 本地工作区：项目登记、运行记录、样例 |
 
@@ -151,7 +154,8 @@ Python 加载成两个不同的模块对象：阶段类的基类来自一份拷�
 - `ingest/`：材料解析、工作平面、方案设计师操作记录
   （`materials.py` `workplane.py` `designer_actions.py`）
 - `solver/`：荷载表、组合生成、整桥 MIDAS 请求计划
-  （`bridge_loads.py` `combinations.py` `bridge_run.py` `midas_bridge.py`）
+  （`bridge_loads.py` `combinations.py` `bridge_run.py` `midas_bridge.py`
+  `midas_actions.py`）
 
 ### 5.5 水文 `hydro/`（42 模块，11342 行）
 
@@ -245,4 +249,6 @@ python -m famidas.server --port 8765 --open
 - MIDAS 侧只有 `/pm` 端点返回 φPn–φMn 包络，没有设计结果表或 docx 端点。
 - 组合数上限 4096。
 - 移动荷载包络走 `ope` 接口，跨车位极值不同源，相对挠度不能直接比较。
-- 施工阶段、预应力损失、支座反力与下部结构验算尚未实现。
+- 施工阶段与预应力损失未实现：MIDAS 有 `STAG` / `STCT` 端点，程序尚未发布。
+- 承台、桩基与土的相互作用未建模：下部结构目前以固定边界代替，桩基承载力与沉降按 EN 1997-1 单独验算，不回写模型。
+- 支座竖向压缩应变的限值、支座型号的试验参数、车道横向分配系数仍须由项目或厂家提供。

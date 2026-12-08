@@ -338,6 +338,16 @@ EN1992 = [
         standard="EN 1992-1-1", clause="7.4 / 9.3", title="挠度验算",
         inputs={"w": "deflection_mm", "w_lim": "limit_mm"},
         output="挠度", unit="mm")),
+    register(Formula(
+        key="EN1992.second.order",
+        expression="φ = (1/200)·√(1−e)·h ;  k₀ = 1/(1 + φ/φ′ − φ²/3) ;  "
+                   "M₂ = M₀Ed + N_Ed·(1−e)·h₀/2 ;  M_Ed = k₀·M₂ + N_Ed·e₀",
+        standard="EN 1992-1-1", clause="5.8.3.3 (2)", title="二阶效应的简化计算",
+        inputs={"φ": "phi", "k₀": "k0", "M₂": "m2_kNm", "M_Ed": "med_kNm",
+                "h": "height_m", "e": "sway_ratio", "h₀": "h0_m",
+                "M₀Ed": "m0_kNm", "N_Ed": "n_kN", "e₀": "eccentricity_m"},
+        output="M_Ed", unit="kN·m",
+        note="适用于两端约束、无横向荷载的构件；框架柱须另按整体分析或二阶程序。")),
 ]
 
 # --- EN 1993 · Steel structures -------------------------------------------
@@ -361,6 +371,63 @@ EN1997 = [
         standard="EN 1997-1", clause="2.4.2.4", title="地基承载力设计值",
         inputs={"R_d": "rd", "R_k": "rk", "γ_R": "gamma_r"},
         output="R_d", unit="kN")),
+    register(Formula(
+        key="EN1997.pile.shaft",
+        expression="R_s,i = β_i · σ′_v,i · A_s,i ;  R_s = Σ R_s,i",
+        standard="EN 1997-1", clause="Annex D.3", title="单桩侧摩阻（β 法）",
+        inputs={"R_s,i": "rs_kn", "β_i": "beta", "σ′_v,i": "sigma_v_kpa",
+                "A_s,i": "shaft_area_m2"},
+        output="R_s", unit="kN",
+        note="β 法按土层给出 β 值；土层分层时逐层求和。")),
+    register(Formula(
+        key="EN1997.pile.base",
+        expression="R_p = q_b · A_p",
+        standard="EN 1997-1", clause="Annex D.4 / D.5", title="单桩端阻",
+        inputs={"R_p": "rp_kn", "q_b": "qb_kpa", "A_p": "base_area_m2"},
+        output="R_p", unit="kN",
+        note="端阻系数 q_b 取自勘察报告或按 D.4 计算。")),
+    register(Formula(
+        key="EN1997.pile.group",
+        expression="R_g,d = η · n · R_d ;  η = 1 − θ[(n−1)m + n(1−m)]",
+        standard="工程常用方法（Converse-Labarre）", clause="—",
+        title="群桩承载力折减",
+        inputs={"R_g,d": "rgd_kn", "η": "efficiency", "n": "pile_count",
+                "R_d": "rd_kn", "θ": "theta", "m": "m_ratio"},
+        output="R_g,d", unit="kN",
+        note="群桩效率为工程常用算法，非 EN 1997-1 条文；"
+             "岩层中的群桩或承台刚度不足时应另作分析。")),
+    register(Formula(
+        key="EN1997.bearing.capacity",
+        expression="q_ult = c·N_c + q′·N_q + 0,5·γ·B·N_γ ;  "
+                   "N_q = e^(π·tanφ)·tan²(45°+φ/2) ;  N_γ = 2(N_q−1)·tanφ",
+        standard="EN 1997-1", clause="7.2 / Annex F", title="地基极限承载力",
+        inputs={"q_ult": "qult_kpa", "c": "cohesion_kpa", "N_c": "nc",
+                "q′": "q_kpa", "N_q": "nq", "γ": "gamma_kn_m3", "B": "width_m",
+                "N_γ": "ngamma"},
+        output="q_ult", unit="kPa")),
+    register(Formula(
+        key="EN1997.eccentricity",
+        expression="e = M_Ed / V_Ed ;  e > B/6 时 R/V = (B − 2e)/(3B) ，否则取 1",
+        standard="EN 1997-1", clause="7.2.2", title="偏心受压的承载力折减",
+        inputs={"e": "eccentricity_m", "B": "width_m", "V_Ed": "vertical_kN",
+                "R/V": "reduction"},
+        output="偏心折减", unit="—")),
+    register(Formula(
+        key="EN1997.settlement",
+        expression="s = Σ (Δσ′/E_s)·H + s_c",
+        standard="EN 1997-1", clause="Annex H.2", title="地基沉降",
+        inputs={"s": "settlement_m", "Δσ′": "stress_increase_kpa",
+                "E_s": "es_kpa", "H": "layer_thickness_m"},
+        output="s", unit="m",
+        note="按分层计算；固结沉降与次固结另计。")),
+    register(Formula(
+        key="EN1997.pile.group.settlement",
+        expression="d_eq = 1,13·s ;  s_G = s_单桩(d_eq)",
+        standard="EN 1997-1", clause="Annex H.4", title="群桩沉降（等效桩法）",
+        inputs={"d_eq": "equivalent_diameter_m", "s": "spacing_m",
+                "s_G": "group_settlement_m"},
+        output="s_G", unit="m",
+        note="等效桩法适用于打入式摩擦桩群；需有单桩沉降计算与土层参数。")),
 ]
 
 # --- EN 1337 · Bridge bearings --------------------------------------------

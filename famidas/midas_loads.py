@@ -2,6 +2,8 @@
 
 import math
 
+from .solver.midas_actions import SERVICE_TYPES, combination
+
 
 def number(value, label):
     if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
@@ -98,7 +100,7 @@ def _lm1(case, db, elements):
 
 def load_tables(model, design, blockers):
     db = {key: {} for key in ("STLD", "BODF", "BMLD", "CNLD", "ETMP", "MVCD", "LLAN", "MVHL",
-                               "MVLDeu", "LCOM-GEN")}
+                               "MVLDeu", "LCOM-GEN", "LCOM-CONC")}
     elements = {e["id"]: e for e in model.get("elements", [])}
     cases = {}
     combinations, representatives = {}, {}
@@ -181,8 +183,18 @@ def load_tables(model, design, blockers):
                               "FACTOR": number(term["factor"], name)})
             if not terms:
                 raise ValueError("没有组合分项")
-            db["LCOM-GEN"][str(index)] = {"NAME": name, "KIND": "GEN", "ACTIVE": "ACTIVE",
-                                          "iTYPE": 0, "vCOMB": terms}
+            family = str(combo.get("family", ""))
+            active = "SERVICE" if family.startswith("SLS") else "STRENGTH"
+            service = SERVICE_TYPES.get(family, 0)
+            record = combination(name, terms, kind="GEN", active=active,
+                                 service_type=service, description=family)
+            db["LCOM-GEN"][str(index)] = record
+            # The concrete design table is what the EN 1992 check reads; the
+            # general table is what the result tables read. Both carry the
+            # same terms, so the two can never disagree.
+            db["LCOM-CONC"][str(index)] = combination(
+                name, terms, kind="CONC", active=active, service_type=service,
+                description=family)
             combinations[name] = "CB:all" if any(t["ANAL"] == "MV" for t in terms) else "CB"
         except (ValueError, KeyError, TypeError) as exc:
             blockers.append(f"组合 {name} 无法写入 MIDAS，{exc}")

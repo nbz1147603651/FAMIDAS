@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react'
 import {ArrowDownToLine,ArrowRight,BookOpen,Box,Check,Database,FileCode2,FileText,FolderOpen,Layers,Link2,ListTree,Play,Plug,UploadCloud} from 'lucide-react'
-import {api,display,labels,post,projectUrl,titles,type Benchmark,type Bundle,type Catalog,type Combo,type Connection,type Page,type Row} from './domain'
+import {api,display,labels,post,projectUrl,quantity,titles,type Benchmark,type Bundle,type Catalog,type Combo,type Connection,type Page,type Row} from './domain'
 import {Card, DataTable, Facts, Notice, Tabs, type Column} from './components/ui'
 import {ModelView} from './ModelView'
 
@@ -9,8 +9,16 @@ type ImportProps={catalog:Catalog;activate:(id:string)=>Promise<void>;busy:boole
 const flow:Page[]=['import','model','loads','report']
 const descriptions=['读取方案设计师工程、截面和构件数据','核对离散节点、支座与连接方式','检查作用分类、主导作用和组合系数','汇总内力、位移和关键部位验算']
 const LOAD_CASE_COLUMNS:Column<Row>[] = [
-  {key:'name',header:'工况'},{key:'label',header:'作用名称'},{key:'type',header:'类型'},
-  {key:'analysis',header:'分析类别'},{key:'source',header:'来源'},
+  {key:'name',header:'工况',render:r=><b>{display(r.name)}</b>},
+  {key:'action_label',header:'欧标作用',render:r=>display(r.action_label??r.action??r.label)},
+  {key:'midas_type',header:'MIDAS 类型',render:r=><span className="mono">{display(r.midas_type??'—')}</span>},
+  {key:'psi',header:'ψ0 / ψ1 / ψ2',
+   render:r=>r.psi0===undefined||r.psi0===null?'—':
+     `${quantity(r.psi0,2)} / ${quantity(r.psi1,2)} / ${quantity(r.psi2,2)}`},
+  {key:'gamma_q',header:'γQ',numeric:true,
+   render:r=>r.gamma_q===undefined||r.gamma_q===null?'—':quantity(r.gamma_q,2)},
+  {key:'analysis',header:'分析类别'},
+  {key:'factor_source',header:'系数来源',render:r=><span className="muted">{display(r.factor_source)}</span>},
 ]
 const COMBINATION_COLUMNS:Column<Combo>[] = [
   {key:'name',header:'组合',render:combo=><span className="mono">{combo.name}</span>},

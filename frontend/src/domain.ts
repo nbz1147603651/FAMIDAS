@@ -172,5 +172,8 @@ export function display(value: unknown): string {
 export function quantity(value: unknown, digits = 3): string {
   const n = typeof value === 'number' ? value : Number(value)
   if (!Number.isFinite(n)) return '—'
-  return n.toFixed(digits).replace(/\.?0+$/, '')
+  const text = n.toFixed(digits)
+  // Only a fractional part may lose its trailing zeros: 900 must not be
+  // printed as 9.
+  return text.includes('.') ? text.replace(/\.?0+$/, '') : text
 }

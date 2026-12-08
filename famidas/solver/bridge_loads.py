@@ -22,6 +22,7 @@ guessed, because a wrong load is worse than a missing one.
 from __future__ import annotations
 
 from ..core.units import finite
+from .midas_actions import static_case_type
 
 
 def _add(table, key, item):
@@ -103,7 +104,7 @@ def load_tables(bridge, blockers=None, assumptions=None):
                 value = finite(displacement.get(axis, 0.0), "沉降位移")
                 values.append({"OPT_FLAG": abs(value) > 1e-12, "DISPLACEMENT": value})
             index += 1
-            db["STLD"][str(index)] = {"NAME": name, "TYPE": "USER"}
+            db["STLD"][str(index)] = {"NAME": name, "TYPE": static_case_type(case)}
             _add(db["SDSP"], node, {"LCNAME": name, "GROUP_NAME": "", "VALUES": values})
             case_names.append(name)
             continue
@@ -113,7 +114,7 @@ def load_tables(bridge, blockers=None, assumptions=None):
                 skipped.append(f"{name} 未给出温度值，未写入")
                 continue
             index += 1
-            db["STLD"][str(index)] = {"NAME": name, "TYPE": "T"}
+            db["STLD"][str(index)] = {"NAME": name, "TYPE": static_case_type(case)}
             for element in elements:
                 _add(db["ETMP"], element["id"],
                      {"LCNAME": name, "TEMP": finite(value, "温度")})
@@ -126,7 +127,7 @@ def load_tables(bridge, blockers=None, assumptions=None):
                 skipped.append(f"{name} 的作用范围未找到单元，未写入")
                 continue
             index += 1
-            db["STLD"][str(index)] = {"NAME": name, "TYPE": "D"}
+            db["STLD"][str(index)] = {"NAME": name, "TYPE": static_case_type(case)}
             direction = case.get("direction", "GZ")
             for element in targets:
                 _add(db["BMLD"], element["id"], {

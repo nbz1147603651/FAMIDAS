@@ -127,6 +127,7 @@ class Application(ThreadingHTTPServer):
 
     def bridge_view(self):
         """The assembled bridges in the shape the workbench page reads."""
+        from .systems import as_dict as system_view
         views = []
         for entry in getattr(self, "bridges", []):
             bridge = entry["bridge"]
@@ -142,6 +143,7 @@ class Application(ThreadingHTTPServer):
                 "bearing_links": bridge["bearing_links"],
                 "alignment": bridge.get("alignment"),
                 "bearing": bridge.get("bearing"),
+                "system": system_view(bridge),
                 "issues": bridge.get("issues", []),
                 "assumptions": bridge.get("assumptions", []),
                 "blockers": bridge.get("blockers", []),
