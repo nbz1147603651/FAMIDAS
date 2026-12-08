@@ -14,6 +14,18 @@
         "BridgeView"
       ]
     },
+    "frontend/src/components/ChecksPage.tsx": {
+      "imports": [
+        "../domain",
+        "./ui",
+        "external:lucide-react",
+        "external:react"
+      ],
+      "exports": [
+        "CheckSummary",
+        "ChecksPage"
+      ]
+    },
     "frontend/src/components/Shell.tsx": {
       "imports": [
         "../domain",
@@ -129,6 +141,7 @@
       "imports": [
         "./WorkbenchPages",
         "./components/BridgePage",
+        "./components/ChecksPage",
         "./components/Shell",
         "./components/ui",
         "./domain",
@@ -175,12 +188,13 @@
   },
   "unused_exports": [
     {
-      "file": "frontend/src/components/ui.tsx",
-      "symbol": "Trace"
+      "file": "frontend/src/components/ChecksPage.tsx",
+      "symbol": "CheckSummary"
     }
   ],
   "orphan_files": [
     "frontend/src/components/BridgePage.tsx",
+    "frontend/src/components/ChecksPage.tsx",
     "frontend/src/components/Shell.tsx",
     "frontend/src/components/ui.tsx",
     "frontend/src/domain.ts",

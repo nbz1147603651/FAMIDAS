@@ -7,7 +7,7 @@
  * outstanding.
  */
 import {useMemo, useState} from 'react'
-import {AlertTriangle, Check, CircleAlert, ListTree, ShieldCheck} from 'lucide-react'
+import {AlertTriangle, CircleAlert, ListTree, ShieldCheck} from 'lucide-react'
 import {Card, Chip, DataTable, Facts, Metrics, Notice, Tabs, Trace, verdictOf,
         type Column, type TraceStep} from './ui'
 import {display, quantity, type Bundle, type Page, type Row} from '../domain'
@@ -167,12 +167,4 @@ export function ChecksPage({data, standard, go}: Base) {
       )}
     </div>
   )
-}
-
-/** The verdict summary used by the report page. */
-export function CheckSummary({checks}: {checks: Row[]}) {
-  const failed = checks.filter(c => c.status === '超限').length
-  return failed > 0
-    ? <span className="status-label">{failed} 项超限</span>
-    : <span className="status-label"><Check size={13}/> 全部满足</span>
 }

@@ -1,7 +1,0 @@
-﻿类标记 48；对象 42；桥梁表行 1；桥幅 2；构件 6
-  桥：KOH NOREA-MEKONG QUAY BRIDGE  桥幅：左幅、右幅
-  桥幅 左幅 (oid=20768)：等高通用箱梁1、薄壁桥台1、桩柱式桥台2
-  桥幅 右幅 (oid=20771)：等高通用箱梁2、薄壁桥台3、桩柱式桥台4
-  交叉验证：JSON 6 个，匹配 6，桥幅一致 6
-report -> D:\VScode_mac\FAMIDAS\_poc_work\bdn_index.json
-report -> D:\VScode_mac\FAMIDAS\_poc_work\bdn_index.md

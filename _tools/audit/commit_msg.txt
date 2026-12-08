@@ -1,22 +1,14 @@
-feat(前端): 新增真正的验算结果页并接通公式推导
+chore: 清理冗余数据与文档，并补充架构文档
 
-此前「验算结果」页直接复用「模型检查」页，后端算出的
-rules.checks 从来没有显示过；ui.tsx 里的 Trace 组件因此从未被使用。
+- 删除与 midas-help/ 逐字节重复的 方案设计师2026帮助_raw/（3,901 个文件，
+  137 MB）；两处引用改指向 midas-help/ 的同一相对路径
+- 清理 _tools/ 下的一次性探针与日志（60 个文件），保留文档中作为验证步骤
+  与证据引用的 _arc_* 系列、_verify_claims.py 及相关日志
+- prototype/ 移入 docs/prototype/，附 README 说明它是设计留档而非运行时
+- 新增 docs/architecture.md：分层规则、模块表、导入根约定、运行时脚本
+  的解释器边界、开发与验证方式、已知边界
+- 新增 docs/README.md：按用途组织的文档索引
+- 删除前端未使用的 CheckSummary 导出
 
-- 新增 components/ChecksPage.tsx：验算概览、按类别筛选的明细表、
-  逐项说明（需求/抗力/利用率/控制组合）与验算覆盖范围
-- main.tsx 的 checks 路由改指向新页面，不再重复模型检查页
-- 后端 verification._fibre_result 建立 Trace 并随检查结果返回，
-  前端逐项渲染公式、代入值、结果与条款出处
-
-同时修复公式推导链条上三个此前从未被触发过的缺陷：
-
-- core/formula.py 的 Formula.evaluate 按符号名查值，而所有调用方
-  传的是参数键（如 c_rd_c），导致 trace.add 必然抛 KeyError；
-  改为按 inputs 映射的参数键取值
-- core/formula.py 的 _format 把 30.0 打印成 "3"（对整数尾零做了
-  rstrip），计算书里的代入值会失真；改为只有小数部分才去尾零
-- codes/eurocode/g1.py 的无箍筋抗剪没有记录公式，g1.py 也缺少
-  core.formula 的导入；补齐后两代欧标都能给出推导
-
-新增 tests/test_formula_trace.py 覆盖上述三条。
+审计结果：后端 376 个公开符号全部有引用，无孤立模块；
+前端无孤立文件与未使用导出；无用 import 为 0。

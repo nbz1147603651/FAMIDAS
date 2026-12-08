@@ -106,11 +106,11 @@
 `FAMIDAS` 目录同时被另一条会话使用，其产物包括：
 
 - `FAMIDAS\帮助文本\`（方案设计师 V2026 帮助的 Markdown 导出，525 个文件）
-- `FAMIDAS\方案设计师2026帮助_raw\`（其原始解包，3,901 个文件）
+- `FAMIDAS\midas-help\`（帮助语料总目录；其中含方案设计师 2026 原始解包 3,901 个文件，另有 MIDAS 四个产品目录 CivilNX、CivilDesigner、GSD、PBIM）
 - `FAMIDAS\架构分析\`（18:21 创建）
 - `FAMIDAS\midas-api\`（midas Civil NX **API 用户手册** 的 Wolai 知识库导出，2,144 个文件，见 §8）
 
-本任务的原始解包最初落在 `FAMIDAS\_chm_raw\`，后重命名为 `FAMIDAS\midas-help\`；该目录根部还混有另一条会话的一份「方案设计师」解包副本（3,901 个文件）。**本次未删除、未移动、未修改对方的任何文件**，MIDAS 的四个产品目录位于 `midas-help\{CivilNX,CivilDesigner,GSD,PBIM}`，与对方内容互不重叠。
+本任务的原始解包最初落在 `FAMIDAS\_chm_raw\`，后重命名为 `FAMIDAS\midas-help\`。该目录根部曾混有另一条会话的一份「方案设计师」解包副本（3,901 个文件），与 MIDAS 的四个产品目录 `midas-help\{CivilNX,CivilDesigner,GSD,PBIM}` 内容不重叠。**该副本已确认为逐字节重复并清理**，MIDAS 的产品目录未删除、未移动、未修改。
 
 补充两点实测事实：
 
