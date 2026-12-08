@@ -80,7 +80,8 @@ def main() -> None:
                         results.append({"file": str(p.relative_to(ROOT)).replace("\\", "/"),
                                         "name": bound, "line": node.lineno,
                                         "from": alias.name})
-    dest = Path(__file__).with_name("unused_imports.json")
+    dest = Path(__file__).resolve().parents[2] / ".audit" / "unused_imports.json"
+    dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
     print("removable unused imports:", len(results))
     for r in results:

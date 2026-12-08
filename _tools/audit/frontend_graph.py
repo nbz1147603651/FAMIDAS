@@ -119,7 +119,8 @@ def main() -> None:
         "external_deps": sorted({t.split(":", 1)[1] for ts in edges.values() for t in ts if t.startswith("external:")}),
         "entry": entry.get("scripts", {}),
     }
-    dest = Path(__file__).with_name("frontend_graph.json")
+    dest = Path(__file__).resolve().parents[2] / ".audit" / "frontend_graph.json"
+    dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print("written:", dest)
     print("unused_exports:", len(unused), "orphan_files:", len(orphans))

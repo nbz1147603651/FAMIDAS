@@ -6,6 +6,9 @@
 
 > 本文只做分析，未修改任何源码。所有带 `实测` 标记的数值来自运行中的工作台（`http://127.0.0.1:8765`）。
 
+> **历史记录。** 本文分析的是 2026-12-06 的界面状态，所述问题（遗留 `src/style.css` 覆盖、双层样式、空目录）均已处理；
+> 当前的界面结构与组件划分见 [architecture.md](architecture.md) 与 [ui-workbench-design.md](ui-workbench-design.md)。
+
 ---
 
 ## 0. 一句话结论
@@ -153,7 +156,6 @@
 ## 9. 仍待决定
 
 - **报告语言与结构**：中文 `ctexart` 紧凑 10 节（现状）／英文 `report` 文类 11 章 + 3 附录 + 13 表（手册 B:210）。
-- `backend/famidas/hms/` 与 `backend/famidas/hms/jython/` 两个空目录无法经回收站删除（目录删除被拒），需人工清理；已确认无任何引用。
 
 ---
 

@@ -28,3 +28,6 @@ _poc_work/*.bdn
 
 # Scratch
 _probe.txt
+
+# Audit tool output
+.audit/
