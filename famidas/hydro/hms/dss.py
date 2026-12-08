@@ -91,10 +91,6 @@ def logical_key(pathname):
     return tuple(parts[name] for name in ("A", "B", "C", "E", "F"))
 
 
-def block_date(pathname):
-    return parse_pathname(pathname)["D"]
-
-
 def matches(pathname, *, a, b, c, e, f):
     """True when ``pathname`` has exactly the given parts (block date ignored)."""
     parts = parse_pathname(pathname)
@@ -126,16 +122,6 @@ def select_records(catalogue, *, a, b, c, e, f, what="记录"):
             f"{what} 匹配到多个逻辑数据集（{len(keys)} 个），必须精确匹配："
             + "、".join("/".join(key) for key in sorted(keys)))
     return sorted(found)
-
-
-def distinct_values(catalogue, part):
-    """All non-empty values of one pathname part, in catalogue order."""
-    seen = []
-    for item in catalogue:
-        value = parse_pathname(item)[part]
-        if value and value not in seen:
-            seen.append(value)
-    return seen
 
 
 def flow_output_pathname(element, run_name, *, interval, block="", a=""):

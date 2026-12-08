@@ -108,10 +108,6 @@ def scs_cumulative_excess_mm(cumulative_rain_mm, cn, ia_mm=None):
     return result
 
 
-def incremental_from_cumulative(values):
-    return [values[0]] + [values[i] - values[i - 1] for i in range(1, len(values))]
-
-
 def cumulative_from_incremental(values):
     total, out = 0.0, []
     for value in values:
@@ -147,9 +143,3 @@ def tail_ratio(values, peak=None):
     return numbers[-1] / top
 
 
-def time_of_peak_min(values, dt_min, start_index=0):
-    """Elapsed minutes of the peak, counted from the first sample."""
-    if not values:
-        return None
-    numbers = [float(v) for v in values]
-    return (start_index + numbers.index(max(numbers))) * dt_min

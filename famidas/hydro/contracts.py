@@ -427,16 +427,6 @@ def validate_parameters(rows, require_hms_inputs=False):
 # ---------------------------------------------------------------------- scenarios
 
 
-def normalise_scenarios(rows):
-    out = []
-    for row in rows:
-        item = {k: row.get(k) for k in SCENARIO_FIELDS}
-        item["scenario_id"] = str(item.get("scenario_id") or "").strip()
-        item["evidence_status"] = str(item.get("evidence_status") or "").strip() or "not_run"
-        out.append(item)
-    return out
-
-
 def validate_scenarios(rows):
     errors: list[str] = []
     if not rows:
@@ -582,5 +572,3 @@ def worst_status(checks: Iterable[Check]):
     return worst
 
 
-def checks_from_dicts(items: Sequence[dict]):
-    return [Check(item["id"], item["status"], item.get("detail", "")) for item in items]

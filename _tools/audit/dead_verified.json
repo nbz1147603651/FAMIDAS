@@ -1,0 +1,224 @@
+[
+  {
+    "file": "backend/famidas/section_checks.py",
+    "symbol": "punching_check",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/bearings.py",
+    "symbol": "shear_strain",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/bearings.py",
+    "symbol": "rotation_limit",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/bearings.py",
+    "symbol": "horizontal_displacement_limit",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/bearings.py",
+    "symbol": "bearing_reactions",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/core/formula.py",
+    "symbol": "by_standard",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/core/section_fibre.py",
+    "symbol": "TendonLayer",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/core/units.py",
+    "symbol": "millimetres_to_m",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/core/units.py",
+    "symbol": "to_length",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/core/units.py",
+    "symbol": "to_force",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/contracts.py",
+    "symbol": "normalise_scenarios",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/contracts.py",
+    "symbol": "checks_from_dicts",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/layout.py",
+    "symbol": "upstream_of",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/numerics.py",
+    "symbol": "incremental_from_cumulative",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/numerics.py",
+    "symbol": "time_of_peak_min",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/processes.py",
+    "symbol": "live_count",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/ingest/materials.py",
+    "symbol": "resolve_all",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/ingest/workplane.py",
+    "symbol": "to_global",
+    "own": 1,
+    "external_refs": [
+      [
+        "_tools/v4_frame_check.py",
+        6
+      ]
+    ],
+    "verdict": "REFERENCED ELSEWHERE"
+  },
+  {
+    "file": "backend/famidas/solver/bridge_run.py",
+    "symbol": "self_weight_case",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/solver/bridge_run.py",
+    "symbol": "uniform_beam_load",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/solver/midas_bridge.py",
+    "symbol": "pm_request",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/hms/dss.py",
+    "symbol": "block_date",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/hydro/hms/dss.py",
+    "symbol": "distinct_values",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/aashto/__init__.py",
+    "symbol": "dynamic_load_allowance",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/aashto/__init__.py",
+    "symbol": "multiple_presence",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/china/__init__.py",
+    "symbol": "design_yield_strength",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/eurocode/g1.py",
+    "symbol": "stress_block",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/eurocode/g2.py",
+    "symbol": "tensile_strength",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/eurocode/g2.py",
+    "symbol": "aggregate_size_parameter",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/eurocode/g2.py",
+    "symbol": "torsion_resistance",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  },
+  {
+    "file": "backend/famidas/codes/eurocode/g2.py",
+    "symbol": "punching_eccentricity_factor",
+    "own": 1,
+    "external_refs": [],
+    "verdict": "UNREFERENCED EVERYWHERE"
+  }
+]

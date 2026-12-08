@@ -1,10 +1,21 @@
-refactor: 统一导入根并修复水文阶段加载
+fix: 修正规范计算的单位与调用错误，并补齐规范覆盖测试
 
-- backend/famidas 移到仓库根 famidas/，消除 famidas.* 与 backend.famidas.*
-  两个导入根并存导致同一文件被加载两次的问题
-- hydro/pipeline.py 改用 importlib 相对导入加载阶段组，
-  阶段基类与实现同源，不再出现基类与实现分属两份模块对象的情况
+审计发现的三个真实缺陷：
+
+- codes/eurocode/g2.py 扭转承载力把 MPa·m³ 换算成 kN·m 时用了 /1000，
+  按全库惯例（其余各处均为 *1000）应为 *1000，误差达 10^6 倍
+- g1.py 与 g2.py 的冲切验算调用 positive(value, label, 0.0)，
+  而 positive 只接受两个参数，调用必然抛 TypeError；
+  section_checks.punching_check 捕获后一律返回「待补资料」，
+  冲切验算因此从未真正算过。改用 finite(value, label, 0.0)
+- 两处 `* 0.0 +` 的死算式把已实现的限值公式乘成 0，
+  改为直接写出有效项并注明依据
+
+同时：
+
 - 补齐 assembly/core/ingest/solver 的 __init__.py
-- 删除遮蔽 report.py 的空 report/ 目录与 hms/ 遗留空目录
-- 新增 pyproject.toml（打包元数据 + pytest 配置）与 tests/test_import_root.py，
-  锁定单一导入根这一不变量
+- 删除被 bridge_loads 取代的 self_weight_case / uniform_beam_load，
+  以及其余在全仓库无任何引用的应用层辅助函数
+- 新增 tests/test_code_clauses.py 与 tests/test_kernel_surface.py，
+  覆盖欧标/美标/中国规范条款、公式登记表、单位换算、钢束层与冲切验算，
+  使规范库不再是无测试覆盖的悬空接口

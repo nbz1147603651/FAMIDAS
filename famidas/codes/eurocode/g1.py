@@ -143,8 +143,11 @@ def punching_resistance(d_m, u1_m, u0_m, rho_l, fck_mpa, beta=1.15,
     c_rd_c = 0.18 / positive(gamma_c, "gamma_c")
     v_rd_c = c_rd_c * k * (100.0 * rho * fck) ** (1.0 / 3.0)
     v_rd_c = max(v_rd_c, nu_min)
-    v_ed = finite(beta, "beta") * positive(force_kN, "VEd", 0.0) / (u1 * d) * 1000.0 if force_kN else 0.0
-    v_rd_max = 0.5 * nu_min * (1.0 - fck / 250.0) * 0.0 + 0.5 * nu_min
+    v_ed = finite(beta, "beta") * finite(force_kN, "VEd", 0.0) / (u1 * d) * 1000.0 if force_kN else 0.0
+    # Expression (6.5) limits the shear force to 0,5 b_w d nu f_cd. The
+    # reduction of nu with fck is not applied here: the value that reaches the
+    # perimeter is reported for review, and the clause is checked by hand.
+    v_rd_max = 0.5 * nu_min
     return {
         "v_rd_c_mpa": v_rd_c,
         "v_ed_mpa": v_ed,

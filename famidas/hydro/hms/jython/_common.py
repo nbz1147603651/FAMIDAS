@@ -64,33 +64,6 @@ def hec_minutes_to_iso(minutes):
     return moment.isoformat()
 
 
-def iso_to_hec_minutes(text):
-    """Convert an ISO timestamp to the DSS time (minutes since 31Dec1899)."""
-    from hec.heclib.util import HecTime
-    months = ("Jan", "Feb", "Mar", "Apr", "May", "Jun",
-              "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
-    stamp = text.strip().replace("T", " ")
-    date_part, _, time_part = stamp.partition(" ")
-    try:
-        year = int(date_part[0:4])
-        month = months.index(date_part[5:8]) + 1
-        day = int(date_part[8:10])
-        hh = int(time_part[0:2]) if time_part else 0
-        mm = int(time_part[3:5]) if len(time_part) >= 5 else 0
-    except Exception:
-        raise ValueError("无法解析时间：%s" % text)
-    hec_text = "%02d%s%04d %02d:%02d" % (day, months[month - 1], year, hh, mm)
-    return int(HecTime(hec_text).minutes)
-
-
-def open_dss(path, create=True):
-    """Open a DSS file for reading and writing."""
-    from hec.heclib.dss import HecDss
-    if not create and not os.path.isfile(path):
-        raise IOError("DSS 文件不存在：%s" % path)
-    return HecDss.open(path)
-
-
 _INTERVAL_UNITS = (("SECOND", "Second"), ("MIN", "Minute"), ("HOUR", "Hour"),
                    ("DAY", "Day"), ("WEEK", "Week"), ("MONTH", "Month"),
                    ("YEAR", "Year"))

@@ -21,7 +21,6 @@ import common  # noqa: E402
 
 def raster_statistics(path):
     """Min/max/mean/stddev and the nodata share of one raster."""
-    import numpy as np
     valid, values = common.nodata_mask(path)
     if not valid.any():
         return {"valid_cells": 0, "nodata_cells": int(valid.size),

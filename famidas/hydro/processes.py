@@ -26,12 +26,6 @@ class Stopped(RuntimeError):
     """A child process was terminated because the run was stopped."""
 
 
-def live_count() -> int:
-    """Number of registered child processes that are still running."""
-    with _LOCK:
-        return sum(1 for proc in _LIVE if proc.poll() is None)
-
-
 def _kill_tree(proc: subprocess.Popen) -> None:
     if proc.poll() is not None:
         return

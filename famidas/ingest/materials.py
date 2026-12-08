@@ -86,6 +86,3 @@ def resolve(material):
     return resolved
 
 
-def resolve_all(materials):
-    """Resolve every material record in a list."""
-    return [resolve(material) for material in materials or []]

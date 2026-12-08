@@ -41,10 +41,6 @@ def downstream_of(name):
     return list(STAGES[stage_index(name):])
 
 
-def upstream_of(name):
-    return list(STAGES[:stage_index(name)])
-
-
 class RunLayout:
     """Paths of one run. Nothing here creates directories implicitly."""
 

@@ -3,7 +3,6 @@
 from bisect import bisect_right
 from itertools import pairwise
 from pathlib import Path
-import math
 
 from .geometry import number, polygon_properties, section_expression
 from .ingest.designer_actions import read_operation, read_stage_actions

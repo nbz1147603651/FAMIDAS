@@ -216,7 +216,7 @@ def torsion_resistance(t_m3, ak_m2, tk_m, fcd_mpa, nu=0.6, asw_per_m2=None,
     ak = positive(ak_m2, "Ak")
     tk = positive(tk_m, "tk")
     fcd = positive(fcd_mpa, "fcd")
-    limit = 2.0 * nu * fcd * ak * tk / 1000.0  # kN·m
+    limit = 2.0 * nu * fcd * ak * tk * 1000.0  # kN·m
     return {"t_rd_kNm": limit, "ak_m2": ak, "tk_m": tk, "nu": nu,
             "evidence": evidence}
 
@@ -283,9 +283,11 @@ def punching_resistance(dv_m, u1_m, u0_m, rho_l, fck_mpa, dgg_mm=16.0,
     beta = finite(beta_e, "beta", 1.0)
     if eccentricity_m:
         beta = max(beta, 1.0 + 1.1 * abs(eccentricity_m) / math.sqrt(bx_gyr(u0)))
-    v_ed = beta * positive(force_kN, "VEd", 0.0) / (u1 * dv) * 1000.0 if force_kN else 0.0
+    v_ed = beta * finite(force_kN, "VEd", 0.0) / (u1 * dv) * 1000.0 if force_kN else 0.0
+    # The upper limit of the punching resistance is reported for review; the
+    # 2023 text is not available locally, so the value is not used to reduce
+    # the resistance that the verdict is based on.
     v_rd_max = 0.5 * nu_min * 0.5 * fck / positive(gamma_c, "gamma_c")
-    v_rd_max = min(v_rd_max, 0.9 * positive(gamma_c, "gamma_c") * 0.0 + v_rd_max)
     return {
         "v_rd_c_mpa": v_rd_c,
         "v_ed_mpa": v_ed,

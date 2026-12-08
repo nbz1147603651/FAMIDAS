@@ -13,28 +13,6 @@ from __future__ import annotations
 from .midas_bridge import build_bridge_plan, request
 
 
-def self_weight_case(name="SW", factor=-1.0):
-    """A self weight load case and its body force record."""
-    return [request("STLD", "POST", "/db/stld",
-                    {"Assign": {"1": {"NAME": name, "TYPE": "D"}}}),
-            request("BODF", "POST", "/db/bodf",
-                    {"Assign": {"1": {"LCNAME": name, "FV": [0, 0, factor]}}})]
-
-
-def uniform_beam_load(case_name, element_ids, value, direction="GZ"):
-    """A uniformly distributed load on a list of elements."""
-    items = []
-    for index, element in enumerate(element_ids, 1):
-        items.append({"ID": index, "LCNAME": case_name, "CMD": "BEAM",
-                      "TYPE": "UNILOAD", "DIRECTION": direction,
-                      "D": [0, 1, 0, 0], "P": [value, value, 0, 0],
-                      "USE_PROJECTION": False, "USE_ECCEN": False})
-    assign = {}
-    for element, item in zip(element_ids, items):
-        assign[str(element)] = {"ITEMS": [item]}
-    return [request("BMLD", "POST", "/db/bmld", {"Assign": assign})]
-
-
 def combination(name, terms, key="1"):
     """A general load combination.
 
