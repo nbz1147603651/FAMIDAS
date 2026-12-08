@@ -408,7 +408,8 @@ def add_foundation_restraints(merged, girder_role="superstructure",
 def assign_bearing_stiffness(merged, links, bearing_type=None, area_m2=0.12,
                              rubber_thickness_m=0.045,
                              shear_modulus_kN_m2=900.0,
-                             compression_modulus_kN_m2=500000.0):
+                             compression_modulus_kN_m2=500000.0,
+                             scheme=None, fixed_at=None):
     """Give every bearing link a stiffness from the bearing selection.
 
     The bearing stiffness is the one thing that makes the difference between
@@ -421,6 +422,10 @@ def assign_bearing_stiffness(merged, links, bearing_type=None, area_m2=0.12,
     whose every support is fixed has no expansion joint, and a bridge whose
     every support slides has no longitudinal restraint; both are wrong, and
     both are common.
+
+    `scheme` names the family of a support explicitly, keyed by the name of
+    the bearing, and `fixed_at` names the support that takes the fixed
+    bearing. Both are the engineer's override of the automatic layout.
     """
     from ..codes.bearings import horizontal_stiffness_profile
     from ..systems import bearing_scheme
@@ -431,7 +436,12 @@ def assign_bearing_stiffness(merged, links, bearing_type=None, area_m2=0.12,
             shear_modulus_kN_m2, compression_modulus_kN_m2)
         families[profile["family"]] = profile
     else:
-        bearing_scheme(links, merged.get("nodes", []))
+        bearing_scheme(links, merged.get("nodes", []), fixed_at=fixed_at)
+        if scheme:
+            for link in links:
+                named = scheme.get(link.get("name"))
+                if named:
+                    link["bearing_family"] = str(named).strip().upper()
         for link in links:
             family = link.get("bearing_family") or "GUIDED"
             if family not in families:
@@ -461,7 +471,9 @@ def build_bridge(girder, substructures, bearing=None):
     """Assemble a bridge from the girder and the substructure exports.
 
     `bearing` carries the bearing selection; when it is omitted the default
-    elastomeric bearing is used and reported as an assumption.
+    elastomeric bearing is used and reported as an assumption. The engineer
+    may name one family for every bearing, or override the automatic layout
+    support by support with `scheme` and `fixed_at`.
     """
     members = [{"name": girder.get("submodels", [{}])[0].get("name", "主梁"),
                 "role": "superstructure", "project": girder,
@@ -483,7 +495,7 @@ def build_bridge(girder, substructures, bearing=None):
     if alignment:
         merged["alignment"] = alignment
     link_result = connect_bearings(merged)
-    bearing = bearing or {}
+    bearing = dict(bearing or {})
     assign_bearing_stiffness(merged, link_result["links"], **bearing)
     merged["bearing_links"] = link_result["links"]
     merged["issues"] = list(dict.fromkeys([*merged["issues"], *link_result["issues"]]))

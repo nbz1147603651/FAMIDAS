@@ -203,7 +203,9 @@ def _moment_figure(stations):
 
 
 def _checks(design):
-    checks = design["checks"]
+    # The bearings and the foundations have their own chapter, so they are
+    # not repeated in the table of the section checks.
+    checks = [c for c in design["checks"] if c.get("kind") not in ("bearing", "foundation")]
     if not checks:
         return "<p>本规则包或当前源模型尚无可计算的关键截面。</p>"
     html = ("<p>截面抗力和 MIDAS 作用效应分别列示。每条判定仅适用于表中指定的截面、分量和组合。"
@@ -229,6 +231,44 @@ def _checks(design):
                  "VRd,max = bw z ν₁ fcd / (cotθ + tanθ)。取两者较小值。</p>")
         html += table(["部位", "cotθ", "VRd,s / VRd,max（kN）", "依据"], (
             (p["item"], r["cot_theta"], (r["vrds_kN"], r["vrdmax_kN"]), r["source"]) for p,r in shears))
+    return html
+
+
+def _bearings_and_foundations(design):
+    """The bearing and the foundation checks of the calculation book.
+
+    The bearings are checked against EN 1337 with the reactions of the
+    analysis; the foundations against EN 1997-1 with the parameters of the
+    geotechnical report. Both carry the number that decides the verdict, so
+    they are printed in full rather than summarised.
+    """
+    checks = design.get("checks", [])
+    bearings = [c for c in checks if c.get("kind") == "bearing"]
+    foundations = [c for c in checks if c.get("kind") == "foundation"]
+    if not bearings and not foundations:
+        return ("<p>本次没有支座与基础的验算记录。支座验算需要 MIDAS 的支座反力与位移，"
+                "基础验算需要地勘报告的土层参数；两者缺失时程序报「待补资料」而不作判定。</p>")
+    html = ""
+    if bearings:
+        html += ("<h3>支座连接（EN 1337）</h3>"
+                 "<p>剪切应变 γ = τ/G ≤ 0,7（EN 1337-3 5.2.3）；转动限值按支座类型取用；"
+                 "反力偏心距须留在支座底面中间三分之一内；滑动支座须能跟随设计位移。"
+                 "竖向压缩应变在项目给出限值后核对。</p>")
+        html += table(["支座", "控制组合", "状态", "利用率"], (
+            (c["item"], c.get("controlling"), c.get("status"), c.get("ratio"))
+            for c in bearings))
+        rows = [(c["item"], item["name"], item["value"], item["limit"],
+                 item["ratio"], item["status"], item.get("unit"))
+                for c in bearings for item in c.get("checks", [])]
+        html += table(["支座", "核查项", "计算值", "限值", "利用率", "状态", "单位"], rows)
+    if foundations:
+        html += ("<h3>基础（EN 1997-1）</h3>"
+                 "<p>单桩竖向承载力按附录 D 的 β 法逐层求和，端阻取勘察报告的 q_b；"
+                 "设计值 R_d = R_k/γ_R。群桩按工程常用的效率系数折减；"
+                 "沉降按附录 H.4 等效桩法。浅基础按 §7.2 的承载力表达式并计入偏心折减。</p>")
+        html += table(["基础", "需求（kN）", "抗力（kN）", "利用率", "状态", "说明"], (
+            (c["item"], c.get("demand"), c.get("resistance"), c.get("ratio"),
+             c.get("status"), c.get("detail")) for c in foundations))
     return html
 
 
@@ -278,6 +318,7 @@ def render_report(project, model, design, results=None):
         ("solver", "MIDAS 分析结果与图件", _results(results)),
         ("reference", "独立纵梁对算", _benchmark(results.get("benchmark"))),
         ("checks", "关键部位验算", _checks(design)),
+        ("bearings", "支座连接与基础验算", _bearings_and_foundations(design)),
         ("coverage", "验算覆盖与结论", conclusion),
         ("sources", "依据与参考算例", sources),
     ]

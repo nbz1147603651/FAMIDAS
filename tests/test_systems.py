@@ -93,6 +93,28 @@ class BearingLayoutTests(unittest.TestCase):
         self.assertIn("导向", schemes)
         self.assertIn("伸缩", schemes)
 
+    def test_the_engineer_can_override_one_support(self):
+        from famidas.assembly.bridge import assign_bearing_stiffness
+        nodes, links = self._links(3)
+        merged = {"nodes": nodes}
+        assign_bearing_stiffness(merged, links,
+                                 scheme={"支座 1": "POT"},
+                                 fixed_at="支座 3")
+        families = {link["name"]: link["bearing_family"] for link in links}
+        # The named support slides, the named one is fixed and the third
+        # follows the automatic rule.
+        self.assertEqual("POT", families["支座 1"])
+        self.assertEqual("FIXED", families["支座 3"])
+        self.assertNotEqual("FIXED", families["支座 2"])
+
+    def test_one_family_for_every_bearing_is_still_possible(self):
+        from famidas.assembly.bridge import assign_bearing_stiffness
+        nodes, links = self._links(3)
+        merged = {"nodes": nodes}
+        assign_bearing_stiffness(merged, links, bearing_type="ELASTOMERIC")
+        families = {link["bearing_family"] for link in links}
+        self.assertEqual({"ELASTOMERIC"}, families)
+
 
 if __name__ == "__main__":
     unittest.main()

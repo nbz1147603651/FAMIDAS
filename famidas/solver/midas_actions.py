@@ -26,8 +26,6 @@ field names and the difference is recorded in the notes of the plan.
 """
 from __future__ import annotations
 
-import math
-
 from ..codes.eurocode import actions as catalogue
 from ..core.units import finite, positive
 

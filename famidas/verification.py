@@ -348,6 +348,28 @@ def _fibre_result(kind, label, element, station, section, material, project, sam
     return point
 
 
+def _load_name(value):
+    """The plain name of a load case in a result table.
+
+    Civil writes the analysis type in brackets after the name: a static case
+    is `NAME(ST)`, a moving load case `NAME(MV)` and a combination
+    `NAME(CB)`. The verification compares against the names of the
+    combinations, so the suffix has to come off.
+    """
+    return re.sub(r"\s*\((?:ST|MV|CB(?::(?:MAX|MIN))?|MAX|MIN)\)\s*$", "",
+                  str(value), flags=re.I).strip()
+
+
+def _number(value):
+    """A number for a one line statement, or a dash when there is none."""
+    if value is None:
+        return "—"
+    try:
+        return f"{float(value):.4g}"
+    except (TypeError, ValueError):
+        return str(value)
+
+
 def _reactions(table):
     """The reactions of the model, grouped by node and load combination."""
     unit = {"kn": 1, "n": 0.001, "mn": 1000}.get(str(table.get("FORCE")).lower())
@@ -357,7 +379,7 @@ def _reactions(table):
         return out
     for row in rows(table):
         node = row.get("node")
-        case = _combination(row.get("load"))
+        case = _load_name(row.get("load"))
         if node is None or not case:
             continue
         try:
@@ -383,7 +405,12 @@ def _bearing_checks(project, model, tables, combinations):
     """
     from .codes import bearings
     reactions = _reactions(tables.get("reactions", {}))
+    # The reaction table may report the static cases or the combinations
+    # they belong to; both names are accepted so that a run that did not
+    # write the combinations still gives the bearing its reaction.
     ids = {c["name"] for c in combinations if c["family"] == "ULS"}
+    ids |= {str(c.get("name")) for c in project.get("load_cases", [])
+            if isinstance(c, dict) and c.get("name")}
     checks = []
     for support in model.get("supports", []):
         pad = support.get("pad")
@@ -426,7 +453,7 @@ def _bearing_checks(project, model, tables, combinations):
         checks.append({"item": name, "kind": "bearing", "status": result["status"],
                        "controlling": case, "ratio": ratio,
                        "detail": "、".join(
-                           f"{item['name']} {item['value']:.4g}/{item['limit']:.4g}"
+                           f"{item['name']} {_number(item['value'])}/{_number(item['limit'])}"
                            for item in result["checks"]),
                        "checks": result["checks"],
                        "evidence": result["evidence"].as_dict()})

@@ -19,8 +19,6 @@ the right defaults instead of asking for every parameter one by one.
 """
 from __future__ import annotations
 
-import math
-
 
 #: The superstructure systems of the designer.
 SUPERSTRUCTURES = {

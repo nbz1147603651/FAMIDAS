@@ -76,17 +76,20 @@ def pile_axial_capacity(layers, diameter_m, base_area_m2=None, qb_kpa=None,
     if trace is not None:
         if per_layer:
             trace.add(get("EN1997.pile.shaft"),
-                      {"beta": per_layer[0]["beta"],
+                      {"rs_kn": per_layer[0]["resistance_kN"],
+                       "beta": per_layer[0]["beta"],
                        "sigma_v_kpa": per_layer[0]["sigma_v_kpa"],
                        "shaft_area_m2": per_layer[0]["area_m2"]},
                       result=per_layer[0]["resistance_kN"],
                       remark="逐层求和，合计 %.1f kN" % total_shaft)
         if qb_kpa is not None:
             trace.add(get("EN1997.pile.base"),
-                      {"qb_kpa": qb_kpa, "base_area_m2": base_area},
+                      {"rp_kn": base_resistance, "qb_kpa": qb_kpa,
+                       "base_area_m2": base_area},
                       result=base_resistance)
         trace.add(get("EN1997.resistance"),
-                  {"rk": characteristic, "gamma_r": gamma_r}, result=design)
+                  {"rd": design, "rk": characteristic, "gamma_r": gamma_r},
+                  result=design)
     return {
         "shaft_resistance_kN": total_shaft,
         "base_resistance_kN": base_resistance,
@@ -133,8 +136,8 @@ def pile_group_capacity(pile_design_kN, count, spacing_m, diameter_m,
     total = efficiency * n * pile
     if trace is not None:
         trace.add(get("EN1997.pile.group"),
-                  {"efficiency": efficiency, "pile_count": n, "rd_kn": pile,
-                   "theta": theta, "m_ratio": m},
+                  {"rgd_kn": total, "efficiency": efficiency, "pile_count": n,
+                   "rd_kn": pile, "theta": theta, "m_ratio": m},
                   result=total)
     return {"efficiency": efficiency, "theta_rad": theta, "m_ratio": m,
             "group_design_kN": total, "pile_count": n,
@@ -200,9 +203,9 @@ def spread_bearing_capacity(width_m, length_m, embedment_m, cohesion_kpa,
                                    verified=False))
     if trace is not None:
         trace.add(get("EN1997.bearing.capacity"),
-                  {"cohesion_kpa": cohesion, "nc": nc, "q_kpa": surcharge,
-                   "nq": nq, "gamma_kn_m3": gamma, "width_m": width,
-                   "ngamma": ngamma}, result=qult)
+                  {"qult_kpa": qult, "cohesion_kpa": cohesion, "nc": nc,
+                   "q_kpa": surcharge, "nq": nq, "gamma_kn_m3": gamma,
+                   "width_m": width, "ngamma": ngamma}, result=qult)
         if moment_kNm and vertical_kN:
             trace.add(get("EN1997.eccentricity"),
                       {"eccentricity_m": eccentricity, "width_m": width,
@@ -233,8 +236,9 @@ def single_pile_settlement(vertical_kN, diameter_m, es_kpa, influence_factor=0.0
     settlement = stress / modulus * factor
     if trace is not None:
         trace.add(get("EN1997.settlement"),
-                  {"stress_increase_kpa": stress, "es_kpa": modulus,
-                   "layer_thickness_m": diameter}, result=settlement)
+                  {"settlement_m": settlement, "stress_increase_kpa": stress,
+                   "es_kpa": modulus, "layer_thickness_m": diameter},
+                  result=settlement)
     return {"settlement_m": settlement, "stress_kpa": stress,
             "influence_factor": factor}
 

@@ -163,6 +163,40 @@
 \end{longtable}
 {% else %}本规则包或当前源模型尚无可计算的关键截面（箱形预应力截面须专项分析）。{% endif %}
 
+\section{支座连接与基础验算}
+{% if bearings or foundations %}
+{% if bearings %}
+\subsection{支座连接（EN 1337）}
+剪切应变 $\gamma=\tau/G\leq 0.7$（EN 1337-3 5.2.3）；转动限值按支座类型取用；反力偏心距须留在支座底面中间三分之一内；滑动支座须能跟随设计位移。竖向压缩应变在项目给出限值后核对。
+\begin{longtable}{L{3.5cm}L{2.5cm}L{1.6cm}L{1.6cm}}
+\toprule
+支座 & 控制组合 & 状态 & 利用率 \\ \midrule
+\endhead
+{% for b in bearings %}{{ b.item | tex }} & {{ b.controlling | tex }} & {{ b.status | tex }} & {{ b.ratio }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+
+\begin{longtable}{L{3cm}L{2.5cm}L{2cm}L{2cm}L{1.6cm}L{1.4cm}L{1.2cm}}
+\toprule
+支座 & 核查项 & 计算值 & 限值 & 利用率 & 状态 & 单位 \\ \midrule
+\endhead
+{% for b in bearings %}{% for r in b.rows %}{{ b.item | tex }} & {{ r.name | tex }} & {{ r.value }} & {{ r.limit }} & {{ r.ratio }} & {{ r.status | tex }} & {{ r.unit | tex }} \\
+{% endfor %}{% endfor %}\bottomrule
+\end{longtable}
+{% endif %}
+{% if foundations %}
+\subsection{基础（EN 1997-1）}
+单桩竖向承载力按附录 D 的 $\beta$ 法逐层求和，端阻取勘察报告的 $q_b$；设计值 $R_d=R_k/\gamma_R$。群桩按工程常用的效率系数折减；沉降按附录 H.4 等效桩法。浅基础按 \S7.2 的承载力表达式并计入偏心折减。
+\begin{longtable}{L{3.5cm}L{2cm}L{2cm}L{1.6cm}L{1.6cm}L{5cm}}
+\toprule
+基础 & 需求(kN) & 抗力(kN) & 利用率 & 状态 & 说明 \\ \midrule
+\endhead
+{% for f in foundations %}{{ f.item | tex }} & {{ f.demand }} & {{ f.resistance }} & {{ f.ratio }} & {{ f.status | tex }} & {{ f.detail | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+{% endif %}
+{% else %}本次没有支座与基础的验算记录。支座验算需要 MIDAS 的支座反力与位移，基础验算需要地勘报告的土层参数。{% endif %}
+
 \section{验算覆盖与结论}\label{sec:conclusion}
 \begin{longtable}{L{4cm}L{2.5cm}L{8cm}}
 \toprule

@@ -197,7 +197,9 @@ def _context(project, model, design, results, directory):
     checks = [{"item": c.get("item"), "demand": _fmt(c.get("demand")),
                "resistance": _fmt(c.get("resistance")), "unit": c.get("unit"),
                "ratio": _fmt(c.get("ratio")), "status": c.get("status"),
-               "controlling": c.get("controlling") or "—"} for c in design.get("checks", [])]
+               "controlling": c.get("controlling") or "—"}
+              for c in design.get("checks", [])
+              if c.get("kind") not in ("bearing", "foundation")]
     from collections import Counter
     counts = Counter(c["status"] for c in design.get("checks", []))
     status_summary = "，".join(f"{k} {n} 项" for k, n in counts.items()) if counts else ""
@@ -205,6 +207,17 @@ def _context(project, model, design, results, directory):
     notes = list(dict.fromkeys([*project.get("conversion_notes", []), *project.get("issues", []),
                                 *model.get("issues", []), *design.get("errors", []),
                                 *design.get("warnings", []), *results.get("warnings", [])]))
+    bearings = [{"item": c.get("item"), "controlling": c.get("controlling") or "—",
+                 "status": c.get("status"), "ratio": _fmt(c.get("ratio")),
+                 "rows": [{"name": i.get("name"), "value": _fmt(i.get("value")),
+                           "limit": _fmt(i.get("limit")), "ratio": _fmt(i.get("ratio")),
+                           "status": i.get("status"), "unit": i.get("unit") or "—"}
+                          for i in c.get("checks", [])]}
+                for c in design.get("checks", []) if c.get("kind") == "bearing"]
+    foundations = [{"item": c.get("item"), "demand": _fmt(c.get("demand")),
+                    "resistance": _fmt(c.get("resistance")), "ratio": _fmt(c.get("ratio")),
+                    "status": c.get("status"), "detail": c.get("detail") or "—"}
+                   for c in design.get("checks", []) if c.get("kind") == "foundation"]
     return {
         "name": project.get("name", "桥梁工程"),
         "standard": design.get("standard", "EUROCODE"),
@@ -235,6 +248,7 @@ def _context(project, model, design, results, directory):
         "run_id": results.get("run_id", ""), "completed": len(results.get("completed", [])),
         "result_tables": result_tables, "result_figures": result_figures, "envelope_figures": envelope_figures,
         "benchmark": benchmark, "checks": checks,
+        "bearings": bearings, "foundations": foundations,
         "coverage": design.get("coverage", []), "status_summary": status_summary,
         "sources": design.get("sources", []),
     }
