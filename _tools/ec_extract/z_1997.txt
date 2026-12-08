@@ -1,0 +1,183 @@
+
+### EN1997-1 L574 :: ^2\.4\.2\s+
+2.4.2 Actions 
+(1)P The definition of actions shall be taken from EN 1990:2002. The values of actions shall be 
+taken from EN 1991, where relevant. 
+(2)P The values of geotechnical actions to be used shall be selected, since they are known 
+before a calculation is performed; they may change during that calculation. 
+NOTE Values of geotechnical actions may change during the course of calculation. In such cases they 
+will be introduced as a first estimate to start the calculation with a preliminary, known value. 
+(3)P Any interaction between the structure and the ground shall be taken into account when 
+determining the actions to be adopted in the design. 
+(4) In geotechnical design, the following should be considered for inclusion as actions: 
+— the weight of soil, rock and water; 
+— stresses in the ground; 
+— earth pressuresand ground-water pressure; 
+— free water pressures, including wave pressures; 
+— ground-water pressures; 
+— seepage forces; 
+— dead and imposed loads from structures; 
+— surcharges; 
+— mooring forces; 
+— removal of load or excavation of ground; 
+— traffic loads; 
+24
+
+===== PDF p29 (printed p25) =====
+EN 1997−1:2004
+— movements caused by mining or other caving or tunnelling activities; 
+— swelling and shrinkage caused by vegetation, climate or moisture changes; 
+— movements due to creeping or sliding or settling ground masses; 
+— movements due to degradation, dispersion, decomposition, self-compaction and solution; 
+— movements and accelerations caused by earthquakes, explosions, vibrations and dynamic 
+loads; 
+— temperature effects, including frost action; 
+— ice loading; 
+— imposed pre-stress in ground anchors or struts; 
+— downdrag. 
+(5)P Consideration shall be given to the possibility of variable actions occurring both jointly and 
+separately. 
+(6)P The duration of actions shall be considered with reference to time effects in the material 
+properties of the soil, especially the drainage properties and compressibility of fine-grained 
+soils.  
+(7)P Actions, which are applied repeatedly, and actions with variable intensity shall be 
+identified for special consideration with regard to, e.g. continuing movements, liquefaction of 
+soils, change of ground stiffness and strength. 
+(8)P Actions that produce a dynamic response in the structure and the ground shall be 
+identified for special consideration. 
+(9)P Actions in which ground- and free-water forces predominate shall be identified for special 
+consideration with regard to deformations, fissuring, variable permeability and erosion. 
+NOTE Unfavourable (or destabilising) and favourable (or stabilising) permanent actions may in some 
+situations be considered as coming from a single source. If they are considered so, a single partial factor 
+may be applied to the sum of these actions or to the sum of their effects.  
+2.4.3 Ground properties 
+(1)P Properties of soil and rock masses, as quantified for design calculations by geotechnical 
+parameters, shall be obtained from test results, either directly or through correlation, theory or 
+empiricism, and from other relevant data.  
+(2)P Values obtained fromtest results and other data shall be interpreted appropriately for the 
+limit state considered. 
+(3)P Account shall be taken of the possible differences between the ground properties and 
+geotechnical parameters obtained from test results and those governing the behaviour of the 
+geotechnical structure. 
+(4) The differences to which 2.4.3(3)P refers can be due to the following factors: 
+— many geotechnical parameters are not true constants but depend on stress level and mode 
+of deformation; 
+25
+
+===== PDF p30 (printed p26) =====
+EN 1997−1:2004
+— soil and rock structure (e.g. fissures, laminations, or large particles) that may play a 
+different role in the test and in the geotechnical structure; 
+— time effects; 
+— the softening effect of percolating water on soil or rock strength; 
+— the softening effect of dynamic actions; 
+— the brittleness or ductility of the soil and rock tested; 
+— the method of installation of the geotechnical structure; 
+— the influence of workmanship on artificially placed or improved ground; 
+— the effect of construction activities on the properties of the ground. 
+(5) When establishing values of geotechnical parameters, the following should be considered: 
+— published and well recognised information relevant to the use of each type of test in the 
+appropriate ground conditions; 
+— the value of each geotechnical parameter compared with relevant published data and local 
+and general experience; 
+— the variation of the geotechnical parameters that are relevant to the design; 
+— the results of any large scale field trials and measurements from neighbouring  
+constructions; 
+— any correlations between the results from more than one type of test; 
+— any significant deterioration in ground material properties that may occur during the lifetime 
+of the structure. 
+(6)P Calibration factors shall be applied where necessary to convert laboratory or field test 
+results according to EN 1997-2  into values that represent the behaviour of the soil and rock in 
+the ground, for the actual limit state, or to take account of correlations used to obtain derived 
+values from the test results. 
+### EN1997-1 L2174 :: ^7\.3\s+
+7.3 Actions and design situations 
+7.3.1 General 
+(1) The actions listed in 2.4.2(4) should be considered when selecting the design situations.  
+(2) Piles can be loaded axially and/or transversely. 
+(3)P Design situations shall be derived in accordance with 2.2.  
+70
+
+===== PDF p75 (printed p71) =====
+EN 1997−1:2004
+(4) An analysis of the interaction between structure, pile foundation and ground can be 
+necessary to prove that the limit state requirements are met. 
+7.3.2 Actions due to ground displacement 
+7.3.2.1 General 
+(1)P Ground in which piles are located may be subject to displacement caused by 
+consolidation, swelling, adjacent loads, creeping soil, landslides or earthquakes. Consideration 
+shall be given to these phenomena as they canaffect the piles by causing downdrag (negative 
+skin friction), heave, stretching, transverse loading and displacement.  
+(2) For these situations, the design values of the strength and stiffness of the moving ground 
+should usually be upper values. 
+(3)P One of the two following approaches shall be adopted for design: 
+— the ground displacement is treated as an action. An interaction analysis is then carried out 
+to determine the forces, displacements and strains in the pile; 
+— an upper bound to the force, which the ground could transmit to the pile shall be introduced 
+as the design action. Evaluation of this force shall take account of the strength of the soil and 
+the source of the load, represented by the weight or compression of the moving soil or the 
+magnitude of disturbing actions. 
+7.3.2.2 Downdrag (negative skin friction) 
+(1)P If ultimate limit state design calculations are carried out with the downdrag load as an 
+action, its value shall be the maximum, which could be generated by the downward movement 
+of the ground relative to the pile. 
+(2) Calculation of maximum downdrag loads should take account of the shear resistance at the 
+interface between the soil and the pile shaft and downward movement of the ground due to 
+self-weight compression and any surface load around the pile. 
+(3) An upper bound to the downdrag load on a group of piles may be calculated from the 
+weight of the surcharge causing the movement and taking into account any changes in ground-
+water pressure due to ground-water lowering, consolidation or pile driving. 
+(4) Where settlement of the ground after pile installation is expected to be small, an economic 
+design may be obtained by treating the settlement of the ground as the action and carrying out 
+an interaction analysis.  
+(5)P The design value of the settlement of the ground shall be derived taking account of 
+material weight densities and compressibility in accordance with 2.4.3. 
+(6) Interaction calculations should take account of the displacement of the pile relative to the 
+surrounding moving ground, the shear resistance of the soil along the shaft of the pile, the 
+weight of the soil and the expected surface loads around each pile, which are the cause of the 
+downdrag. 
+(7) Normally, downdrag and transient loading need not be considered simultaneously in load 
+combinations. 
+7.3.2.3 Heave 
+(1)P In considering the effect of heave, or upward loads, which may be generated along the 
+pile shaft, the movement of the ground shall generally be treated as an action. 
+71
+
+===== PDF p100 (printed p96) =====
+EN 1997−1:2004
+8.8 Acceptance tests 
+(1)P It shall be specified in the design that all grouted anchorages shall be subjected to 
+acceptance tests prior to lock-off and before they become operational. 
+(2)P The procedure for acceptance tests shall follow the rules given in EN 1537:1999 for 
+grouted anchorages. 
+(3) Where groups of anchorages are crossing with tendon bond lengths at spacings of less 
+than 1,5 m, random control tests should be made after completion of the lock-off action. 
+8.9 Supervision and monitoring 
+(1)P Supervision and monitoring shall follow the rules given in Section 4 of this standard and 
+9.10 and 9.11 of EN 1537:1999, where appropriate. 
+96
+
+===== PDF p101 (printed p97) =====
+EN 1997−1:2004
+Section 9 Retaining structures 
+9.1 General 
+9.1.1 Scope 
+(1)P The provisions of this Section shall apply to structures, which retain ground comprising 
+soil, rock or backfill and water. Material is retained if it is kept at a slope steeper than it would 
+eventually adopt if no structure were present. Retaining structures include all types of wall and 
+support systems in which structural elements have forces imposed by the retained material. 
+(2)P Pressure from granular material stored in silos shall be calculated using EN 1991-4. 
+9.1.2 Definitions 
+(1) In considering the design of retaining structures the following three main types should be 
+distinguished: 
+9.1.2.1 
+gravity walls 
+walls of stone or plain or reinforced concrete having a base footing with or without a heel, 
+ledge or buttress. The weight of the wall itself, sometimes including stabilising masses of soil, 
+rock or backfill, plays a significant role in the support of the retained material. Examples of 
+such walls include concrete gravity walls having constant or variable thickness, spread footing 
+reinforced concrete walls and buttress walls. 
+9.1.2.2 
+embedded walls 
+relatively thin walls of steel, reinforced concrete or timber, supported by anchorages, struts 
+and/or passive earth pressure. The bending capacity of such walls plays a significant role in 

@@ -1,0 +1,46 @@
+### ANCHOR NOT FOUND: ^3\.1\.3 Elastic deformation
+### ANCHOR ^3\.1\.6 Design compressive and tensile strengths  (recon line 630)
+Figure 3.2: Schematic representation of the stress-strain relation for structural 
+analysis (the use 0,4f_cm for the definition of E_cm is approximate). 
+3.1.6 Design compressive and tensile strengths 
+(1)P  The value of the design compressive strength is defined as 
+f_cd = _ccαf_ck /_Cγ(3.15) 
+where: 
+γ_C    is the partial safety factor for concrete, see 2.4.2.4, and  
+α_cc  is the coefficient taking account of long term effects on the compressive strength and 
+of unfavourable effects resulting from the way the load is applied.   _{Note:}_{  The value of }_{α}_{for use in a Country should lie between 0,8 and 1,0 and may be found in its National }
+(2)P  The value of the design tensile strength, ^{Annex. The recommended value is 1. }^{cc }f_ctd, is defined as 
+f_ctd = _ctαf_ctk,0,05 /_Cγ(3.16) 
+where:  
+γ_C    is the partial safety factor for concrete, see 2.4.2.4, and  
+α_ct   is a coefficient taking account of long term effects on the tensile strength and of 
+unfavourable effects, resulting from the way the load is applied.  _{α}
+3.1.7  Stress-strain relations for the design of cross-sections ^{Note:}^{  The value of }^{ct}^{ for use in a Country may be found in its National Annex. The recommended value is 1,0. }
+(1)  For the design of cross-sections, the following stress-strain relationship may be used, see 
+Figure 3.3 (compressive strain shown positive): 
+34 
+
+===== PDF p39 (printed p35) =====
+EN 1992-1-1:2004 (E) 
+⎤
+⎡
+n
+⎛−
+⎞
+ε
+⎜
+⎟
+⎢
+11^{c}⎥for0≤ε≤ε
+σ= f− (3.17) 
+⎜
+⎟
+cc2
+ε^{c}^{cd}⎥
+⎢
+⎝
+⎠
+⎦
+⎣
+
+### ANCHOR NOT FOUND: ^3\.2\.3 Strength

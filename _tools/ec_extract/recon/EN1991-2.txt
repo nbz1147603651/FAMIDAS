@@ -1,0 +1,1229 @@
+
+===== PDF p34 (printed p30) =====
+EN 1991-2:2003 (E)
+Section 3 Design situations
+(1)P Selected design situations shall be taken into account and critical load cases
+identified. For each critical load case, the design values of the effects of actions in
+combination shall be determined.
+NOTE  For bridges for which signalling is used to limit the weight of vehicles, an accidental design
+situation may have to be taken into account, corresponding to the crossing of the bridge by one vehicle in
+breach of warnings.
+(2) The various traffic loads to be taken into account as simultaneous when using groups
+of loads (combinations of action components) are given in the following sections ; each
+of which should be considered in design calculations, where relevant.
+(3)P The combination rules, depending on the calculation to be undertaken, shall be in
+accordance with EN 1990.
+NOTE  For seismic combinations for bridges and associated rules, see EN 1998-2.
+(4) Specific rules for the simultaneity with other actions for road bridges, footbridges,
+and railway bridges are given in EN 1990, A2.
+(5) For bridges intended for both road and rail traffic, the simultaneity of actions and the
+particular required verifications should be specified.
+NOTE  The particular rules may be defined in the National Annex or for the individual project.
+30
+
+===== PDF p35 (printed p31) =====
+EN 1991-2:2003 (E)
+Section 4 Road traffic actions and other actions specifically for road
+bridges
+4.1 Field of application
+(1) Load models defined in this section should be used for the design of road bridges
+with loaded lengths less than 200 m.
+NOTE 1  200 m corresponds to the maximum length taken into account for the calibration of Load Model
+1 (see 4.3.2). In general, the use of Load Model 1 is safe-sided for loaded lengths over 200 m.
+NOTE 2  Load models for loaded lengths greater than 200 m may be defined in the National Annex or for
+the individual project.
+(2) The models and associated rules are intended to cover all normally foreseeable
+traffic situations (i.e. traffic conditions in either direction on any lane due to the road
+traffic) to be taken into account for design (see however (3) and the notes in 4.2.1).
+NOTE 1  Specific models may be defined in the National Annex or for the individual project to be used
+for bridges equipped with appropriate means including road signs intended to strictly limit the weight of
+any vehicle (e.g. for local, agricultural or private roads).
+NOTE 2  Load models for abutments and walls adjacent to bridges are defined separately (see 4.9). They
+derive from the road traffic models without any correction for dynamic effects. For frame bridges, loads
+on road embankments may also give rise to action effects in the bridge structure.
+(3) The effects of loads on road construction sites (e.g. due to scrapers, lorries carrying
+earth, etc.) or of loads specifically for inspection and tests are not intended to be
+covered by the load models and should be separately specified, where relevant.
+4.2 Representation of actions
+4.2.1 Models of road traffic loads
+(1) Loads due to the road traffic, consisting of cars, lorries and special vehicles (e.g. for
+industrial transport), give rise to vertical and horizontal, static and dynamic forces.
+NOTE 1  The load models defined in this section do not describe actual loads. They have been selected
+and calibrated so that their effects (with dynamic amplification included where indicated) represent the
+effects of the actual traffic in the year 2000 in European countries.
+NOTE 2  The National Annex may define complementary load models, with associated combination rules
+where traffic outside the scope of the load models specified in this section needs to be considered.
+NOTE 3  The dynamic amplification included in the models (fatigue excepted), although established for a
+medium pavement quality (see annex B) and pneumatic vehicle suspension, depends on various
+parameters and on the action effect under consideration. Therefore, it cannot be represented by a unique
+factor. In some unfavourable cases, it may reach 1,7 (local effects), but still more unfavourable values can
+be reached for poorer pavement quality, or if there is a risk of resonance. These cases can be avoided by
+appropriate quality and design measures. Therefore, an additional dynamic amplification may have to be
+taken into account for particular calculations (see 4.6.1.(6)) or for the individual project.
+31
+
+===== PDF p36 (printed p32) =====
+EN 1991-2:2003 (E)
+(2) Where vehicles which do not comply with National regulations concerning limits of
+weights and, possibly, dimensions of vehicles not requiring special permits, or military
+loads, have to be taken into account for the design of a bridge, they should be defined.
+NOTE  The National Annex may define these models. Guidance on standard models for special vehicles
+and their application is given in annex A. See 4.3.4.
+4.2.2 Loading classes
+(1) The actual loads on road bridges result from various categories of vehicles and from
+pedestrians.
+(2) Vehicle traffic may differ between bridges depending on its composition (e.g.
+percentages of lorries), its density (e.g. average number of vehicles per year), its
+conditions (e.g. jam frequency), the extreme likely weights of vehicles and their axle
+loads, and, if relevant, the influence of road signs restricting carrying capacity.
+These differences should be taken into account through the use of load models suited to
+the location of a bridge (e.g. choice of adjustment factors   and   defined in 4.3.2 for
+
+Load Model 1 and in 4.3.3 for Load Model 2 respectively).
+4.2.3 Divisions of the carriageway into notional lanes
+(1) The carriageway width, w, should be measured between kerbs or between the inner
+limits of vehicle restraint systems, and should not include the distance between fixed
+vehicle restraint systems or kerbs of a central reservation nor the widths of these vehicle
+restraint systems.
+NOTE  The National Annex may define the minimum value of the height of the kerbs to be taken into
+account. The recommended minimum value of this height is 100 mm.
+(2) The width _{l}w  of notional lanes on a carriageway and the greatest possible whole
+(integer) number n_{l} of such lanes on this carriageway are defined in Table 4.1.
+32
+
+===== PDF p37 (printed p33) =====
+EN 1991-2:2003 (E)
+Table 4.1 - Number and width of notional lanes
+CarriagewayNumber ofWidth of aWidth of the
+widthwnotional lanesnotional lane_{l}wremaining area
+w < 5,4 mn_{l} = 13 mw - 3 m
+w0
+5,4 m w  < 6 mn_{l}= 2
+2
+6 m ww
+nInt3 mw  - 3 n
+3^{l}^{l}
+NOTE  For example, for a carriageway width equal to 11m,_{n}_{l}__{Int}_{}^{}^{w}_{3}_{}^{}__{3}, and the width of the
+remaining area is 11 - 33 = 2m.
+(3) For variable carriageway widths, the number of notional lanes should be defined in
+accordance with the principles used for Table 4.1.
+NOTE  For example, the number of notional lanes will be :
+–1 where w < 5,4 m
+–2 where 5,4 w < 9 m
+–3 where 9 m w < 12 m, etc.
+(4) Where the carriageway on a bridge deck is physically divided into two parts
+separated by a central reservation, then :
+(a)each part, including all hard shoulders or strips, should be separately divided into
+notional lanes if the parts are separated by a permanent road restraint system ;
+(b)the whole carriageway, central reservation included, should be divided into notional
+lanes if the parts are separated by a temporary road restraint system.
+NOTE  The rules given in 4.2.3(4) may be adjusted for the individual project, allowing for envisaged
+future modifications of the traffic lanes on the deck, e.g. for repair.
+4.2.4 Location and numbering of the lanes for design
+The location and numbering of the lanes should be determined in accordance with the
+following rules :
+(1) The locations of notional lanes should not be necessarily related to their numbering.
+(2) For each individual verification (e.g. for a verification of the ultimate limit state of
+resistance of a cross-section to bending), the number of lanes to be taken into account as
+loaded, their location on the carriageway and their numbering should be so chosen that
+the effects from the load models are the most adverse.
+(3) For fatigue representative values and models, the location and the numbering of the
+lanes should be selected depending on the traffic to be expected in normal conditions.
+33
+
+===== PDF p38 (printed p34) =====
+EN 1991-2:2003 (E)
+(4) The lane giving the most unfavourable effect is numbered Lane Number 1, the lane
+giving the second most unfavourable effect is numbered Lane Number 2, etc. (see
+Figure 4.1).
+Key
+w  Carriageway width
+  Notional lane width
+w_{l}
+1  Notional Lane Nr. 1
+2  Notional Lane Nr. 2
+3  Notional Lane Nr. 3
+4  Remaining area
+Figure 4.1 - Example of the Lane Numbering in the most general case
+(5) Where the carriageway consists of two separate parts on the same deck, only one
+numbering should be used for the whole carriageway.
+NOTE  Hence, even if the carriageway is divided into two separate parts, there is only one Lane Number
+1, which can be alternatively on the two parts.
+(6) Where the carriageway consists of two separate parts on two independent decks,
+each part should be considered as a carriageway. Separate numbering should then be
+used for the design of each deck. If the two decks are supported by the same piers
+and/or abutments, there should be one numbering for the two parts together for the
+design of the piers and/or the abutments.
+4.2.5 Application of the load models on the individual lanes
+(1) For each individual verification, the load models, on each notional lane, should be
+applied on such a length and so longitudinally located that the most adverse effect is
+obtained, as far as this is compatible with the conditions of application defined below
+for each particular model.
+(2) On the remaining area, the associated load model should be applied on such lengths
+and widths in order to obtain the most adverse effect, as far as this is compatible with
+particular conditions specified in 4.3.
+(3) When relevant, the various load models should be combined together (see 4.5) and
+with models for pedestrian or cycle loads.
+34
+
+===== PDF p39 (printed p35) =====
+EN 1991-2:2003 (E)
+4.3 Vertical loads - Characteristic values
+4.3.1 General and associated design situations
+(1) Characteristic loads are intended for the determination of road traffic effects
+associated with ultimate limit state verifications and with particular serviceability
+verifications (see EN 1990 to EN 1999).
+(2) The load models for vertical loads represent the following traffic effects :
+a)Load Model 1 (LM1) : Concentrated and uniformly distributed loads, which cover
+most of the effects of the traffic of lorries and cars. This model should be used for
+general and local verifications.
+b)Load Model 2 (LM2) : A single axle load applied on specific tyre contact areas
+which covers the dynamic effects of the normal traffic on short structural members.
+NOTE 1  As an order of magnitude, LM2 can be predominant in the range of loaded lengths up to 3m to
+7m.
+NOTE 2  The use of LM2 may be further defined in the National Annex.
+c)Load Model 3 (LM3) : A set of assemblies of axle loads representing special
+vehicles (e.g. for industrial transport) which can travel on routes permitted for
+abnormal loads. It is intended for general and local verifications.
+d)Load Model 4 (LM4) : A crowd loading, intended only for general verifications.
+NOTE  This crowd loading is particularly relevant for bridges located in or near towns if its effects are
+not covered by Load Model 1.
+(3) Load Models 1, 2 and 3, where relevant, should be taken into account for any type of
+design situation (e.g. for transient situations during repair works).
+(4) Load Model 4 should be used only for some transient design situations.
+4.3.2 Load Model 1
+(1) Load Model 1 consists of two partial systems :
+(a)Double-axle concentrated loads (tandem system : TS), each axle having the
+following weight :
+Q(4.1)
+_{Q}_{k}
+where :
+are adjustment factors.
+_{Q}
+No more than one tandem system should be taken into account per notional lane.
+Only complete tandem systems should be taken into account.
+35
+
+===== PDF p40 (printed p36) =====
+EN 1991-2:2003 (E)
+For the assessment of general effects, each tandem system should be assumed to
+travel centrally along the axes of notional lanes (see (5) below for local
+verifications and Figure 4.2b).
+Each axle of the tandem system should be taken into account with two identical
+wheels, the load per wheel being therefore equal to 5,0Q.
+_{Q}_{k}
+The contact surface of each wheel should be taken as square and of side 0,40 m
+(see Figure 4.2b).
+(b) Uniformly distributed loads (UDL system), having the following weight per square
+metre of notional lane :
+q(4.2)
+_{q}_{k}
+where :
+ are adjustment factors.
+_{q}
+The uniformly distributed loads should be applied only in the unfavourable parts of the
+influence surface, longitudinally and transversally.
+NOTE  LM1 is intended to cover flowing, congested or traffic jam situations with a high percentage of
+heavy lorries. In general, when used with the basic values, it covers the effects of a special vehicle of 600
+kN as defined in annex A.
+(2) Load Model 1 should be applied on each notional lane and on the remaining areas.
+On notional lane Number i, the load magnitudes are referred to as Q and q (see
+_{Qi}_{ik}_{qi}_{ik}
+Table 4.2). On the remaining areas, the load magnitude is referred to as q.
+_{qr}_{rk}
+(3) The values of adjustment factors  , and  should be selected depending on
+_{Qi}_{qi}_{qr}
+the expected traffic and possibly on different classes of routes. In the absence of
+specification these factors should be taken equal to unity.
+NOTE 1  The values of _{Qi}, _{qi} and _{qr} factors are given in the National Annex. In all cases, for bridges
+without road signs restricting vehicle weights, the following minimum values are recommended :
+_{}_{Q1} 0,8      and(4.3)
+for : i 2, ^{}_{qi} 1 ; this restriction being not applicable to ^{}_{qr}.(4.4)
+NOTE 2  Values of  factors may correspond, in the National Annex, to classes of traffic. When they are
+
+taken equal to 1, they correspond to a traffic for which a heavy industrial international traffic is expected,
+representing a large part of the total traffic of heavy vehicles. For more common traffic compositions
+(highways or motorways), a moderate reduction of  factors applied to tandems systems and the
+
+uniformly distributed loads on Lane 1 may be applied (10 to 20%).
+(4) The characteristic values of Q and q, dynamic amplification included, should be
+taken from Table 4.2.^{ik}^{ik}
+36
+
+===== PDF p41 (printed p37) =====
+EN 1991-2:2003 (E)
+Table 4.2 - Load model 1 : characteristic values
+LocationTandem system TSUDL system
+Axle loads Q_{ik} (kN)q_{ik} (or q_{ik}) (kN/m^{2})
+Lane Number 13009
+Lane Number 22002,5
+Lane Number 31002,5
+Other lanes02,5
+Remaining area (q_{rk})02,5
+The details of Load Model 1 are illustrated in Figure 4.2a.
+Key
+(1) Lane Nr. 1 : Q_1k = 300 kN ; q_1k = 9 kN/m^{2}
+(2) Lane Nr. 2 : Q_2k = 200 kN ; q_2k = 2,5 kN/m^{2}
+(3) Lane Nr. 3 : Q_3k = 100 kN ; q_3k = 2,5 kN/m^{2}
+* Forw_{l}= 3,00 m
+Figure 4.2a - Application of load Model 1
+NOTE  The application of 4.2.4-(2) and 4.3.2-(1) to (4) practically consists, for this model, of choosing
+the locations of the numbered lanes and the locations of the tandem systems (in most cases in the same
+cross-section). The length and width to be loaded by UDL are those of the relevant adverse parts of the
+influence surfaces.
+(5) For local verifications, a tandem system should be applied at the most unfavourable
+location. Where two tandem systems on adjacent notional lanes are taken into account,
+they may be brought closer, with a distance between wheel axles not below 0,50 m (see
+Figure 4.2b).
+37
+
+===== PDF p42 (printed p38) =====
+EN 1991-2:2003 (E)
+Figure 4.2b - Application of tandem systems for local verifications
+(6) Where general and local effects can be calculated separately, the general effects may
+be calculated by using the following simplified alternative rules :
+NOTE  The National Annex may define the conditions of use of these alternative rules.
+a)the second and third tandem systems are replaced by a second tandem system with
+axle weight equal to :
+(200  + 100 ) kN, or(4.5)
+_{Q2}_{Q3}
+b)for span lengths greater than 10 m, each tandem system are replaced in each lane by
+a one-axle concentrated load of weight equal to the total weight of the two axles.
+NOTE  In that case, the single axle weight is :
+–600 _{Q1}kN on Lane Number 1
+–400 _{Q2}kN on Lane Number 2
+–200 _{Q3} kN on Lane Number 3
+4.3.3 Load Model 2
+(1) Load Model 2 consists of a single axle load Q with Q equal to 400 kN,
+_{Q}_{ak}_{ak}
+dynamic amplification included, which should be applied at any location on the
+carriageway. However, when relevant, only one wheel of 200  (kN) may be taken
+_{Q}
+into account.
+(2) The value of  should be specified.
+_{Q}
+38
+
+===== PDF p43 (printed p39) =====
+EN 1991-2:2003 (E)
+NOTE  The National Annex may give the value of _{Q}. It is recommended that _{Q}= _{Q1}.
+(3) In the vicinity of expansion joints, an additional dynamic amplification factor equal
+to the value defined in 4.6.1(6) should be applied.
+(4) The contact surface of each wheel should be taken into account as a rectangle of
+sides 0,35 m and 0,60 m (see Figure 4.3).
+Key
+X  Bridge longitudinal axis direction
+1  Kerb
+Figure 4.3 - Load Model 2
+NOTE 1  The contact areas of Load Models 1 and 2 are different, and correspond to different tyre models,
+arrangements and pressure distributions. The contact areas of Load Model 2, corresponding to twin tyres,
+are normally relevant for orthotropic decks.
+NOTE 2  For simplicity, the National Annex may adopt the same square contact surface for the wheels of
+Load Models 1 and 2.
+4.3.4 Load Model 3 (special vehicles)
+(1) Where relevant, models of special vehicles should be defined and taken into
+account.
+NOTE  The National Annex may define Load Model 3 and its conditions of use. Annex A gives guidance
+on standard models and their conditions of application.
+4.3.5 Load Model 4 (crowd loading)
+(1) Crowd loading, if relevant, should be represented by a Load Model consisting of a
+uniformly distributed load (which includes dynamic amplification) equal to 5 kN/m^{2}.
+NOTE  The application of LM4 may be defined for the individual project.
+39
+
+===== PDF p44 (printed p40) =====
+EN 1991-2:2003 (E)
+(2) Load Model 4 should be applied on the relevant parts of the length and width of the
+road bridge deck, the central reservation being included where relevant. This loading
+system, intended for general verifications, should be associated only with a transient
+design situation.
+4.3.6 Dispersal of concentrated loads
+(1) The various concentrated loads to be considered for local verifications, associated
+with Load Models 1 and 2, should be taken as uniformly distributed on their whole
+contact area.
+(2) The dispersal through the pavement and concrete slabs should be taken at a spread-
+to-depth ratio of 1 horizontally to 1 vertically down to the level of the centroid of the
+slab (Figure 4.4).
+NOTE  In the case of dispersal through backfill or earth, see the NOTES in 4.9.1.
+Key
+1Wheel contact pressure
+2Pavement
+3Concrete slab
+4 Middle surface of concrete slab
+Figure 4.4 - Dispersal of concentrated loads through pavement and a concrete slab
+(3) The dispersal through the pavement and orthotropic decks should be taken at a
+spread-to-depth ratio of 1 horizontally to 1 vertically down to the level of the middle
+plane of the structural top plate (Figure 4.5).
+NOTE  The transverse distribution of the load among the ribs of the orthotropic deck is not considered
+here.
+Figure 4.5 - Dispersal of concentrated loads through pavement
+and orthotropic decks
+40
+
+===== PDF p45 (printed p41) =====
+EN 1991-2:2003 (E)
+4.4 Horizontal forces - Characteristic values
+4.4.1 Braking and acceleration forces
+(1)P A braking force, Q, shall be taken as a longitudinal force acting at the surfacing
+level of the carriageway.^{lk}
+(2) The characteristic value of Q, limited to 900 kN for the total width of the bridge,
+should be calculated as a fraction of the total maximum vertical loads corresponding to^{lk}
+the Load Model 1 likely to be applied on Lane Number 1, as follows :
+6,0(2),010
+QQqwL
+
+lkQ11kq11kl
+(4.6)
+180()900()
+kNQkN
+
+
+Q1lk
+where :
+Lis the length of the deck or of the part of it under consideration.
+NOTE 1  For example, Q_lk = 360 + 2,7L ( 900 kN) for a 3m wide lane and for a loaded length L>1,2 m,
+if   factors are equal to unity.
+
+NOTE 2  The upper limit (900 kN) may be adjusted in the National Annex. The value 900 kN is normally
+intended to cover the maximum braking force of military vehicles according to STANAG^{6}.
+(3) Horizontal forces associated with Load Model 3 should be defined where
+appropriate.
+NOTE  The National Annex may define horizontal forces associated with Load Model 3.
+(4) This force should be taken into account as located along the axis of any lane.
+However, if the eccentricity effects are not significant, the force may be considered to
+be applied only along the carriageway axis, and uniformly distributed over the loaded
+length.
+(5) Acceleration forces should be taken into account with the same magnitude as
+braking forces, but in the opposite direction.
+NOTE  Practically this means that Q_{1k} may be negative as well as positive.
+(6) The horizontal force transmitted by expansion joints or applied to structural
+members that can be loaded by only one axle should be defined.
+NOTE  The National Annex may define the value for Q_{lk}. The recommended value is :
+Q6,0Q(4.6a)
+
+lkQ11k
+6 STANAG : Military STANdardization AGreements (STANAG 2021)
+41
+
+===== PDF p46 (printed p42) =====
+EN 1991-2:2003 (E)
+4.4.2 Centrifugal and other transverse forces
+(1) The centrifugal force Q_{tk} should be taken as a transverse force acting at the finished
+carriageway level and radially to the axis of the carriageway.
+(2) The characteristic value of Q_{tk}, in which dynamic effects are included, should be
+taken from Table 4.3.
+Table 4.3 - Characteristic values of centrifugal forces
+Q_{tk}2,0Q_{v} (kN)if  r < 200 m
+Q_{tk}40Q_{v}/r (kN)if  200 r 1500 m
+Q_{tk}= 0if  r > 1500 m
+where :
+ris the horizontal radius of the carriageway centreline [m]
+Q_{v}is the total maximum weight of vertical concentrated loads of the tandem
+ (see Table 4.2).
+systems of LM1, i.e._{Qi}(2_{ik}Q)
+_{i}
+(3) Q_{tk}should be assumed to act as a point load at any deck cross-section.
+(4) Where relevant, lateral forces from skew braking or skidding should be taken into
+account. A transverse braking force, Q_{trk}, equal to 25% of the longitudinal braking or
+acceleration force Q, should be considered to act simultaneously with Q at the
+finished carriageway level.^{lk}^{lk}
+NOTE  The National Annex may define a minimum transverse loading. In most cases, forces resulting
+from wind effects and collisions on kerbs provide a sufficient transverse loading.
+4.5 Groups of traffic loads on road bridges
+4.5.1 Characteristic values of the multi-component action
+(1) The simultaneity of the loading systems defined in 4.3.2 (Load Model 1), 4.3.3
+(Load Model 2), 4.3.4 (Load Model 3), 4.3.5 (Load Model 4), 4.4 (horizontal forces)
+and the loads defined in section 5 for footways should be taken into account by
+considering the groups of loads defined in Table 4.4a. Each of these groups of loads,
+which are mutually exclusive, should be considered as defining a characteristic action
+for combination with non-traffic loads.
+42
+
+===== PDF p47 (printed p43) =====
+43
+EN 1991-2:2003 (E)
+CYCLE TRACKS
+Characteristic
+Combination_{a}_{a}
+forces only
+UniformlyDistributed
+FOOTWAYS
+5.3.2-(1)
+Vertical
+value ^{c}
+value ^{b}
+value ^{b}
+load
+AND
+ See 5.3.2.1-(2). One footway only should be considered to be loaded if the effect is more unfavourable than the effect of two loaded footways.
+Table 4.4a - Assessment of groups of traffic loads (characteristic values of the multi-component action)
+Characteristic
+Centrifugal
+transverse
+forces
+4.4.2
+value
+Horizontal forces
+and
+Characteristic
+Braking andacceleration
+forces
+4.4.1
+value
+Dominant component action (designated as component associated with the group)
+Characteristic
+(Crowdloading)
+4.3.5
+LM4
+value
+CARRIAGEWAY
+Characteristic
+._{2}
+(Specialvehicles)
+ May be defined in the National Annex. The recommended value is 3 kN/m
+4.3.4
+LM3
+value
+Vertical forces
+(Single axle)
+Characteristic
+4.3.3
+LM2
+value
+  This group is irrelevant if gr4 is considered.
+Characteristic
+See annex A
+(TS andsystems)
+Frequent
+ May be defined in the National Annex._{a}_{b}_{c}_{d}
+values
+values^{b}
+LM1UDL
+4.3.2
+gr1b
+gr1a
+Gr4
+Gr5
+gr2
+gr3 ^{Characteristic}^{d}
+Load system
+Load type
+Reference
+Groups of
+Loads
+
+===== PDF p48 (printed p44) =====
+EN 1991-2:2003 (E)
+4.5.2 Other representative values of the multi-component action
+(1) The frequent action should consist only of either the frequent values of LM1 or the
+frequent value of LM2, or the frequent values of loads on footways or cycle-tracks
+(taking the more unfavourable), without any accompanying component, as defined in
+Table 4.4b.
+NOTE 1  For the individual components of the traffic action, these representative values are defined in
+EN 1990, A2.
+NOTE 2  For quasi-permanent values (generally equal to zero), see EN 1990, A2.
+NOTE 3  Where the National Annex refers to infrequent values of variable actions, the same rule as in
+4.5.1 may be applied by replacing all characteristic values in Table 4.4 by infrequent values defined in
+EN 1990, A2, without modifying the other values mentioned in the Table. But the infrequent group gr2 is
+practically irrelevant for road bridges.
+Table 4.4b - Assessment of groups of traffic loads (frequent values of the multi-
+component action)
+CARRIAGEWAYFOOTWAYS AND
+CYCLE TRACKS
+Load typeVertical forces
+Reference4.3.24.3.35.3.2(1)
+Load systemLM1 (TS and UDLLM2 (single axle)Uniformly distributed
+systems)load
+gr1aFrequent values
+Groups ofgr1bFrequent value
+loads
+gr3Frequent value ^{a}
+ One footway only should be considered to be loaded if the effect is more unfavourable than the effect of two^{a}
+loaded footways.
+4.5.3 Groups of loads in transient design situations
+(1) The rules given in 4.5.1 and 4.5.2 are applicable with the following modifications
+given in 4.5.3(2).
+(2) For verifications in transient design situations, the characteristic values associated
+with the tandem system should be taken equal to 8,0Q, and all other characteristic,
+_{Qi}_{ik}
+frequent and quasi-permanent values and the horizontal forces are as specified for
+persistent design situations without any modification (i.e. they are not reduced
+proportionally to the weight of the tandems).
+NOTE  In transient design situations due to road or bridge maintenance, the traffic is commonly
+concentrated on smaller areas without being significantly reduced, and long lasting traffic jams are
+frequent. However, more reductions may be applied in cases where the heaviest lorries are diverted by
+appropriate measures.
+44
+
+===== PDF p49 (printed p45) =====
+EN 1991-2:2003 (E)
+4.6 Fatigue load models
+4.6.1 General
+(1) Traffic running on bridges produces a stress spectrum which may cause fatigue. The
+stress spectrum depends on the geometry of the vehicles, the axle loads, the vehicle
+spacing, the composition of the traffic and its dynamic effects.
+(2) In the following, five fatigue load models of vertical forces are defined and given in
+4.6.2 to 4.6.6.
+NOTE 1  Horizontal forces may have to be taken into account simultaneously with vertical forces for the
+individual project : for example, centrifugal forces may occasionally need to be considered together with
+the vertical loads.
+NOTE 2  The use of the various Fatigue Load Models is defined in EN 1992 to EN 1999 and further
+information is given as below :
+a)Fatigue Load Models 1, 2 and 3 are intended to be used to determine the maximum and minimum
+stresses resulting from the possible load arrangements on the bridge of any of these models ; in many
+cases, only the algebraic difference between these stresses is used in  EN1992 to EN1999.
+b)Fatigue Load Models 4 and 5 are intended to be used to determine stress range spectra resulting from
+the passage of lorries on the bridge.
+c)Fatigue Load Models 1 and 2 are intended to be used to check whether the fatigue life may be
+considered as unlimited when a constant stress amplitude fatigue limit is given. Therefore, they are
+appropriate for steel constructions and may be inappropriate for other materials. Fatigue Load Model 1 is
+generally conservative and covers multi-lane effects automatically. Fatigue Load Model 2 is more
+accurate than Fatigue Load Model 1 when the simultaneous presence of several lorries on the bridge can
+be neglected for fatigue verifications. If that is not the case, it should be used only if it is supplemented by
+additional data. The National Annex may give the conditions of use of fatigue load models 1 and 2.
+d)Fatigue Load Models 3, 4 and 5 are intended to be used for fatigue life assessment by reference to
+fatigue strength curves defined in EN1992 to EN1999. They should not be used to check whether fatigue
+life can be considered as unlimited. For this reason, they are not numerically comparable to Fatigue Load
+Models 1 and 2. Fatigue Load Model 3 may also be used for the direct verification of designs by
+simplified methods in which the influence of the annual traffic volume and of some bridge dimensions is
+taken into account by a material-dependent adjustment factor _{e}.
+e)Fatigue Load Model 4 is more accurate than Fatigue Load Model 3 for a variety of bridges and of the
+traffic when the simultaneous presence of several lorries on the bridge can be neglected. If that is not the
+case, it should be used only if it is supplemented by additional data, specified or as defined in the National
+Annex.
+f)Fatigue Load Model 5 is the most general model, using actual traffic data.
+NOTE 3  The load values given for Fatigue Load Models 1 to 3 are appropriate for typical heavy traffic
+on European main roads or motorways (traffic category Number 1 as defined in Table 4.5).
+NOTE 4  The values of Fatigue Load Models 1 and 2 may be modified for the individual project or by the
+National Annex when considering other categories of traffic. In this case, the modifications made to both
+models should be proportional. For Fatigue Load Model 3 a modification depends on the verification
+procedure.
+45
+
+===== PDF p50 (printed p46) =====
+EN 1991-2:2003 (E)
+(3) A traffic category on a bridge should be defined, for fatigue verifications, at least,
+by:
+–the number of slow lanes,
+–the number N_{obs} of heavy vehicles (maximum gross vehicle weight more than 100
+kN), observed or estimated, per year and per slow lane (i.e. a traffic lane used
+predominantly by lorries).
+NOTE 1  The traffic categories and values may be defined in the National Annex. Indicative values for
+are given in Table 4.5 for a slow lane when using Fatigue Load Models 3 and 4. On each fast lane_{N}_{obs}
+(i.e. a traffic lane used predominantly by cars), additionally, 10% of _{N}_{obs} may be taken into account.
+Table 4.5(n) - Indicative number of heavy vehicles expected per year and per slow lane
+Traffic categoriesNobs per year and per slow lane
+1Roads and motorways with 2 or more
+2,0  10^{6}
+lanes per direction with high flow rates
+of lorries
+2Roads and motorways with medium0,5  10^{6}
+flow rates of lorries
+3Main roads with low flow rates of0,125  10^{6}
+lorries
+4Local roads with low flow rates of0,05  10^{6}
+lorries
+NOTE 2  Table 4.5 is not sufficient to characterise the traffic for fatigue verifications. Other parameters
+may have to be considered, for example :
+-percentages of vehicle types (see, e.g., Table 4.7), which depend on the "traffic type",
+-parameters defining the distribution of the weight of vehicles or axles of each type.
+NOTE 3  There is no general relation between traffic categories for fatigue verifications, and the loading
+classes and associated   factors mentioned in 4.2.2 and 4.3.2.
+
+NOTE 4  Intermediate values of Nobs are not excluded, but are unlikely to have significant effect on the
+fatigue life.
+(4) For the assessment of general action effects (e.g. in main girders) all fatigue load
+models should be placed centrally on the notional lanes defined in accordance with the
+principles and rules given in 4.2.4(2) and (3). The slow lanes should be identified in the
+design.
+(5) For the assessment of local action effects (e.g. in slabs) the models should be
+centered on notional lanes assumed to be located anywhere on the carriageway.
+However, where the transverse location of the vehicles for Fatigue Load Models 3, 4
+and 5 is significant for the studied effects (e.g. for orthotropic decks), a statistical
+distribution of this transverse location should be taken into account in accordance with
+Figure 4.6.
+46
+
+===== PDF p51 (printed p47) =====
+EN 1991-2:2003 (E)
+Figure 4.6 - Frequency distribution of transverse location
+of centre line of vehicle
+(6) Fatigue Load Models 1 to 4 include dynamic load amplification appropriate for
+pavements of good quality (see annex B). An additional amplification factor 
+_{fat}
+should be taken into account near expansion joints and applied to all loads :
+D
+,1301;1(4.7)
+
+^{fat}26^{fat}
+where :
+Dis the distance (m) of the cross-section under consideration from the expansion
+joint. See Figure 4.7.
+Key
+ : Additional amplification factor
+_{fat}
+D : Distance of the cross-section under consideration from the expansion joint
+Figure 4.7 - Representation of the additional amplification factor
+NOTE  A conservative, often acceptable, simplification may consist of adopting ^{}__{fat}^{}^{3,1} for any cross-
+section within 6m from the expansion joint. The dynamic additional amplification may be modified in the
+National Annex. Expression (4.7) is recommended.
+47
+
+===== PDF p52 (printed p48) =====
+EN 1991-2:2003 (E)
+4.6.2 Fatigue Load Model 1 (similar to LM1)
+(1) Fatigue Load Model 1 has the configuration of the characteristic Load Model 1
+defined in 4.3.2, with the values of the axle loads equal to 7,0_{ik}Q and the values of the
+uniformly distributed loads equal to 3,0q_{ik} and (unless otherwise specified) 3,0q_{rk}.
+NOTE  The load values for Fatigue Load Model 1 are similar to those defined for the Frequent Load
+Model. However adopting the Frequent Load Model without adjustment would have been excessively
+conservative by comparison with the other models, especially for large loaded areas. For individual
+projects, q_{rk} may be neglected.
+(2) The maximum and minimum stresses (and ) should be determined
+_{FLM}_{,}_{max}_{FLM,}_{min}
+from the possible load arrangements of the model on the bridge.
+4.6.3 Fatigue Load Model 2 (set of "frequent" lorries)
+(1) Fatigue Load Model 2 consists of a set of idealised lorries, called "frequent" lorries,
+to be used as defined in (3) below.
+(2) Each “frequent lorry” is defined by :
+–the number of axles and the axle spacing (Table 4.6, columns 1+2),
+–the frequent load of each axle (Table 4.6, column 3),
+–the wheel contact areas and the transverse distance between wheels (column 4 of
+Table 4.6 and Table 4.8).
+(3) The maximum and minimum stresses should be determined from the most severe
+effects of different lorries, separately considered, travelling alone along the appropriate
+lane.
+NOTE When some of these lorries are obviously the most critical, the others may be disregarded.
+48
+
+===== PDF p53 (printed p49) =====
+EN 1991-2:2003 (E)
+Table 4.6 - Set of “frequent” lorries
+1234
+LORRYAxle
+Frequent
+Wheel
+type (see
+SILHOUETTEspacing
+axle loads
+(m)
+(kN)
+Table 4.8)
+4,590A
+190B
+4,2080
+A
+1,30140
+B
+140
+B
+A
+90
+3,20
+B
+180
+5,20
+C
+120
+1,30
+C
+120
+1,30
+C
+120
+A
+90
+3,40
+B
+190
+6,00
+B
+140
+1,80
+B
+140
+A
+90
+4,80
+B
+180
+3,60
+C
+120
+4,40
+C
+110
+1,30
+C
+110
+4.6.4 Fatigue Load Model 3 (single vehicle model)
+(1) This model consists of four axles, each of them having two identical wheels. The
+geometry is shown in Figure 4.8. The weight of each axle is equal to 120 kN, and the
+contact surface of each wheel is a square of side 0,40 m.
+Key
+w_l : Lane width
+X : Bridge longitudinal axis
+Figure 4.8 - Fatigue Load Model 3
+49
+
+===== PDF p54 (printed p50) =====
+EN 1991-2:2003 (E)
+(2) The maximum and minimum stresses and the stress ranges for each cycle of stress
+fluctuation, i.e. their algebraic difference, resulting from the transit of the model along
+the bridge should be calculated.
+(3) Where relevant, two vehicles in the same lane should be taken into account.
+NOTE  The conditions of application of this rule may be defined in the National Annex or for the
+individual project. Possible recommended conditions are given hereafter :
+–one vehicle is as defined in (1) above ;
+–the geometry of the second vehicle is as defined in (1) above and the weight of each axle is equal to
+36 kN (instead of 120 kN) ;
+–the distance between the two vehicles, measured from centre to centre of vehicles, is not less than 40
+m.
+4.6.5 Fatigue Load Model 4 (set of "standard" lorries)
+(1) Fatigue Load Model 4 consists of sets of standard lorries which together produce
+effects equivalent to those of typical traffic on European roads. A set of lorries
+appropriate to the traffic mixes predicted for the route as defined in Tables 4.7 and 4.8
+should be taken into account.
+50
+
+===== PDF p55 (printed p51) =====
+EN 1991-2:2003 (E)
+Table 4.7 - Set of equivalent lorries
+VEHICLE TYPETRAFFIC TYPE
+1234567
+LongMediumLocal
+distancedistancetraffic
+Axle
+Equivalent
+LorryLorryLorryWheel
+spacing
+axle
+percentagepercentagepercentagetype
+LORRY
+(m)
+loads
+(kN)
+4,57020,040,080,0A
+130B
+4,2070
+5,010,05,0A
+1,30120
+B
+120
+B
+50,030,05,0A
+3,20
+70
+B
+5,20
+150
+C
+1,30
+90
+C
+1,30
+90
+C
+90
+15,015,05,0A
+3,40
+70
+B
+6,00
+140
+B
+1,80
+90
+B
+90
+10,05,05,0A
+70
+4,80
+B
+130
+3,60
+C
+90
+4,40
+C
+80
+1,30
+C
+80
+NOTE 1  This model, based on five standard lorries, simulates traffic which is deemed to produce fatigue
+damage equivalent to that due to actual traffic of the corresponding category defined in Table 4.5.
+NOTE 2  Other standard lorries and lorry percentages may be defined for the individual project or in the
+National Annex.
+NOTE 3  For the selection of a traffic type, it may broadly be considered that :
+- "Long distance" means hundreds of kilometres,
+- "Medium distance" means 50 to 100 km,
+- "Local traffic" means distances less than 50 km.
+In reality, mixture of traffic types may occur.
+51
+
+===== PDF p56 (printed p52) =====
+EN 1991-2:2003 (E)
+Table 4.8 - Definition of wheels and axles
+WHEEL/GEOMETRICAL DEFINITION
+AXLE TYPE
+A
+B
+C
+(2) Each standard lorry is defined by :
+–the number of axles and the axle spacing (Table 4.7, columns 1+2),
+–the equivalent load of each axle (Table 4.7, column 3)
+–the wheel contact areas and the transverse distances between wheels, in accordance
+with column 7 of Table 4.7. and Table 4.8.
+(3) The calculations should be based on the following procedure :
+–the percentage of each standard lorry in the traffic flow should be selected from
+Table 4.7. columns 4, 5 or 6 as relevant ;
+–the total number of vehicles per year to be considered for the whole carriageway
+N_{obs} should be defined ;
+NOTE  Recommended values are given in Table 4.5.
+–each standard lorry is considered to cross the bridge in the absence of any other
+vehicle.
+(4) The stress range spectrum and the corresponding number of cycles from each
+fluctuation in stress during the passage of individual lorries on the bridge should be the
+Rainflow or the Reservoir counting method.
+52
+
+===== PDF p57 (printed p53) =====
+EN 1991-2:2003 (E)
+NOTE  For verification rules, see EN 1992 to EN 1999
+4.6.6 Fatigue Load Model 5 (based on recorded road traffic data)
+(1) Fatigue Load Model 5 consists of the direct application of recorded traffic data,
+supplemented, if relevant, by appropriate statistical and projected extrapolations.
+NOTE  For the use of this model, see the National Annex. Guidance for a complete specification and the
+application of such a model is given in annex B.
+4.7 Actions for accidental design situations
+4.7.1 General
+(1)P Loads due to road vehicles in accidental design situations shall be taken into
+account where relevant, resulting from :
+–vehicle collision with bridge piers, soffit of bridge or decks,
+–the presence of heavy wheels or vehicle on footways (effects of heavy wheels or
+vehicle on footways shall be considered for all road bridges where footways are not
+protected by an effective rigid road restraint system),
+–vehicle collision with kerbs, vehicle parapets and structural components (effects of
+vehicle collision with vehicle parapets and safety barriers shall be considered for all
+road bridges where such road restraint systems are provided on the bridge deck ;
+effects of vehicle collision with kerbs shall be considered in all cases).
+4.7.2 Collision forces from vehicles under the bridge
+NOTE  See 5.6.2 and 6.7.2, and EN 1990, A2.
+4.7.2.1 Collision forces on piers and other supporting members
+(1) Forces due to the collision of abnormal height or aberrant road vehicles with piers or
+with the supporting members of a bridge should be taken into account.
+NOTE  The National Annex may define :
+–rules to protect the bridge from vehicular collision forces,
+–when vehicular collision forces are to be taken into account (e.g. with reference to a safety distance
+between piers and the edge of the carriageway),
+–the magnitude and location of vehicular collision forces,
+–and also the limit states to be considered.
+For stiff piers the following minimum values are recommended :
+a)Impact force : 1000 kN in the direction of vehicle travel or 500 kN perpendicular to that direction ;
+b)Height above the level of adjacent ground surface : 1,25 m.
+See also EN 1991-1-7.
+4.7.2.2 Collision forces on decks
+(1) If relevant the vehicle collision force should be specified.
+NOTE 1  The National Annex may define the collision force on decks, possibly in relation to vertical
+clearance and other forms of protection. See EN 1991-1-7.
+53
+
+===== PDF p58 (printed p54) =====
+EN 1991-2:2003 (E)
+NOTE 2  Collision loads on bridge decks and other structural components over roads may vary widely
+depending on structural and non-structural parameters, and their conditions of applicability. The
+possibility of collision by vehicles having an abnormal or illegal height may have to be envisaged, as well
+as a crane swinging up while a vehicle is moving. Preventive or protective measures may be introduced as
+an alternative to designing for collision forces.
+4.7.3 Actions from vehicles on the bridge
+4.7.3.1 Vehicle on footways and cycle tracks on road bridges
+(1) If a safety barrier of an appropriate containment level is provided, wheel or vehicle
+loading beyond this protection need not be taken into account.
+NOTE  Containment levels for safety barriers are defined in EN 1317-2.
+(2) Where the protection mentioned in (1) is provided, one accidental axle load
+corresponding to Q (see 4.3.2) should be so placed and oriented on the unprotected
+_{Q2}_{2k}
+parts of the deck so as to give the most adverse effect adjacent to the safety barrier as
+shown, for example, in Figure 4.9. This axle load should not be taken into account
+simultaneously with any other variable load on the deck. A single wheel alone should be
+taken into account if geometrical constraints make a two-wheel arrangement impossible.
+Beyond the vehicle restraint system, the characteristic variable concentrated load
+defined in 5.3.2.2 should be applied, if relevant, separately from the accidental load.
+Key
+(1)Pedestrian parapet (or vehicle parapet if a safety barrier is not provided)
+(2)Safety barrier
+(3)Carriageway
+Figure 4.9 - Examples showing locations of loads from vehicles on footways and
+cycle tracks of road bridges
+54
+
+===== PDF p59 (printed p55) =====
+EN 1991-2:2003 (E)
+(3) In the absence of the protection mentioned in (1), the rules given in (2) are
+applicable up to the edge of the deck where a vehicle parapet is provided.
+4.7.3.2 Collision forces on kerbs
+(1) The action from vehicle collision with kerbs or pavement upstands should be taken
+as a lateral force equal to 100 kN acting at a depth of 0,05 m below the top of the kerb.
+This force should be considered as acting on a line 0,5 m long and is transmitted by the
+kerbs to the structural members supporting them. In rigid structural members, the load
+should be assumed to have an angle of dispersal of 45°. When unfavourable, a vertical
+traffic load acting simultaneously with the collision force equal to ,075Q (see
+_{Q1}_{1k}
+Figure 4.10) should be taken into account.
+Key
+(1)Footway
+(2)Kerb
+Figure 4.10 - Definition of vehicle collision forces on kerbs
+4.7.3.3 Collision forces on vehicle restraint systems
+(1) For structural design, horizontal and vertical forces transferred to the bridge deck by
+vehicle restraint systems should be taken into account.
+NOTE 1 The National Annex may define and select classes of collision forces and associated conditions
+of application. In the following, 4 recommended classes of values for the transferred horizontal force are
+given :
+Table 4.9 (n) – Recommended classes for the horizontal force transferred by vehicle restraint systems
+Recommended classHorizontal force (kN)
+A100
+B200
+C400
+D600
+55
+
+===== PDF p60 (printed p56) =====
+EN 1991-2:2003 (E)
+The horizontal force, acting transversely, may be applied 100 mm below the top of the selected vehicle
+restraint system or 1,0 m above the level of the carriageway or footway, whichever is the lower, and on a
+line 0,5 m long.
+NOTE 2  The values of the horizontal forces given for the classes A to D derive from measurements
+during collision tests on real vehicle restraint systems used for bridges. There is no direct correlation
+between these values and performance classes of vehicle restraint systems. The proposed values depend
+rather on the stiffness of the connection between the vehicle restraint system and the kerb or the part of
+the bridge to which it is connected. A very strong connection leads to the horizontal force given for class
+D. The lowest horizontal force derives from measurements for a vehicle restraint system with a weak
+connection. Such systems are frequently used for a steel vehicle restraint systems according to a
+performance class H2 according to EN 1317-2. A very weak connection may lead to the horizontal force
+given for class A.
+NOTE 3  The vertical force acting simultaneously with the horizontal collision force may be defined in
+the National Annex. The recommended values may be taken equal to _{,0}_{75}^{}_{Q1}_{Q}_{1k}. The calculations taking
+account of horizontal and vertical forces may be replaced, when possible, by detailing measures (for
+example, design of reinforcement).
+(2) The structure supporting the vehicle parapet should be designed to sustain locally an
+accidental load effect corresponding to at least 1,25 times the characteristic local
+resistance of vehicle parapet (e.g. resistance of the connection of the parapet to the
+structure) and need not be combined with any other variable load.
+NOTE  This design load effect may be defined in the National Annex. The value given in this clause
+(1,25) is a recommended minimum value.
+4.7.3.4 Collision forces on structural members
+(1) The vehicle collision forces on unprotected structural members above or beside the
+carriageway levels should be taken into account.
+NOTE  These forces may the defined in the National Annex. It is recommended that they may be the
+same as defined in 4.7.2.1(1), acting 1,25 m above the carriageway level. However, when additional
+protective measures between the carriageway and these members are provided, this force may be reduced
+for the individual project.
+(2) These forces should not be considered to act simultaneously with any variable load.
+NOTE  For some intermediate members where damage to one of which would not cause collapse (e.g.
+hangers or stays), smaller forces may be defined for the individual project.
+4.8 Actions on pedestrian parapets
+(1) For structural design, forces that are transferred to the bridge deck by pedestrian
+parapets should be taken into account as variable loads and defined, depending on the
+selected loading class of the parapet.
+NOTE 1  For loading classes of pedestrian parapets, see EN 1317-6. For bridges, class C is the
+recommended minimum class.
+NOTE 2  The forces transferred to the bridge deck by pedestrian parapets may be defined with their
+classification for the individual project or in the National Annex in accordance with EN 1317-6. A line
+force of 1,0 kN/m acting, as a variable load, horizontally or vertically on the top of the parapet is a
+recommended minimum value for footways or footbridges. For service side paths, the recommended
+56
+
+===== PDF p61 (printed p57) =====
+EN 1991-2:2003 (E)
+minimum value is 0,8 kN/m. Exceptional and accidental cases are not covered by these recommended
+minimum values.
+(2) For the design of the supporting structure, if pedestrian parapets are adequately
+protected against vehicle collision, the horizontal actions should be considered as
+simultaneous with the uniformly distributed vertical loads defined in 5.3.2.1.
+NOTE  Pedestrian parapets can be considered as adequately protected only if the protection satisfies the
+requirements for the individual project.
+(3) Where pedestrian parapets cannot be considered as adequately protected against
+vehicle collisions, the supporting structure should be designed to sustain an accidental
+load effect corresponding to 1,25 times the characteristic resistance of the parapet,
+exclusive of any variable load.
+NOTE  This design load effect may be defined in the National Annex. The value given in this clause
+(1,25) is recommended.
+4.9 Load models for abutments and walls adjacent to bridges
+4.9.1 Vertical loads
+(1) The carriageway located behind abutments, wing walls, side walls and other parts of
+the bridge in contact with earth, should be loaded with appropriate models.
+NOTE 1These appropriate load models may be defined in the National Annex. The use of Load
+Model 1, defined in 4.3.2, is recommended, but, for simplicity, the tandem system loads may be replaced
+by an equivalent uniformly distributed load, noted q_eq, spread over an appropriate relevant rectangular
+surface depending on the dispersal of the loads through the backfill or earth.
+NOTE 2 For the dispersal of the loads through the backfill or earth, see EN 1997. In the absence of
+any other rule, if the backfill is properly consolidated, the recommended value of the dispersal angle from
+to the vertical is equal to 30°. With such a value, the surface on which q_eq is applied may be taken as a
+rectangular surface 3 m wide and 2,20 m long .
+(2) Representative values of the load model other than the characteristic values should
+not be considered.
+4.9.2 Horizontal force
+(1) No horizontal force should be taken into account at the surfacing level of the
+carriageway over the backfill.
+(2) For the design of abutment upstand walls (see Figure 4.11), a longitudinal braking
+force should be taken into account with a characteristic value equal to 6,0Q, acting
+_{Q1}_{1k}
+simultaneously with the Q axle loading of Load Model Number 1 and with the
+_{Q1}_{1k}
+earth pressure from the backfill. The backfill should be assumed not to be loaded
+simultaneously.
+57
+
+===== PDF p62 (printed p58) =====
+EN 1991-2:2003 (E)
+Key
+(1)Upstand wall
+(2)Bridge deck
+(3)Abutment
+Figure 4.11 - Definition of loads on upstand walls
+58
+
+===== PDF p63 (printed p59) =====
+EN 1991-2:2003 (E)
+Section 5 Actions on footways, cycle tracks and footbridges
+5.1 Field of application
+(1) Load models defined in this section are applicable to footways, cycle tracks and
+footbridges.
+(2) The uniformly distributed load q_{fk} (defined in 5.3.2.1) and the concentrated load
+Q_{fwk} (defined in 5.3.2.2) should be used for road and railway bridges as well as for
+footbridges, where relevant (see 4.5, 4.7.3 and 6.3.6.2(1)). All other variable actions and
+actions for accidental design situations defined in this section are intended only for
+footbridges.
+NOTE 1  For loads on access steps, see 6.3 in EN 1991-1-1.
+NOTE 2  For large footbridges (for example more than 6 m width) load models defined in this section
+may not be appropriate and then complementary load models, with associated combination rules, may
+have to be defined for the individual project. Indeed, various human activities may take place on wide
+footbridges.
+(3) Models and representative values given in this section should be used for
+serviceability and ultimate limit state calculations excluding fatigue limit states.
+(4) For calculations relating to the vibration of pedestrian bridges and based on dynamic
+analysis, see 5.7. For all other calculations of load effects to be performed for any
+bridge type, the models and values given in this section include the dynamic
+amplification effects, and the variable actions should be treated as static.
+(5) The effects of loads on construction sites are not intended to be covered by the load
+models given in this section and should be separately specified, where relevant.
+5.2 Representation of actions
+5.2.1 Models of the loads
+(1) The imposed loads defined in this section result from pedestrian and cycle traffic,
+minor common construction and maintenance loads (e.g. service vehicles), and
+accidental situations. These loads give rise to vertical and horizontal, static and dynamic
+forces.
+NOTE 1  Loads due to cycle traffic are generally much lower than those due to pedestrian traffic, and the
+values given in this section are based on the frequent or occasional presence of pedestrians on cycle lanes.
+Special consideration may need to be given to loads due to horses or cattle for individual projects.
+NOTE 2  The load models defined in this section do not describe actual loads. They have been selected so
+that their effects (with dynamic amplification included where mentioned) represent the effects of actual
+traffic.
+59
+
+===== PDF p64 (printed p60) =====
+EN 1991-2:2003 (E)
+(2) Actions for accidental design situations due to collision should be represented by
+static equivalent loads.
+5.2.2 Loading classes
+(1) Loads on footbridges may differ depending on their location and on the possible
+traffic flow of some vehicles. These factors are mutually independent and are
+considered in various clauses given below. Therefore no general classification of these
+bridges needs to be defined.
+5.2.3 Application of the load models
+(1) The same models, service vehicle excepted (see 5.3.2.3), should be used for
+pedestrian and cycle traffic on footbridges, on the areas of the deck of road bridges
+limited by pedestrian parapets and not included in the carriageway as defined in 1.4.2
+(footways as defined in this Part of EN 1991) and on the footpaths of railway bridges.
+(2) Other appropriate models should be defined for inspection gangways within the
+bridges and for platforms on railway bridges.
+NOTE  Such models can be defined in the National Annex or for the individual project. The
+recommended models, to be used separately in order to get the most unfavourable effects, are an
+uniformly distributed load of 2 kN/m^{2} and a concentrated load of 3 kN applicable to a square surface of
+0,200,20 m^{2}.
+(3) For each individual application, the models of vertical loads should be applied
+anywhere within the relevant areas so that the most adverse effect is obtained.
+NOTE  In other terms, these actions are free actions.
+5.3 Static models for vertical loads - characteristic values
+5.3.1 General
+(1) Characteristic loads are intended for the determination of pedestrian or cycle-track
+static load effects associated with ultimate limit-states verifications and particular
+serviceability verifications.
+(2) Three models, mutually exclusive, should be taken into account, as relevant. They
+consist of :
+–a uniformly distributed load, q_{fk}
+–a concentrated load Q_{fwk}, and
+–loads representing service vehicles, Q_{serv}.
+(3) The characteristic values of these load models should be used for both persistent and
+transient design situations.
+60
+
+===== PDF p65 (printed p61) =====
+EN 1991-2:2003 (E)
+5.3.2 Load Models
+5.3.2.1 Uniformly distributed load
+(1) For road bridges supporting footways or cycle tracks, a uniformly distributed load
+q_{fk} should be defined (Figure 5.1).
+Figure 5.1 - Characteristic load on a footway (or cycle track)
+NOTE  The characteristic value q_{fk} may be defined in the National Annex or for the individual project.
+The recommended value is q_{fk} = 5 kN/m^{2}.
+(2) For the design of footbridges, a uniformly distributed load q should be defined and
+applied only in the unfavourable parts of the influence surface, longitudinally and^{fk}
+transversally.
+NOTE  Load Model 4 (crowd loading) defined in 4.3.5, corresponding to _{q}^{}_{5}_{kN/m}^{2}, may be specified
+to cover the static effects of a continuous dense crowd where such a risk exists. Where the application of^{fk}
+Load Model 4 defined in 4.3.5 is not required for footbridges, the recommended value for _{q}_{fk}is :
+120
+q0,2kN/m^{2}
+L^{fk}30
+q_{fk}5,2kN/m^{2}; q_{fk}0,5kN/m^{2}(5.1)
+where :
+Lis the loaded length in [m].
+5.3.2.2 Concentrated load
+(1) The characteristic value of the concentrated load Q_{fwk} should be taken equal to 10
+kN acting on a square surface of sides 0,10 m.
+NOTE  The characteristic value of the load as well as the dimensions may be adjusted in the National
+Annex. The values in this clause are recommended.
+(2) Where, in a verification, general and local effects can be distinguished, the
+concentrated load should be taken into account only for local effects.
+61
+
+===== PDF p66 (printed p62) =====
+EN 1991-2:2003 (E)
+(3) If, for a footbridge, a service vehicle, as mentioned in 5.3.2.3 is specified,
+Q_{fwk}should not be considered.
+5.3.2.3 Service vehicle
+(1)P When service vehicles are to be carried on a footbridge or footway, one service
+vehicle Q_{serv} shall be taken into account.
+NOTE 1This vehicle may be a vehicle for maintenance, emergencies (e.g. ambulance, fire) or other
+services. The characteristics of this vehicle (axle weight and spacing, contact area of wheels), the
+dynamic amplification and all other appropriate loading rules may be defined for the individual project or
+in the National Annex. If no information is available and if no permanent obstacle prevents a vehicle
+being driven onto the bridge deck, the use of the vehicle defined in 5.6.3 as the service vehicle
+(characteristic load) is recommended ; in this case, there will be no need to apply 5.6.3, i.e. to consider the
+same vehicle as accidental.
+NOTE 2Service vehicle needs not be considered if permanent provisions are made to prevent access
+of all vehicles to the footbridge.
+NOTE 3Several service vehicles, mutually exclusive, may have to be taken into account and may be
+defined for the individual project.
+5.4 Static model for horizontal forces - Characteristic values
+(1) For footbridges only, a horizontal force Q should be taken into account, acting
+along the bridge deck axis at the pavement level.^{flk}
+(2) The characteristic value of the horizontal force should be taken equal to the greater
+of the following two values :
+–10 per cent of the total load corresponding to the uniformly distributed load (5.3.2.1),
+–60 per cent of the total weight of the service vehicle, if relevant (5.3.2.3-(1)P).
+NOTE  The characteristic value of the horizontal force may be defined in the National Annex or for the
+individual project. The values in this clause are recommended.
+(3) The horizontal force is considered as acting simultaneously with the corresponding
+vertical load, and in no case with the concentrated load Q_{fwk}.
+NOTE  This force is normally sufficient to ensure the horizontal longitudinal stability of footbridges. It
+does not ensure horizontal transverse stability, which should be ensured by considering other actions or
+by appropriate design measures.
+5.5 Groups of traffic loads on footbridges
+(1)When relevant, the vertical loads and horizontal forces due to traffic should be taken
+into account by considering groups of loads defined in Table 5.1. Each of these groups
+of loads, which are mutually exclusive, should be considered as defining a characteristic
+action for combination with non–traffic loads.
+62

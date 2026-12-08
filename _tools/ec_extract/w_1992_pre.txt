@@ -1,0 +1,189 @@
+### ANCHOR ^5\.8\.3 Simplified criteria  (recon line 1552)
+additional first order effects based on geometric imperfections, see 5.2.  
+(6)  Second order effects may be ignored if they are less than 10 % of the corresponding first 
+order effects. Simplified criteria are given for isolated members in 5.8.3.1 and for structures in 
+5.8.3.3. 
+5.8.3 Simplified criteria for second order effects 
+5.8.3.1 Slenderness criterion for isolated members 
+(1)  As an alternative to 5.8.2 (6), second order effects may be ignored if the slenderness λ (as 
+defined in 5.8.3.2) is below a certain value _{Note:}_{follows from: }_{λ}_{where:  }_{lim}_{  The value of }_{ = 20}_{A}_{⋅}_{A}_{= 1 / (1+0,2}_{⋅}_{B}_{⋅}_{C}_{/}_{√}_{λ}_{n }_{lim}_{ for use in a Country may be found in its National Annex.  The recommended value }_{ϕ}_{ef}_{)}_{  (if }_{ϕ}_{ef}_{ is not known, }_limλ_{A}.  _{ = 0,7 may be used) }_{  (5.13N) }
+B = 1+2ω(if ω is not known, B = 1,1 may be used) 
+C = 1,7 - r_m(if r_m is not known, C = 0,7 may be used)
+ϕ_efeffective creep ratio; see 5.8.4; 
+ω= A_sf_yd / (A_cf_cd); mechanical reinforcement ratio; 
+A_sis the total area of longitudinal reinforcement 
+n= N_Ed / (A_cf_cd); relative normal force 
+r_m= M_01/M_02; moment ratio 
+M_01, M_02  are the first order end moments, ⏐M_02⏐≥⏐M_01⏐
+If the end moments M_01 and M_02 give tension on the same side, r_m should be taken positive (i.e. C ≤ 1,7), 
+otherwise negative (i.e. C > 1,7).  
+In the following cases, r_m should be taken as 1,0 (i.e. C = 0,7): 
+- for braced members in which the first order moments arise only from or predominantly due to imperfections 
+or transverse loading 
+-for unbraced members in general
+65
+
+===== PDF p70 (printed p66) =====
+EN 1992-1-1:2004 (E)
+(2)  In cases with biaxial bending, the slenderness criterion may be checked separately for each 
+direction. Depending on the outcome of this check, second order effects (a) may be ignored in 
+both directions, (b) should be taken into account in one direction, or (c) should be taken into 
+account in both directions. 
+5.8.3.2  Slenderness and effective length of isolated members 
+(1)  The slenderness ratio is defined as follows: 
+λ = l_0 / i  (5.14) 
+where: 
+l_0 is the effective length, see 5.8.3.2 (2) to (7)  
+iis the radius of gyration of the uncracked concrete section 
+(2)  For a general definition of the effective length, see 5.8.1. Examples of effective length for 
+isolated members with constant cross section are given in Figure 5.7.  
+θ
+l
+θ
+M
+a) l_0 = l    b) l_0 = 2l   c) l_0 = 0,7l     d) l_0 = l / 2   e) l_0 = l      f) l /2 <l_0< l    g) l_0 > 2l 
+Figure 5.7:  Examples of different buckling modes and corresponding effective 
+lengths for isolated members
+(3)  For compression members in regular frames, the slenderness criterion (see 5.8.3.1) should 
+be checked with an effective length l_0 determined in the following way: 
+Braced members (see Figure 5.7 (f)): 
+⎛
+⎞
+⎛
+⎞
+kk
+⎜
+⎜
+⋅⎟⎟+
++
+l = 0,5l⋅⎟
+2
+1^{1}1  (5.15) 
+⎜
+⎟^{0}
+⎜
++
+
+### ANCHOR ^5\.10\.1 General  (recon line 2040)
+supporting structures. 
+5.10 Prestressed members and structures 
+5.10.1 General 
+(1)P  The prestress considered in this Standard is that applied to the concrete by stressed 
+tendons. 
+(2)  The effects of prestressing may be considered as an action or a resistance caused by 
+prestrain and precurvature.  The bearing capacity should be calculated accordingly. 
+75
+
+===== PDF p80 (printed p76) =====
+EN 1992-1-1:2004 (E)
+(3)  In general prestress is introduced in the action combinations defined in EN 1990 as part of 
+the loading cases and its effects should be included in the applied internal moment and axial 
+force. 
+(4)  Following the assumptions of (3) above, the contribution of the prestressing tendons to the 
+resistance of the section should be limited to their additional strength beyond prestressing.  This 
+may be calculated assuming that the origin of the stress/strain relationship of the tendons is 
+displaced by the effects of prestressing. 
+(5)P  Brittle failure of the member caused by failure of prestressing tendons shall be avoided. 
+(6)  Brittle failure should be avoided by one or more of the following methods: 
+Method A: Provide minimum reinforcement in accordance with 9.2.1. 
+Method B: Provide pretensioned bonded tendons. 
+Method C: Provide easy access to prestressed concrete members in order to check and 
+control the condition of tendons by non-destructive methods or by monitoring. 
+Method D: Provide satisfactory evidence concerning the reliability of the tendons. 
+Method E: Ensure that if failure were to occur due to either an increase of load or a 
+reduction of prestress under the frequent combination of actions, cracking would 
+occur before the ultimate capacity would be exceeded, taking account of moment 
+redistribution due to cracking effects. 
+5.10.2   Prestressing force during tensioning ^{Note:}^{  The selection of Methods to be used in a Country may be found in its National Annex. }
+5.10.2.1  Maximum stressing force 
+(1)P  The force applied to a tendon, P_max (i.e. the force at the active end during tensioning) shall 
+not exceed the following value_:
+P_max = A_p⋅_p,maxσ  (5.41) 
+where: 
+A_p is the cross-sectional area of the tendon 
+σ_p,max is the maximum stress applied to the tendon 
+= min { _{Note:}_{  The values of }_{k}_{1 }k_1_{and }· f_pk _{k}_{2}; _{ for use in a Country may be found in its National Annex.  The recommended }k_2· f_p0,1k} 
+(2)  Overstressing is permitted if the force in the jack can be measured to an accuracy of ^{values are }^{k}^{1 }^{= 0,8 and }^{k}^{2 }^{= 0,9 }± 5 % 
+of the final value of the prestressing force.  In such cases the maximum prestressing force P_max
+may be increased to k_3· f_p0,1k (e.g. for the occurrence of an unexpected high friction in long-line 
+pretensioning). _{0,95. }_{Note:}_{ The values of }_{k}_{3 }_{ for use in a Country may be found in its National Annex. The recommended value is }
+76 
+
+===== PDF p81 (printed p77) =====
+EN 1992-1-1:2004 (E)
+5.10.2.2  Limitation of concrete stress 
+(1)P  Local concrete crushing or splitting at the end of  pre- and post-tensioned members shall 
+be avoided. 
+(2) Local concrete crushing or splitting behind post-tensioning anchors should be avoided in 
+accordance with the relevant European Technical Approval. 
+(3)  The strength of concrete at application of or transfer of prestress should not be less than 
+the minimum value defined in the relevant European Technical Approval.  
+(4)  If prestress in an individual tendon is applied in steps, the required concrete strength may 
+be reduced. The minimum strength f_cm(t) at the time t should be k_4 [%] of the required concrete 
+strength for full prestressing given in the European Technical Approval. Between the minimum 
+strength and the required concrete strength for full prestressing, the prestress may be 
+interpolated between _{Note:}_{  The values of }_{k}k_5_{and }_{k}_{ for use in a Country may be found in its National Annex.  The recommended } [%] and 100% of the full prestressing. 
+(5)  The concrete compressive stress in the structure resulting from the prestressing force and ^{value for }^{k}^{4 }^{ is 50 and for }^{4}^{k}^{5 }^{is 30.}^{5}
+other loads acting at the time of tensioning or release of prestress, should be limited to: 
+σ_c≤ 0,6 f_ck(t)   (5.42) 
+where f_ck(t) is the characteristic compressive strength of the concrete at time t when it is 
+subjected to the prestressing force. 
+For pretensioned elements the stress at the time of transfer of prestress may be increased to 
+k_6· f_ck(t), if it can be justified by tests or experience that longitudinal cracking is prevented. 
+k_{0,7. }_Note:_  The value of _6 _for use in a Country may be found in its National Annex. The recommended value is 
+If the compressive stress permanently exceeds 0,45 f_ck(t) the non-linearity of creep should be 
+taken into account. 
+5.10.2.3  Measurements 
+(1)P  In post-tensioning the prestressing force and the related elongation of the tendon shall be 
+checked by measurements and the actual losses due to friction shall be controlled. 
+5.10.3 Prestress force 
+(1)P  At a given time t and distance x (or arc length) from the active end of the tendon the mean 
+prestress force P_m,t(x) is equal to the maximum force P_max imposed at the active end, minus the 
+immediate losses and the time dependent losses (see below). Absolute values are considered 
+for all the losses. 
+(2) The value of the initial prestress force P_m0(x) (at time t = t0) applied to the concrete 
+immediately after tensioning and anchoring (post-tensioning) or after transfer of prestressing 
+(pre-tensioning) is obtained by subtracting from the force at tensioning P_max the immediate 
+losses ∆P_i(x) and should not exceed the following value: 
+77
+
+===== PDF p82 (printed p78) =====
+EN 1992-1-1:2004 (E)
+P_m0(x) = A_p ⋅_pm0σ(x)    (5.43) 
+where: 
+σ_pm0(x)  is the stress in the tendon immediately after tensioning or transfer 
+= min { _{Note:}_{  The values of }_{k}_{and }k_7_{k}· f_pk _{ for use in a Country may be found in its National Annex.  The recommended };k_8f_p0,1k} 
+(3)   When determining the immediate losses ^{value for }^{k}^{7 }^{ is 0,75 and for }^{7 }^{k}^{8 }^{8}^{is 0,85 }∆P_i(x) the following immediate influences should 
+be considered for pre-tensioning and post-tensioning where relevant (see 5.10.4 and 5.10.5): 
+losses due to elastic deformation of concrete ^{- }∆P_el
+losses due to short term relaxation ^{- }∆P_r
+losses due to friction ^{- }∆P_µ(x) 
+losses due to anchorage slip ^{- }∆P_sl
+(4)  The mean value of the prestress force P_m,t(x) at the time t>t0  should be determined with 
+respect to the prestressing method. In addition to the immediate losses given in (3) the time-
+dependent losses of prestress ∆P_c+s+r(x)(see 5.10.6) as a result of creep and shrinkage of the 
+concrete and the long term relaxation of the prestressing steel should be considered and P_m,t(x) 
+= P_m0(x) - ∆P_c+s+r(x). 
+5.10.4 Immediate losses of prestress for pre-tensioning 
+(1)  The following losses occurring during pre-tensioning should be considered: 
+(i) during the stressing process: loss due to friction at the bends (in the case of curved wires 
+or strands) and losses due to wedge draw-in of the anchorage devices. 
+(ii)  before the transfer of prestress to concrete: loss due to relaxation of the pretensioning  
+tendons during the period which elapses between the tensioning of the tendons and 
+prestressing of the concrete.  _{Note:}_{  In case of heat curing, losses due to shrinkage and relaxation are modified and should be assessed }
+(iii)  at the transfer of prestress to concrete: loss due to elastic deformation of concrete as ^{accordingly; direct thermal effect should also be considered (see Annex D) }
+the result of the action of pre-tensioned tendons when they are released from the 
+anchorages. 
+5.10.5  Immediate losses of prestress for post-tensioning 
+5.10.5.1 Losses due to the instantaneous deformation of concrete
+(1)Account should be taken of the loss in tendon force corresponding to the deformation of 
+concrete, taking account the order in which the tendons are stressed. 
+(2)  This loss, ∆P_e_l, may be assumed as a mean loss in each tendon as follows: 
+()
+⎤
+∆σ
+⎡⋅jt
+∑
+∆_{el}_{p}_{p}^{c}(5.44) 
+P=A⋅E⋅
+⎢⎣

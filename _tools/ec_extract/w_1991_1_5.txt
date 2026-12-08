@@ -1,0 +1,133 @@
+### ANCHOR ^5\.1 General  (recon line 11)
+EN 1991-1-5: 2003 (E)
+Section 5 Temperature changes in buildings 
+5.1 General 
+(1)P Thermal actions on buildings due to climatic and operational temperature 
+changes shall be considered in the design of buildings where there is a possibility of 
+the ultimate or serviceability limit states being exceeded due to thermal movement 
+and/or stresses. 
+NOTE 1: Volume changes and/or stresses due to temperature changes may also be 
+influenced by: 
+a) shading of adjacent buildings, 
+b) use of different materials with different thermal expansion coefficients and heat transfer, 
+c) use of different shapes of cross-section with different uniform temperature. 
+NOTE 2: Moisture and other environmental factors may also affect the volume changes of 
+elements. 
+5.2 Determination of temperatures 
+(1) Thermal actions on buildings due to climatic and operational temperature 
+changes should be determined in accordance with the principles and rules provided 
+in this Section taking into account national (regional) data and experience. 
+(2)P The climatic effects shall be determined by considering the variation of shade air 
+temperature and solar radiation. Operational effects (due to heating, technological or 
+industrial processes) shall be considered in accordance with the particular project. 
+(3)P In accordance with the temperature components given in Section 4, climatic and 
+operational thermal actions on a structural element shall be specified using the 
+following basic quantities: 
+a) A uniform temperature component ∆T_{u} given by the difference between the 
+average temperature T of an element and its initial temperature T_{0}. 
+b) A linearly varying temperature component given by the difference ∆T_{M} between 
+the temperatures on the outer and inner surfaces of a cross section, or on the 
+surfaces of individual layers. 
+c) A temperature difference ∆T_{p} of different parts of a structure given by the 
+difference of average temperatures of these parts. 
+∆_NOTE: Values of  T_{M}_  and  ∆T_{p}_  may be provided for the particular project.
+(4) In addition to ∆T_{u}, ∆T_{M} and ∆T_{p}, local effects of thermal actions should be 
+considered where relevant (e.g. at supports or fixings of structural and cladding 
+17 
+
+===== PDF p22 (printed p18) =====
+EN 1991-1-5: 2003 (E)
+elements). Adequate representation of thermal actions should be defined taking into 
+account the location of the building and structural detailing.  
+(5) The uniform temperature component of a structural element ∆T_u is defined as: 
+∆T_{u} = T – T_{0}(5.1) 
+where: 
+T  is an average temperature of a structural element due to climatic temperatures 
+in winter or summer season and due to operational temperatures. 
+(6) The quantities ∆T_u, ∆T_M, ∆T_p, and T should be determined in accordance with the 
+principles provided in 5.3 using regional data. When regional data are not available, 
+the rules in 5.3 may be applied. 
+5.3 Determination of temperature profiles 
+(1) The temperature T in Expression (5.1) should be determined as the average 
+temperature of a structural element in winter or summer using a temperature profile. 
+In the case of a sandwich element T is the average temperature of a particular layer. 
+NOTE 1: Methods of the thermal transmission theory are indicated in annex D. 
+NOTE 2: When elements of one layer are considered and when the environmental conditions 
+on both sides are similar, T may be approximately determined as the average of inner and 
+outer environment temperature T_{in} and T_{out}. 
+(2) The temperature of the inner environment, T_{in} , should be determined in 
+accordance with Table 5.1. The temperature of the outer environment, T_{out} , should 
+be determined in accordance with: 
+a) Table 5.2 for parts located above ground level, 
+b) Table 5.3 for underground parts. 
+NOTE: The temperatures T for the summer season as indicated in Table 5.2 are 
+dependent on the surface absorptivity and its orientation: ^{out}
+– the maximum is usually reached for surfaces facing the west, south-west or for horizontal 
+surfaces, 
+– the minimum (in ^{0}C about half of the maximum) for surfaces facing the north.  
+18 
+
+===== PDF p23 (printed p19) =====
+EN 1991-1-5: 2003 (E)
+Table 5.1: Indicative temperatures of inner environment T_{in }
+Season Temperature T_in
+Summer T_1
+Winter T_2
+NOTE: Values for T_{1 }and T may be specified in the National Annex. When no data are 
+available the values T_{1 }^{2}= 20 °C and T_{2} = 25 °C are recommended. 
+Table 5.2: Indicative temperatures T_{out }for buildings above the ground level 
+Season Significant factor Temperature T_{out}in^{0}C
+0,5 T + T
+Relative 
+bright light surface ^{max}^{3}
+absorptivity 
+Summer 
+depending on 
+0,7 T + T
+surface colour  
+light coloured surface ^{max}^{4}
+0,9 T + T
+dark surface ^{max}^{5}
+Winter T_{min}
+NOTE: Values of the maximum shade air temperature T, minimum shade air shade 
+temperature T, and solar radiation effects T, T, and T_{5 }^{max}may be specified in the National 
+Annex. If no data are available for regions between latitudes 45^{min}^{3}^{4}^{o}N and 55^{o}N the values T
+= 0°C, T = 2°C, and T = 4°C are recommended, , for North-East facing elements and T^{3}
+= 18°C, ^{4}T_{4} = 30°^{5}C, and T_{5} = 42°C for South-West or horizontal facing elements. ^{3}
+Table 5.3: Indicative temperatures T_{out }for underground parts of buildings 
+Season Depth below the ground level Temperature T_{out}in^{0}C
+Summer Less than 1 m T_{6}
+More than 1 m T_{7}
+Winter Less than 1 m T_{8}
+More than 1 m T_{9}
+NOTE: Values T, T, T, and T_{9 }may be specified in the National Annex. If no data are 
+available for regions between latitudes 45^{6}^{7}^{8}^{o}N and 55^{o}N the values T = 8°C, T = 5°C, T
+= -5°C and T_{9} = -3°C are recommended. ^{6}^{7}^{8}
+19 
+
+===== PDF p24 (printed p20) =====
+EN 1991-1-5: 2003 (E)
+Section 6 Temperature changes in bridges 
+6.1 Bridge decks 
+6.1.1 Bridge deck types 
+(1) For the purposes of this Part, bridge decks are grouped as follows: 
+Type 1 Steel deck: - steel box girder 
+- steel truss or plate girder 
+Type 2 Composite deck 
+Type 3 Concrete deck:  - concrete slab 
+- concrete beam 
+- concrete box girder _{NOTE 1: See also Figure 6.2. }
+6.1.2 Consideration of thermal actions ^{NOTE 2: The National Annex may specify values of the uniform temperature component and }^{the temperature difference component for other types of bridges. }
+(1) Representative values of thermal actions should be assessed by the uniform 
+temperature component (see 6.1.3) and the temperature difference components (see 
+6.1.4). 
+(2) The vertical temperature difference component given in 6.1.4 should generally 
+include the non-linear component, see 4(3). Either Approach 1 (see 6.1.4.1) or 
+Approach 2 (see 6.1.4.2) should be used. _{NOTE: The selection of the approach to be used in a Country may be found in its National }
+(3) Where a horizontal temperature difference needs to be considered a linear ^{Annex. }
+temperature difference component may be assumed in the absence of other 
+information (see 6.1.4.3). 
+6.1.3 Uniform temperature component 
+6.1.3.1 General 
+(1) The uniform temperature component depends on the minimum and maximum 
+temperature which a bridge will achieve. This results in a range of uniform 

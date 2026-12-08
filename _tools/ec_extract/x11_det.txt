@@ -1,0 +1,331 @@
+### EN1992-1-1 L4732 :: ^8\.2\s+Spacing of bars
+8.2 Spacing of bars
+(1)P  The spacing of bars shall be such that the concrete can be placed and compacted 
+satisfactorily for the development of adequate bond. 
+(2)  The clear distance (horizontal and vertical) between individual parallel bars or horizontal 
+layers of parallel bars should be not less than the maximum of k_1⋅bar diameter, (d_g + k_2 mm) or 
+20 mm where _{Note:}_{ The value of }d_g_{k}_{ and }_{k}_{ for use in a Country may be found in its National Annex.  The recommended } is the maximum size of aggregate.  
+(3)  Where bars are positioned in separate horizontal layers, the bars in each layer should be ^{values are 1 and 5 mm respectively. }^{1}^{2}
+located vertically above each other. There should be sufficient space between the resulting 
+columns of bars to allow access for vibrators and good compaction of the concrete. 
+(4)  Lapped bars may be allowed to touch one another within the lap length. See 8.7 for more 
+details. 
+8.3 Permissible mandrel diameters for bent bars  
+(1)P  The minimum diameter to which a bar is bent shall be such as to avoid bending cracks in 
+the bar, and to avoid failure of the concrete inside the bend of the bar. 
+(2)  In order to avoid damage to the reinforcement the diameter to which the bar is bent 
+(Mandrel diameter) should not be less than_{Note:}_{are given in Table 8.1N. }_{ The values of }_{φ}_{m,min}_{ for use in a Country may be found in its National Annex.  The recommended values }_m,minφ. 
+131 
+
+===== PDF p136 (printed p132) =====
+EN 1992-1-1:2004 (E) 
+Table 8.1N:  Minimum mandrel diameter to avoid damage to reinforcement 
+a) for bars and wire
+Minimum mandrel diameter for 
+Bar diameterbends, hooks and loops (see Figure 8.1) 
+φ≤ 16 mm 4φ 
+φ > 16 mm  7φ 
+b) for welded bent reinforcement and mesh bent after welding 
+Minimum mandrel diameter 
+d
+or
+or
+(3)  The mandrel diameter need not be checked to avoid concrete failure if the following ^{Note:  }^{where the welding is carried out in accordance with prEN ISO 17660 Annex B}^{The mandrel size for welding within the curved zone may be reduced to 5}^{5}^{φ }^{d}^{20}^{d }^{≥}^{< 3}^{φ }^{ 3}^{φ}^{φ}^{  :            5}^{  or welding within the curved zone:   }^{φ  }^{φ}
+conditions exist: 
+-  the anchorage of the bar does not require a length more than 5φpast the end of the bend; 
+-  the bar is not positioned at the edge (plane of bend close to concrete face) and there is a 
+cross bar with a diameter ≥φ inside the bend. 
+-  the mandrel diameter is at least equal to the recommended values given in Table 8.1N. 
+Otherwise the mandrel diameter, _m,minφ, should be increased in accordance with Expression 
+(8.1) 
+φ_m,min  ≥F_bt ((1/a_b)+1/(2φ)) / f_cd     (8.1) 
+where: 
+F_btis the tensile force from ultimate loads in a bar or group of bars in contact at the 
+start of a bend 
+a_bfor a given bar (or group of bars in contact) is half of the centre-to-centre distance 
+between bars (or groups of bars) perpendicular to the plane of the bend.  For a 
+bar or group of bars adjacent to the face of the member, a_b should be taken as the 
+cover plus φ /2 
+The value of f_cd should not be taken greater than that for concrete class C55/67. 
+8.4 Anchorage of longitudinal reinforcement 
+8.4.1 General 
+(1)P  Reinforcing bars, wires or welded mesh fabrics shall be so anchored that the bond forces 
+are safely transmitted to the concrete avoiding longitudinal cracking or spalling.  Transverse 
+reinforcement shall be provided if necessary. 
+(2)  Methods of anchorage are shown in Figure 8.1 (see also 8.8 (3)). 
+132 
+
+===== PDF p137 (printed p133) =====
+EN 1992-1-1:2004 (E) 
+≥5φ
+α
+l
+b,eq
+90  ^{o}≤ α < 150^{o}
+b) Equivalent anchorage length for  
+a)  Basic tension anchorage length, l_b, 
+standard bend
+for any shape measured along the 
+centreline
+≥ 5φ
+φ  ≥_{t}0.6φ≥ 5φ
+≥150
+l
+l
+l
+b,eq
+b,eq
+b,eq
+c) Equivalent anchorage d) Equivalent anchorage e) Equivalent anchorage 
+length for standard hook length for standard loop length for welded 
+transverse bar 
+Figure 8.1: Methods of anchorage other than by a straight bar 
+(3)  Bends and hooks do not contribute to compression anchorages.   
+(4)  Concrete failure inside bends should be prevented by complying with 8.3 (3). 
+(5)  Where mechanical devices are used the test requirements should be in accordance with the 
+relevant product standard or a European Technical Approval. 
+(6)  For the transmission of prestressing forces to the concrete, see 8.10. 
+8.4.2 Ultimate bond stress  
+(1)P  The ultimate bond strength shall be sufficient to prevent bond failure. 
+(2)  The design value of the ultimate bond stress, f_bd, for ribbed bars may be taken as: 
+f_bd = 2,25 η_1η_2 f_ctd     (8.2) 
+where: 
+f_ctd  is the design value of concrete tensile strength according to 3.1.6 (2)P.  Due to the 
+increasing brittleness of higher strength concrete, f_ctk,0,05 should be limited here to the 
+value for C60/75, unless it can be verified that the average bond strength increases 
+above this limit 
+η_1   is a coefficient related to the quality of the bond condition and the position of the bar 
+during concreting (see Figure 8.2): 
+η_1 = 1,0 when ‘good’ conditions are obtained and  
+133 
+
+===== PDF p138 (printed p134) =====
+EN 1992-1-1:2004 (E) 
+η_1 = 0,7 for all other cases and for bars in structural elements built with slip-forms, 
+unless it can be shown that ‘good’ bond conditions exist 
+η_2    is related to the bar diameter: 
+η_2 = 1,0 for φ≤ 32 mm 
+η_2 = (132 - φ)/100 for φ  > 32 mm 
+ A    
+ A
+α
+250  
+a)  45º ≤α≤ 90ºc)  h > 250 mm           A     Direction of concreting 
+ A
+ A
+ 300
+h
+h
+b)  h≤ 250 mm   d) h > 600 mm 
+a) & b) ‘good’ bond conditions c) & d) unhatched zone – ‘good’ bond conditions 
+for all bars                   hatched zone – ‘poor’ bond conditions 
+Figure 8.2:  Description of bond conditions 
+8.4.3  Basic anchorage length 
+(1)P  The calculation of the required anchorage length shall take into consideration the type of 
+steel and bond properties of the bars. 
+(2)  The basic required anchorage length, l_b,rqd, for anchoring the force A_s_._sdσ in a straight bar 
+assuming constant bond stress equal to f_bd  follows from: 
+l_b,rqd = (φ / 4) (_sdσ/f_bd)      (8.3) 
+Where _sdσ is the design stress of the bar at the position from where the anchorage is 
+measured from. 
+Values for f_bd are given in 8.4.2.  
+(3)  For bent bars the basic anchorage length, l_b, and  the design length, l_bd, should be 
+measured along the centre-line of the bar (see Figure 8.1a). 
+(4)  Where pairs of wires/bars form welded fabrics the diameter, φ, in Expression (8.3) should 
+be replaced by the equivalent diameter _nφ = φ√2.
+134 
+
+===== PDF p139 (printed p135) =====
+EN 1992-1-1:2004 (E) 
+8.4.4  Design anchorage length 
+(1)  The design anchorage length, l_bd, is: 
+l_bd= α_1α_2 α_3α_4α_5l_b,rqd≥l_b,min     (8.4) 
+whereα_1, α_2 , α_3, α_4  and α_5are coefficients given in Table 8.2: 
+α_1  is for the effect of the form of the bars assuming adequate cover (see Figure 8.1).   
+α_2  is for the effect of concrete minimum cover (see Figure 8.3) 
+c
+a^{1}
+a
+c
+c
+c^{1}
+a) Straight bars           b) Bent or hooked bars        c) Looped bars 
+               c_d = min (a/2, c_1, c)            c_d = min (a/2, c_1)                        c_d = c
+Figure 8.3: Values of c_d  for beams and slabs
+α_3  is for the effect of confinement by transverse reinforcement 
+α_4  is for the influence of one or more welded transverse bars (_tφ > 0,6φ) along the design 
+anchorage length l_bd (see also 8.6) 
+α_5  is for the effect of the pressure transverse to the plane of splitting along the design 
+anchorage length 
+The product (α_2α_3α_5) ≥ 0,7       (8.5) 
+l_b,rqd   is taken from Expression (8.3) 
+l_b,min  is the minimum anchorage length if no other limitation is applied: 
+ -   for anchorages in tension:  l_b,min  > max{0,3l_b,rqd; 10φ; 100 mm}      (8.6) 
+-   for anchorages in compression: l_b,min > max{0,6l_b,rqd; 10φ; 100 mm}       (8.7) 
+(2)  As a simplified alternative to 8.4.4 (1) the tension anchorage of certain shapes shown in 
+Figure 8.1 may be provided as an equivalent anchorage length, l_b,eq.  l_b,eq is defined in this figure 
+and may be taken as: 
+-  _1 αl_b,rqd for shapes shown in Figure 8.1b to 8.1d (see Table 8.2 for values of _1α )   
+-  _4 αl_b,rqd for shapes shown in Figure 8.1e (see Table 8.2 for values of _4α). 
+where  
+α_1  and _4  αare defined in (1)  
+l_b,rqd  is calculated from Expression (8.3) 
+135 
+
+===== PDF p140 (printed p136) =====
+EN 1992-1-1:2004 (E) 
+Table 8.2: Values of α_1, α_2, α_3, α_4and α_5coefficients 
+Reinforcement bar 
+Type of anchorage 
+Influencing factor In tension In compression 
+Shape of bars 
+Straightα_1= 1,0 α_1= 1,0
+Other than straight 
+α_1= 0,7 if c_d >3φ
+(see Figure 8.1 (b), 
+otherwise α_1= 1,0 α_1= 1,0 
+(c) and (d)  
+(see Figure 8.3 for values of c_d) 
+α_2 = 1 – 0,15 (c_d – φ)/φ
+Straight 
+α_2= 1,0 
+≥0,7                 
+Concrete cover  
+≤1,0                 
+α_2 = 1 – 0,15 (c_d – 3φ)/φ
+Other than straight 
+α_2= 1,0 
+≥ 0,7           
+(see Figure 8.1 (b), 
+≤ 1,0           
+(c) and (d)) 
+(see Figure 8.3 for values of c_d) 
+Confinement by 
+transverse 
+α_3 = 1,0 
+α_3 = 1 – Kλ  
+All types 
+reinforcement not 
+≥ 0,7    
+welded to main 
+≤ 1,0    
+reinforcement 
+Confinement by 
+All types, position 
+α_4  = 0,7          α_4 = 0,7 
+welded transverse 
+and size as specified 
+reinforcement* 
+in Figure 8.1 (e) 
+Confinement by α_5 = 1 – 0,04p 
+- 
+transverse All types ≥  0,7 
+pressure ≤  1,0 
+where: 
+λ= (ΣA_st- ΣA_st,min)/ A_s 
+ΣA_stcross-sectional area of the transverse reinforcement along the design anchorage 
+length l_bd
+ΣA_st,min   cross-sectional area of  the minimum transverse reinforcement  
+= 0,25 A_s for beams and 0 for slabs 
+A_sarea of a single anchored bar with maximum bar diameter 
+K  values shown in Figure 8.4 
+ p transverse pressure [MPa] at ultimate limit state along l_bd
+* See also 8.6: For direct supports l_bd may be taken less than l_b,min provided that there is at 
+least one transverse wire welded within the support. This should be at least   
+15 mm from the face of the support. 
+φφ , Aφ
+A_s_{t}_{st} , AA_{s}_t^{st}A_{s}_{t} , A_{st}
+K = 0,1 K = 0,05 K = 0 
+Figure 8.4:  Values of K  for beams and slabs 
+136 
+
+===== PDF p141 (printed p137) =====
+EN 1992-1-1:2004 (E) 
+8.5 Anchorage of links and shear reinforcement 
+(1)  The anchorage of links and shear reinforcement should normally be effected by means of 
+bends and hooks, or by welded transverse reinforcement.  A bar should be provided inside a 
+hook or bend. 
+(2)  The anchorage should comply with Figure 8.5.  Welding should be carried out in 
+accordance with EN ISO 17660 and have a welding capacity in accordance with 8.6 (2).  _{Note:}_{ For definition of the bend angles see Figure 8.1. }
+10φ, but
+5φ , but
+≥
+ 2φ
+≥
+≥
+≥
+70 mm
+50 mm
+10 mm
+≥
+20 mm
+≥
+10 mm
+≤ 50 mm
+≥ 
+1,4φ
+≥
+0,7φ
+φ
+φ
+φ
+φ
+  a)                              b)                               c)                            d) 
+Figure  8.5: Anchorage of links ^{Note:  }^{For c) and d) the cover should not be less than either 3}^{φ}^{or 50 mm.}
+8.6 Anchorage by welded bars 
+(1)   Additional anchorage to that of 8.4 and 8.5 may be obtained by transverse welded bars 
+(see Figure 8.6) bearing on the concrete.  The quality of the welded joints should be shown to 
+be adequate. 
+φ
+F
+t
+wd
+c
+σ
+cm
+Figure 8.6: Welded transverse bar as anchoring device
+(2)  The anchorage capacity of one welded transverse bar (diameter 14 mm- 32 mm), welded 
+on the inside of the main bar, is F_btd.  _sdσ in Expression (8.3) may then be reduced by F_btd/A_s, 
+where A_s is the area of the bar. 
+Note: The value of F_btd for use in a Country may be found in its National Annex.  The recommended value is 
+determined from: 
+F_btd = l_td_tφ_tdσ  but not greater than F_wd     (8.8N) 
+where:  
+F_wd    is the design shear strength of weld (specified as a factor times A_sf_yd; say 0.5 A_sf_yd where A_s is the 
+cross-section of the anchored bar and f_yd is its design yield strength) 
+137 
+
+===== PDF p142 (printed p138) =====
+EN 1992-1-1:2004 (E) 
+≤_l_{l}_td_{       is the length of transverse bar, but not more than the spacing of bars to be anchored }_      is the design length of transverse bar: _l_td_ = 1,16 _φ_t_ (_f_yd_/_σ_td_)^{0,5}_l_t 
+≤^{φ}_σ_{σ}_{y}^{t }_{      is a function: }^{t}_td_{cm}^{     is the diameter of transverse bar }_   is the concrete stress; _{is the compression in the concrete perpendicular to both bars (mean value, positive for compression) }_{y}_{ = 0,015 + 0,14 e}_σ_td_ = (_f_ctd _+_{(-0,18}_σ_cm_{x}_)/_{)}_y_ 3 _f_cd
+(3)  If two bars of the same size are welded on opposite sides of the bar to be anchored, the ^{x}^{c}^{      is a function accounting for the geometry: }^{      is the concrete cover perpendicular to both bars }^{x}^{ = 2 (}^{c}^{/}^{φ}^{t}^{) + 1 }
+capacity calculated from 8.6 (2)may be doubled provided that the cover to the outer bar is in 
+accordance with Section 4.  
+(4)  If two bars are welded to the same side with a minimum spacing of 3φ, the capacity should 
+be multiplied by a factor of 1,41. 
+(5)  For nominal bar diameters of 12 mm and less, the anchorage capacity of a welded cross 
+bar is mainly dependent on the design strength of the welded joint.  It may be calculated as 
+follows:  
+F_btd = F_wd≤ 16 A_sf_cd_tφ / _lφ     (8.9) 
+where: 
+F_wddesign shear strength of weld (see 8.6 (2)) 
+φ_tnominal diameter of transverse bar: _tφ≤ 12 mm 
+φ_lnominal diameter of bar to anchor: _lφ≤ 12 mm 
+If two welded cross bars with a minimum spacing of _t φare used, the anchorage length given by 
+Expression (8.9) should be multiplied by a factor of 1,41. 
+8.7  Laps and mechanical couplers 
+8.7.1 General
+(1)P  Forces are transmitted from one bar to another by: 
+-  lapping of bars, with or without bends or hooks; 
+-  welding; 
+-  mechanical devices assuring load transfer in tension-compression or in compression only. 
+8.7.2 Laps 
+(1)P  The detailing of laps between bars shall be such that: 
+-  the transmission of the forces from one bar to the next is assured; 
+-  spalling of the concrete in the neighbourhood of the joints does not occur; 
+-  large cracks which affect the performance of the structure do not occur. 
+(2)  Laps: 
+-  between bars should normally be staggered and not located in areas of high moments 
+/forces (e.g. plastic hinges).  Exceptions are given in (4) below; 
+-  at any section should normally be arranged symmetrically. 

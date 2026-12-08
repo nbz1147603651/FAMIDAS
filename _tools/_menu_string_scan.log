@@ -1,0 +1,368 @@
+﻿扫描文件 642 个（上限 4000）
+命中唯一串 122 条
+
+[一键] 从数据文件一键导入
+    <- GWBase.dll[gbk]
+
+[一键] 一键导入
+    <- GWBase.dll[gbk]
+
+[一键] 一键导入(数据文件)
+    <- GWBase.dll[gbk]
+
+[一键] ：开始一键出图：
+    <- bridgeDesigner.exe[gbk]
+
+[一键] ：结束一键出图：
+    <- bridgeDesigner.exe[gbk]
+
+[一键] 一键初设图
+    <- bridgeDesigner.exe[gbk]
+
+[一键] 一键施工图
+    <- bridgeDesigner.exe[gbk]
+
+[一键] 一键出图
+    <- bridgeDesigner.exe[gbk]
+
+[全桥] 全桥
+    <- BWDataPG.dll[gbk], BWDataPM001.dll[gbk], DrawingSC002T01.dll[gbk], GWBase.dll[gbk], GWP1Manager.dll[gbk]
+
+[全桥] 全桥共
+    <- AWP1P.dll[gbk], GJGDrawing.dll[gbk], GJGParts.dll[gbk]
+
+[全桥] 全桥（
+    <- BWDesign.dll[gbk], DrawingSC004T01.dll[gbk]
+
+[全桥] 全桥锥坡面积
+    <- GWBase.dll[gbk], GWResultLib.dll[gbk]
+
+[全桥] 全桥锥坡体积
+    <- GWBase.dll[gbk], GWResultLib.dll[gbk]
+
+[全桥] 全桥锥坡周长
+    <- GWBase.dll[gbk], GWResultLib.dll[gbk]
+
+[全桥] 全桥支座汇总表是否绘制
+    <- GWResultLib.dll[gbk], THXibu.dll[gbk]
+
+[全桥] 全桥智能设计
+    <- YXXLBridgeEditor.dll[gbk], YXXLBridgeEditor.dll[utf-16-le]
+
+[全桥] 全桥不分幅
+    <- DrawingBase.dll[gbk]
+
+[全桥] 全桥纵向钢束锚具应成套订购（包括锚下螺旋钢筋）
+    <- DrawingSC004T01.dll[gbk]
+
+[全桥] 全桥共2处
+    <- GJGDrawing.dll[gbk]
+
+[全桥] 全桥共计
+    <- GJGDrawing.dll[gbk]
+
+[全桥] 全桥合计
+    <- GJGDrawing.dll[gbk]
+
+[全桥] 全桥小箱梁预制梁片数
+    <- GWBase.dll[gbk]
+
+[全桥] 全桥T梁预制梁片数
+    <- GWBase.dll[gbk]
+
+[全桥] [全桥锥坡面积]
+    <- GWBase.dll[gbk]
+
+[全桥] [全桥锥坡体积]
+    <- GWBase.dll[gbk]
+
+[全桥] [全桥锥坡周长]
+    <- GWBase.dll[gbk]
+
+[全桥] 设计指导书_全桥桩长规格化
+    <- GWP1Assist.dll[gbk]
+
+[全桥] 全桥布置
+    <- GWP1Manager.dll[gbk]
+
+[全桥] 全桥主要材料及工程数量表
+    <- GWResultGL.dll[gbk]
+
+[全桥] 全桥支座安装及梁靴钢筋布置图
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥箱梁梁底防震挡块钢筋构造图
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥箱梁
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥箱梁梁底楔形块钢筋构造图
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥支座安装图
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥纵向总长
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥总长
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥护栏总长
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥护栏道数
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥面积
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥桥台总长
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座个数:【自动统计全桥支座个数】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座个数:【自动统计全桥(无法统计体积的)支座
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座个数:【自动统计全桥(无法统计体积的)支座个数】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座个数:【自动统计全桥(无法统计体积的)各种类型的支座个数】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座体积:【自动统计全桥支座体积】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座体积:【自动统计全桥(能统计体积的)支座体
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座体积:【自动统计全桥(能统计体积的)支座体积+个数】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 支座个数:【自动统计全桥(能统计体积的)各种类型的支座个数】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 伸缩缝长度:【自动统计全桥伸缩缝长度+道数】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 护栏长度:【自动统计全桥护栏长度】
+    <- GWResultLib.dll[gbk]
+
+[全桥] 全桥对齐
+    <- GWResultLib.dll[gbk]
+
+[全桥] Template\drawpaper\SC005跨中横梁钢筋材料数量表(全桥).docx
+    <- HTGJSC005.dll[gbk]
+
+[全桥] Template\drawpaper\SC005悬臂加厚钢筋材料数量表(全桥).docx
+    <- HTGJSC005.dll[gbk]
+
+[全桥] 绘制全桥
+    <- THDWAccessory.dll[gbk]
+
+[全桥] 全桥梁底调平钢板数量表
+    <- THDrawTableSG001.dll[gbk]
+
+[全桥] 支座名字(全桥唯一)
+    <- THStructureAlgorithm.dll[gbk]
+
+[全桥] 全桥定位钢筋数量表
+    <- THXibu.dll[gbk]
+
+[全桥] 全桥定位钢筋及防崩裂钢筋数量表
+    <- THXibu.dll[gbk]
+
+[全桥] 全桥定位钢筋及防崩裂钢筋
+    <- THXibu.dll[gbk]
+
+[全桥] 挡块垫石图-全桥材料数量汇总表.docx
+    <- THXibu.dll[gbk]
+
+[全桥] 全桥材料数量汇总表
+    <- THXibu.dll[gbk]
+
+[全桥] 挡块垫石图-全桥支座汇总表.docx
+    <- THXibu.dll[gbk]
+
+[全桥] 全桥支座汇总表
+    <- THXibu.dll[gbk]
+
+[全桥] 全桥材料数量汇总表是否绘制
+    <- THXibu.dll[gbk]
+
+[全桥] 全桥设计
+    <- bridgeDesigner.exe[utf-16-le]
+
+[全部构件] 全部构件
+    <- GWP1Assist.dll[gbk]
+
+[批量] 批量修改表
+    <- GWBase.dll[gbk], GWP1Manager.dll[gbk], bridgeDesigner.exe[gbk]
+
+[批量] 开始批量导入路线，请稍候...
+    <- GWBase.dll[gbk]
+
+[批量] 批量导入路线完成。
+    <- GWBase.dll[gbk]
+
+[批量] 批量导入（可增加多列）
+    <- GWBase.dll[gbk]
+
+[批量] 从CAD批量导入
+    <- GWBase.dll[gbk]
+
+[批量] 从数据文件批量导入
+    <- GWBase.dll[gbk]
+
+[批量] 从CAD文件批量导入
+    <- GWBase.dll[gbk]
+
+[批量] 指定创建构件方式[批量创建(P)/单独创建(S)]<S>
+    <- GWBase.dll[gbk]
+
+[批量] 批量修改表中,操作参数: %s ,对应文件不存在: %s
+    <- GWBase.dll[gbk]
+
+[批量] 批量修改表中，操作参数: %s ，对应文件不存在： %s
+    <- GWBase.dll[gbk]
+
+[批量] 批量修改表.xlsx
+    <- GWBase.dll[gbk]
+
+[批量] 批量执行结束。
+    <- GWBase.dll[gbk]
+
+[批量] 批量导入(数据文件)
+    <- GWBase.dll[gbk]
+
+[批量] 批量导入(CAD文件)
+    <- GWBase.dll[gbk]
+
+[批量] 批量执行表
+    <- GWBase.dll[utf-16-le]
+
+[批量] 开始应用批量修改表...
+    <- GWP1Assist.dll[gbk]
+
+[批量] 应用批量修改表结束!
+    <- GWP1Assist.dll[gbk]
+
+[批量] 指定修改方式[选择构件[S]/批量处理[P]]<P>
+    <- GWP1Assist.dll[gbk]
+
+[批量] 指定批量修改内容[批量修改名称[N]/批量清空中间缓存结果[R]/批量修改图层名称[T]]<N>
+    <- GWP1Assist.dll[gbk]
+
+[批量] 指定批量修改内容[批量修改名称[N]/批
+    <- GWP1Assist.dll[gbk]
+
+[批量] 指定批量修改内容[批量修改名称[N]/批量清空中间缓存
+    <- GWP1Assist.dll[gbk]
+
+[批量] 指定批量修改内容[批量修改名称[N]/批量清空中间缓存结果[R]/批量修改
+    <- GWP1Assist.dll[gbk]
+
+[批量] 指定批量修改内容[批量修改名称[N]/批量清空中间缓存结果[R]/批量修改图层名称[T]/批量修改桩基
+    <- GWP1Assist.dll[gbk]
+
+[批量] 指定批量修改内容[批量修改名称[N]/批量清空中间缓存结果[R]/批量修改图层名称[T]/批量修改桩基高程[L]]<N>
+    <- GWP1Assist.dll[gbk]
+
+[批量] 量修改内容[批量修改名称[N]/批量清空中间缓存结果[R]/批量修改图层名称[T]]<N>
+    <- GWP1Assist.dll[gbk]
+
+[批量] 名称[N]/批量清空中间缓存结果[R]/批量修改图层名称[T]]<N>
+    <- GWP1Assist.dll[gbk]
+
+[批量] 缓存结果[R]/批量修改图层名称[T]]<N>
+    <- GWP1Assist.dll[gbk]
+
+[批量] 该项目中没有任何桥梁，不能生成批量出图bat文件
+    <- GWP1Assist.dll[gbk]
+
+[批量] echo 开始批量执行出图了
+    <- GWP1Assist.dll[gbk]
+
+[批量] 褏批量处理
+    <- GWResultLib.dll[utf-16-le]
+
+[批量] 褫批量dxf2dwg
+    <- GWResultLib.dll[utf-16-le]
+
+[批量] 褜批量增加标准
+    <- GWResultLib.dll[utf-16-le]
+
+[批量] 褾批量增加比对
+    <- GWResultLib.dll[utf-16-le]
+
+[批量] 襀批量刷新标准
+    <- GWResultLib.dll[utf-16-le]
+
+[批量] 批量添加小箱梁梁组
+    <- GWSBoxGirder.dll[utf-16-le]
+
+[批量] 钢束编辑器-批量断面
+    <- GeneralTendonEditor.dll[gbk]
+
+[批量] 钢束编辑器-批量布置
+    <- GeneralTendonEditor.dll[gbk]
+
+[批量] ￿批量设置
+    <- GeneralTendonEditor.dll[utf-16-le]
+
+[批量] 批量布置
+    <- GeneralTendonEditor.dll[utf-16-le]
+
+[批量] 断面批量设置
+    <- GeneralTendonEditor.dll[utf-16-le]
+
+[批量] 搜索某个目录下dxf/dwg文件，进行批量编辑、打印操作
+    <- ThBatchPlot.exe[utf-16-le]
+
+[批量] 批量桥设计
+    <- bridgeDesigner.exe[gbk]
+
+[批量] 生成批量出图BAT
+    <- bridgeDesigner.exe[gbk]
+
+[批量] 批量导出图纸配置
+    <- bridgeDesigner.exe[utf-16-le]
+
+[批量] 批量导入图纸配置
+    <- bridgeDesigner.exe[utf-16-le]
+
+[批量] 批量设计构件
+    <- bridgeDesigner.exe[utf-16-le]
+
+[桥博V4] 覒生成桥博V4墩台水平力分配模型
+    <- bridgeDesigner.exe[utf-16-le]
+
+[桥博V4] 覔生成桥博V4静力计算模型
+    <- bridgeDesigner.exe[utf-16-le]
+
+[桥博V4] 覎生成桥博V4抗震计算模型
+    <- bridgeDesigner.exe[utf-16-le]
+
+[桥博V4] 覎生成桥博V4抗震计算模型
+    <- bridgeDesigner.exe[utf-16-le]
+
+[桥博V4] 覒生成桥博V4墩台水
+    <- bridgeDesigner.exe[utf-16-le]
+
+[静力计算模型] 静力计算模型
+    <- GWAbut.dll[gbk], GWBase.dll[gbk], GWGroupPiers.dll[gbk], GWHPD.dll[gbk], GWLCapWallPierFdn.dll[gbk], GWQSD.dll[gbk], GWSBoxGirder.dll[gbk], GWSC004Girder.dll[gbk], GWTGirder.dll[gbk]
+
+[静力计算模型] -静力计算模型
+    <- GWBase.dll[gbk], GWSBoxGirder.dll[gbk], GWTGirder.dll[gbk]
+
+[静力计算模型] 开始导出静力计算模型...
+    <- bridgeDesigner.exe[gbk]
+
+[静力计算模型] 导出静力计算模型结束。
+    <- bridgeDesigner.exe[gbk]
+
+[静力计算模型] 覔生成桥博V4静力计算模型
+    <- bridgeDesigner.exe[utf-16-le]

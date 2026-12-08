@@ -1,0 +1,521 @@
+### EN1992-1-1 L3040 :: ^6\.4\.2\s+Load distribution
+6.4.2  Load distribution and basic control perimeter 
+(1)  The basic control perimeter u_1 may normally be taken to be at a distance 2,0d from the 
+loaded area and should be constructed so as to minimise its length (see Figure 6.13).   
+The effective depth of the slab is assumed constant and may normally be taken as: 
+()
+d+d
+d_{eff}=^{y}^{z}  (6.32) 
+2
+ where d_y and d_z are the effective depths of the reinforcement in two orthogonal directions.
+2d
+2d2d
+u
+u^{1}^{1}
+u^{1}
+2d
+b^{z}
+b^{y}
+Figure 6.13:  Typical basic control perimeters around loaded areas 
+(2)  Control perimeters at a distance less than 2d should be considered where the concentrated 
+force is opposed by a high pressure (e.g. soil pressure on a base), or by the effects of a load or 
+reaction within a distance 2d of the periphery of area of application of the force. 
+(3)  For loaded areas situated near openings, if the shortest distance between the perimeter of 
+the loaded area and the edge of the opening does not exceed 6d, that part of the control 
+perimeter contained between two tangents drawn to the outline of the opening from the centre 
+of the loaded area is considered to be ineffective (see Figure 6.14). 
+2dll
+6 d^{1}^{2}
+l^{1} > l^{2}
+l_{2}
+√ (l^{1}.l^{2})
+ A  - opening 
+ A 
+Figure 6.14:  Control perimeter near an opening 
+(4)  For a loaded area situated near an edge or a corner, the control perimeter should be taken 
+as shown in Figure 6.15, if this gives a perimeter (excluding the unsupported edges) smaller 
+98 
+
+===== PDF p103 (printed p99) =====
+EN 1992-1-1:2004 (E)  
+than that obtained from (1) and (2) above.  
+u^{1}
+2d
+2d
+2d
+u^{1}
+u^{1}
+2d
+2d
+2d
+Figure 6.15:  Basiccontrolperimetersforloadedareascloseto or at edge or corner
+(5)  For loaded areas situated near an edge or corner, i.e. at a distance smaller than d, special 
+edge reinforcement should always be provided, see 9.3.1.4. 
+(6)  The control section is that which follows the control perimeter and extends over the 
+effective depth d. For slabs of constant depth, the control section is perpendicular to the middle 
+plane of the slab. For slabs or footings of variable depth other than step footings, the effective 
+depth may be assumed to be the depth at the perimeter of the loaded area as shown in Figure 
+6.16.
+ A 
+ A  - loaded area 
+d_{θ}
+θ≥ arctan (1/2)
+Figure 6.16:  Depth of control section in a footing with variable depth 
+(7)  Further perimeters, u_i, inside and outside the basic control area should have the same 
+shape as the basic control perimeter. 
+(8)  For slabs with circular column heads for which l_H < 2h_H (see Figure 6.17) a check of the 
+punching shear stresses according to 6.4.3 is only required on the control section outside the 
+column head. The distance of this section from the centroid of the column r_cont may be taken as: 
+r_cont = 2d + l_H + 0,5c  (6.33) 
+where: 
+l_H is the distance from the column face to the edge of the column head 
+c is the diameter of a circular column 
+99 
+
+===== PDF p104 (printed p100) =====
+EN 1992-1-1:2004 (E)
+r
+r
+cont
+cont A 
+θ
+d
+θ
+h
+h
+θ^{H}
+θ^{H}
+ A  - basic control section 
+θ= arctan (1/2)
+ B  - loaded area A_load 
+ B 
+   = 26,6°
+c
+l_{H}   <  2,0 h_{H}
+l_{H}   <  2,0 h_{H}
+Figure 6.17:  Slab with enlarged column head where l_H < 2,0 h_H
+For a rectangular column with a rectangular head with l_H < 2,0h_H (see Figure 6.17) and overall 
+dimensions l_1 and l_2 (l_1 = c_1 + 2l_H1, l_2 = c_2 + 2l_H2, l_1 ≤l_2), the value r_cont may be taken as the lesser 
+of: 
+r_cont = 2d + 0,56 _{1}ll_{2}  (6.34) 
+and 
+ r_cont = 2d + 0,69 I_1  (6.35) 
+(9)  For slabs with enlarged column heads where l_H > 2h_H (see Figure 6.18) control sections 
+both within the head and in the slab should be checked. 
+(10)  The provisions of 6.4.2 and 6.4.3 also apply for checks within the column head with d
+taken as d_H according to Figure 6.18. 
+(11)  For circular columns the distances from the centroid of the column to the control sections 
+in Figure 6.18 may be taken as: 
+r_cont,ext = l_H + 2d + 0,5c  (6.36) 
+r_cont,int = 2(d + h_H) +0,5c  (6.37) 
+rr
+cont,extcont,ext
+r
+r
+cont,int
+cont,int
+θ
+d
+θ
+d
+d_{H}
+d_{H}
+hθh
+θ^{H}^{H}
+ A  - basic control 
+ B  A 
+sections for 
+circular columns 
+θ= 26,6°
+c
+ B  - loaded area A_load
+l_{H}   > 2(d +_{H} h  )
+l_{H}   > 2(d +_{H} h  )
+Figure 6.18:  Slab with enlarged column head where l_H > 2(d + h_H) 
+100 
+
+===== PDF p105 (printed p101) =====
+EN 1992-1-1:2004 (E)  
+6.4.3 Punching shear calculation 
+(1)P  The design procedure for punching shear is based on checks at the face of the column 
+and at the basic control perimeter u_1. If shear reinforcement is required a further perimeter u_out,ef 
+(see figure 6.22) should be found where shear reinforcement is no longer required.  The 
+following design shear stresses (MPa) along the control sections, are defined: 
+v_Rd,cis the design value of the punching shear resistance of a slab without punching shear 
+reinforcement along the control section considered. 
+v_Rd,cs is the design value of the punching shear resistance of a slab with punching shear 
+reinforcement along the control section considered. 
+v_Rd,max is the design value of the maximum punching shear resistance along the control 
+section considered. 
+(2)  The following checks should be carried out: 
+(a) At the column perimeter, or the perimeter of the loaded area, the maximum punching 
+shear stress should not be exceeded: 
+v_Ed < v_Rd,max 
+(b)  Punching shear reinforcement is not necessary if:  
+v_Ed < v_Rd,c
+(c)  Where v_Ed exceeds the value v_Rd,c for the control section considered, punching shear 
+reinforcement should be provided according to 6.4.5. 
+(3)Where the support reaction is eccentric with regard to the control perimeter, the maximum 
+shear stress should be taken as: 
+V
+=_{Ed}β^{Ed}  (6.38) 
+v
+ud
+i
+where  
+d is the mean effective depth of the slab, which may be taken as (d_y + d_z)/2 where: 
+d_y, d_z     is the effective depths in the y- and z- directions of the control section 
+u_i   is the length of the control perimeter being considered  
+β    is given by: 
+Mu
+β=1+k^{Ed}⋅  (6.39) 
+1
+VW
+1
+Ed
+where 
+u_1 is the length of the basic control perimeter  
+kis a coefficient dependent on the ratio between the column dimensions c_1 and c_2: its 
+value is a function of the proportions of the unbalanced moment transmitted by 
+uneven shear and by bending and torsion (see Table 6.1). 
+W_1 corresponds to a distribution of shear as illustrated in Figure 6.19 and is a function of 
+the basic control perimeter u_1:  
+i
+∫^{=}
+W^{u}edl  (6.40) 
+1
+0
+101 
+
+===== PDF p106 (printed p102) =====
+EN 1992-1-1:2004 (E)
+dl is a length increment of the perimeter 
+e is the distance of dl from the axis about which the moment M_Ed acts 
+Table 6.1: Values of k for rectangular loaded areas 
+c_1/c_2≤ 0,5 1,0 2,0 ≥ 3,0 
+k 0,45 0,60 0,70 0,80 
+2d
+c^{1}
+c^{2}
+2d
+Figure 6.19:  Shear distribution due to an unbalanced moment at a slab-internal 
+column connection 
+For a rectangular column: 
+c^{2}
+2
+W=^{1}+cc+4cd+16d+2πdc  (6.41) 
+1221
+2^{1}
+where: 
+c_1 is the column dimension parallel to the eccentricity of the load 
+c_2 is the column dimension perpendicular to the eccentricity of the load 
+For internal circular columns β follows from: 
+e
+β=1+6,0π  (6.42) 
+D+4d
+where  D  is the diameter of the circular column 
+For an internal rectangular column where the loading is eccentric to both axes, the following 
+approximate expression for β may be used:  
+2
+2
+⎞
+⎛
+⎛
+⎞
+e
+e
+⎟
+⎜
+⎜
+⎟+
+=+
+β,  (6.43) 
+z
+118^{y}
+⎜
+⎟
+⎟
+⎜
+bb
+⎝
+⎠
+⎠
+⎝
+y
+z
+where:  
+e_y and e_zare the eccentricities M_Ed/V_Ed along y and z axes respectively  
+b_{Note: }_y_{e}_{ results from a moment about the z axis and } and b_z  _{e}_{ from a moment about the y axis. }is the dimensions of the control perimeter (see Figure 6.13) 
+(4)  For edge column connections, where the eccentricity perpendicular to the slab edge ^{y}^{z}
+(resulting from a moment about an axis parallel to the slab edge) is toward the interior and there 
+is no eccentricity parallel to the edge, the punching force may be considered to be uniformly 
+distributed along the control perimeter u_1_* as shown in Figure 6.20(a). 
+102 
+
+===== PDF p107 (printed p103) =====
+EN 1992-1-1:2004 (E)  
+≤1,5d
+≤ 0,5c^{1}
+≤1,5d
+c^{2}
+2d
+≤ 0,5c^{2}
+c^{1}
+c^{2}
+u^{1}2d
+*
+u^{1}
+*
+2d
+≤1,5d
+c^{1}
+2d
+≤ 0,5c^{1}
+a)edge column     b) corner column 
+Figure 6.20:  Reduced basic control perimeter u_1*
+Where there are eccentricities in both orthogonal directions, β may be determined using the 
+following expression: 
+uu
+β=^{1}+ke  (6.44) 
+1
+par
+uW
+1
+1*
+where:  
+u_1is the basic control perimeter (see Figure 6.15) 
+u_1*is the reduced basic control perimeter (see Figure 6.20(a)) 
+e_paris the eccentricity parallel to the slab edge resulting from a moment about an axis 
+perpendicular to the slab edge. 
+kmay be determined from Table 6.1 with the ratio c_1/c_2 replaced by c_1/2c_2
+W_1is calculated for the basic control perimeter u_1 (see Figure 6.13). 
+For a rectangular column as shown in Figure 6.20(a): 
+c^{2}
+2
+W=^{2}+cc+4cd+8d+πdc  (6.45) 
+1212
+4^{1}
+If the eccentricity perpendicular to the slab edge is not toward the interior, Expression (6.39) 
+applies.  When calculating W_1 the eccentricity e should be measured from the centroid of the 
+control perimeter. 
+(5)  For corner column connections, where the eccentricity is toward the interior of the slab, it is 
+assumed that the punching force is uniformly distributed along the reduced control perimeter 
+u_1*, as defined in Figure 6.20(b).  The β-value may then be considered as: 
+u
+β=^{1}  (6.46) 
+u
+1*
+If the eccentricity is toward the exterior, Expression (6.39) applies. 
+103 
+
+===== PDF p108 (printed p104) =====
+EN 1992-1-1:2004 (E)
+(6)  For structures where the lateral stability does not depend on frame action between the 
+slabs and the columns, and where the adjacent spans do not differ in length by more than 25%, 
+approximate values for _{Figure 6.21N. }_{Note:}_{ Values of }_{β}_{ for use in a Country may be found in its National Annex.  Recommended values are given in }β may be used. _{ A  - internal column }
+ C 
+β = 1,5
+ B  - edge column 
+ B  A 
+β = 1,4
+β = 1,15
+(7)   Where a concentrated load is applied close to a flat slab column support the shear force ^{Figure 6.21N:  Recommended values for }^{β}^{r column }
+reduction according to 6.2.2 (6) and 6.2.3 (8) respectively is not valid and should not be 
+included.  
+(8)  The punching shear force V_Ed in a foundation slab may be reduced due to the favourable 
+action of the soil pressure.  
+(9)  The vertical component V_pd resulting from inclined prestressing tendons crossing  the 
+control section may be taken into account as a favourable action where relevant. 
+6.4.4  Punchingshearresistanceofslabsandcolumn bases withoutshear reinforcement 
+(1)  The punching shear resistance of a slab should be assessed for the basic control section 
+according to 6.4.2. The design punching shear resistance [MPa] may be calculated as follows: 
+()
+v=Ck (100ρf)1/ 3+k σ≥v+k σ  (6.47) 
+Rd,cRd,clck1cpmin1cp
+where: 
+f_ck is in MPa 
+200
+k=1+≤0,2dinmm
+d
+ρ_l  =_{ly}ρ⋅_{lz}ρ≤0,02
+ρ_l_y, _l_zρ  relate to the bonded tension steel in y- and z- directions respectively. The values 
+ρ_l_y and _l_zρ should be calculated as mean values taking into account a slab width 
+104 
+
+===== PDF p109 (printed p105) =====
+EN 1992-1-1:2004 (E)  
+equal to the column width plus 3d each side. 
+σ_cp  = (_cyσ + _czσ)/2 
+where 
+σ_cy,_czσ      are the normal concrete stresses in the critical section in y- and z- 
+directions (MPa, positive if compression): 
+N
+N
+Ed,y
+σ=Ed,z
+σ=  and 
+c,zA
+c,yA
+cz
+cy
+N_Edy, N_Edz are the longitudinal forces across the full bay for internal columns and the 
+longitudinal force across the control section for edge columns.  The force 
+may be from a load or prestressing action. 
+A_{Note}_{:  The values of }_c _{C}_{Rd,c}_{, }_{v}is the_{min}_{ and }_{k}_{1}_{ for use in a Country may be found in its National Annex. The }area of concrete according to the definition of N_Ed
+(2)  The punching resistance of column bases should be verified at control perimeters within 2^{recommended value for }^{C}^{Rd,c }^{is}^{0,18/}^{γ}^{c}^{, for }^{v}^{min}^{ is given by Expression (6.3N) and that for }^{k}^{1}^{ is 0,1.}d
+from the periphery of the column.   
+For concentric loading the net applied force is  
+V_Ed,red = V_Ed -   ∆V_Ed  (6.48) 
+where: 
+V_Edis the applied shear force 
+∆V_Ed is the net upward force within the control perimeter considered i.e. upward 
+pressure from soil minus self weight of base. 
+v_Ed  = V_Ed,red/ud   (6.49) 
+v=Ck(100ρf)^{1}^{/}^{3}x2d/a≥vx2d  (6.50)
+a^{Rd}^{Rd}^{c,}^{ck}^{min}
+where  
+a       is the distance from the periphery of the column to the control perimeter considered 
+C_Rd,c  is defined in 6.4.4(1) 
+v_min    is defined in 6.4.4(1) 
+k        is defined in 6.4.4(1)
+For eccentric loading 
+⎤
+V⎡+Mu
+v=k
+Ed,red1Ed  (6.51) 
+⎢
+⎥
+Ed
+udVW
+⎣
+⎦
+Ed,red
+Where k is defined in 6.4.3 (3) or 6.4.3 (4) as appropriate and W is similar to W_1 but for 
+perimeter u. 
+6.4.5  Punching shear resistance of slabs and column bases with shear reinforcement 
+(1)  Where shear reinforcement is required it should be calculated in accordance with 
+Expression (6.52): 
+v_Rd,cs = 0,75 v_Rd,c + 1,5 (d/s_r) A_sw f_ywd,ef (1/(u_1d)) sinα  (6.52) 
+105 
+
+===== PDF p110 (printed p106) =====
+EN 1992-1-1:2004 (E)
+where 
+A_sw is the area of one perimeter of shear reinforcement around the column [mm^{2}] 
+s_ris the radial spacing of perimeters of shear reinforcement[mm] 
+f_ywd,ef  is the effective design strength of the punching shear reinforcement, according to 
+f_ywd,ef  = 250 + 0,25 d ≤f_ywd [MPa] 
+d is the mean of the effective depths in the orthogonal directions [mm] 
+αis the angle between the shear reinforcement and the plane of the slab 
+If a single line of bent-down bars is provided, then the ratio d/s_r in Expression (6.52) may be 
+given the value 0,67. 
+(2)  Detailing requirements for punching shear reinforcement are given in 9.4.3.  
+(3)  Adjacent to thecolumn the punching shear resistance is limited to a maximum of: 
+β
+V
+=≤  (6.53) 
+Ed
+vv
+EdRd,max
+ud
+0
+where 
+u_0for an interior column u_0 = length of column periphery [mm] 
+for an edge column   u_0 = c_2 + 3d≤c_2 + 2c_1 [mm] 
+for a corner column  u_0 = 3d≤c_1 + c_2 [mm] 
+c_1, c_2 are the column dimensions as shown in Figure 6.20 
+νsee Expression (6.6) 
+βsee 6.4.3 (3), (4) and (5) 
+. ^{Note:}_0,5_ν_f_cd^{  The value of }^{v}^{Rd,max}^{ for us in a Country may be found in its National Annex.  The recommended value is }
+(4)  The control perimeter at which shear reinforcement is not required, u_out (or u_out,ef see Figure 
+6.22) should be calculated from Expression (6.54): 
+u_out,ef = βV_Ed / (v_Rd,c d)    (6.54) 
+The outermost perimeter of shear reinforcement should be placed at a distance not greater than 
+kd within u_out(or u_out,ef see Figure 6.22). 
+ B 
+ A 
+> 2d
+2d
+kd
+d
+kd
+d
+ A   Perimeter u_out  B    Perimeter u_out,ef  
+Figure 6.22:  Control perimeters at internal columns 
+The value of _Note:k for use in a Country may be found in its National Annex.  The recommended value is 1,5.
+106 
+
+===== PDF p111 (printed p107) =====
+EN 1992-1-1:2004 (E)  
+(5)   Where proprietary products are used as shear reinforcement, V_Rd,cs should be determined 
+by testing in accordance with the relevant European Technical Approval.  See also 9.4.3. 
+6.5 Design with strut and tie models 
+6.5.1 General 
+(1)P  Where a non-linear strain distribution exists (e.g. supports, near concentrated loads or 
+plain stress) strut-and-tie models may be used (see also 5.6.4). 
+6.5.2 Struts 
+(1)  The design strength for a concrete strut in a region with transverse compressive stress or 
+no transverse stress may be calculated from Expression (6.55) (see Figure 6.23).  
+σ
+Rd,max
+ A   transverse compressive stress or  
+       no transverse stress 
+ A 
+Figure 6.23:  Design strength of concrete struts without transverse tension 
+σ_Rd,max= f_cd  (6.55) 
+It may be appropriate to assume a higher design strength in regions where multi-axial 
+compression exists. 
+(2)  The design strength for concrete struts should be reduced in cracked compression zones 
+and, unless a more rigorous approach is used, may be calculated from Expression (6.56) (see 
+Figure 6.24). 
+σ
+Rd,max
+Figure 6.24:  Design strength of concrete struts with transverse tension 
+σ_{Note: }_{given by equation (6.57N). }_Rd,max_{The value of } = 0,6ν’f_cd_{ν}_{’ for use in a Country may be found in its National Annex. The recommended value is }  (6.56) 
+(3)  For struts between directly loaded areas, such as corbels or short deep beams, alternative ^{ν}^{’ = 1 - }^{f}^{ck }^{/250  }^{  (6.57N) }
+calculation methods are given in 6.2.2 and 6.2.3. 
+6.5.3 Ties 
+(1)  The design strength of transverse ties and reinforcement should be limited in accordance 
+with 3.2 and 3.3. 
+(2)   Reinforcement should be adequately anchored in the nodes.  
+107 
+
+===== PDF p112 (printed p108) =====
+EN 1992-1-1:2004 (E)
+(3)  Reinforcement required to resist the forces at the concentrated nodes may be smeared 
+over a length (see Figure 6.25 a) and b)).  When the reinforcement in the node area extends 
+over a considerable length of an element, the reinforcement should be distributed over the 
+length where the compression trajectories are curved (ties and struts). The tensile force T may 
+be obtained by: 
+⎛H⎞
+a) for partial discontinuity regions b≤, see Figure 6.25 a: 
+⎜⎟
+⎝2⎠
+1b−a
+T=F  (6.58)
+4b
+⎛H⎞
+b) for full discontinuity regions b>, see Figure 6.25 b:
+⎜⎟
+⎝2⎠
+1⎛−a⎞
+T=⎜10,7⎟F  (6.59) 
+4⎝h⎠
+b
+b
+ef
+ef
+a
+a
+F
+F
+D
+h = b
+z = h/2
+h = H/2
+B
+H
+ B     Continuity region 
+D
+ D     Discontinuity region 
+F

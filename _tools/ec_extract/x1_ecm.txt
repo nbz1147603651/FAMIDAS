@@ -1,0 +1,96 @@
+### EN1992-1-1 L109 :: ^3\.1\.3\s+Elastic deformation
+3.1.3  Elastic deformation 
+(1)  The elastic deformations of concrete largely depend on its composition (especially the 
+aggregates). The values given in this Standard should be regarded as indicative for general 
+applications.  However, they should be specifically assessed if the structure is likely to be 
+sensitive to deviations from these general values.
+(2)The modulus of elasticity of a concrete is controlled by the moduli of elasticity of its 
+components. Approximate values for the modulus of elasticity E_cm, secant value between _cσ = 0 
+ and  0,4f_cm, for concretes with quartzite aggregates, are given in Table 3.1. For limestone and 
+sandstone aggregates the value should be reduced by 10% and 30% respectively. For basalt 
+aggregates the value should be increased by 20%. _{Note:}_{  A Country’s National Annex may refer to non-contradictory complementary information. }
+28 
+
+===== PDF p33 (printed p29) =====
+EN 1992-1-1:2004 (E) 
+Table 3.1   Strength and deformation characteristics for concrete 
+-50)/40] 
+)/100]^{4}
+)/100]^{4 }
+)/100]^{4 }
+ 50 Mpa 
+Analytical relation 
+10))      
+< 2.8
+)/100]^{4}
+-50)^{0,53}
+C50/60 
+/ Explanation
++8(MPa) 
+ 50 Mpa 
+see Figure 3.3  50 Mpa ^{ck}
+see Figure 3.3  50 Mpa 
+ 50 Mpa 
+see Figure 3.4 ^{ck}
+see Figure 3.4 ^{ck}
+)/10]^{0,3}
+                > C50/60 
+95% fractile 
+ in MPa) 
+)=2,8+27[(98-f^{cm}
+)=2,6+35[(90-f
+5% fractile 
+f)=2,6+35[(90-
+see Figure 3.2 
+see Figure 3.2 ^{for }^{f}^{≥}^{ 50 Mpa }^{ck}
+f
+/_{cm}
+ f^{ck}
+f^{ck}
+≥_{ck})=1,75+0,55[(
+)=2,0+0,085(
+=1,4+23,4[(90-
+f2,12·In(1+(
+f^{0,31}^{cm}
+f
+≤_{(2/3)}
+0,7 
+for 
+f^{cm}= 22[(
+f^{ctm}
+f^{ctm}
+≥_{ck }
+≥
+≥
+≥_{ck}
+×
+×
+0,7
+1,3
+ = f^{ck}
+=
+f
+for f
+f^{ck}
+f^{ck}
+for  
+for 
+for 
+f^{ck}
+f^{cm}
+)_{00}
+×
+(_{cm }
+ = _{ctk;0,05}
+ = _{ctk;0,95}
+0,30
+/_{0}
+f^{cm}
+E
+ (
+=
+/_{0}^{00}
+/_{0}^{00}
+/_{0}^{00}
+/_{0}^{00}
+/_{0}^{00}

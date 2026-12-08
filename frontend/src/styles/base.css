@@ -1,0 +1,111 @@
+/* Base layer: the elements every page inherits. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font: var(--text-md) / 1.55 var(--font-sans);
+  color: var(--ink);
+  background: var(--surface-page);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+select,
+summary,
+a {
+  touch-action: manipulation;
+}
+
+button,
+a,
+summary {
+  cursor: pointer;
+}
+
+button {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+a {
+  color: var(--accent);
+}
+
+:focus-visible {
+  outline: 3px solid #65a9ff;
+  outline-offset: 2px;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  color: var(--ink-strong);
+  line-height: 1.35;
+}
+
+p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0;
+  padding-left: 1.4em;
+}
+
+svg {
+  flex: none;
+}
+
+/* A number a reader may compare belongs in a tabular face. */
+.num,
+td,
+.metric strong,
+.mono {
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.muted {
+  color: var(--ink-muted);
+}
+
+/* The skip link appears only when the keyboard reaches it. */
+.skip {
+  position: fixed;
+  top: -60px;
+  left: var(--space-5);
+  z-index: 40;
+  background: var(--surface-card);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-raised);
+}
+
+.skip:focus {
+  top: var(--space-2);
+}

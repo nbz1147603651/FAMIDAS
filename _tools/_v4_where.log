@@ -1,0 +1,95 @@
+﻿blobs=582  total=10.07 MB
+
+### 左幅_0           命中 309
+    203    20260901.bdn!P1Manager
+    48     20260901.tsn!YPH_DATROOT1/1/111/192
+    33     20260901.tsn!YPH_DATROOT1/1/111/113
+    25     20260901.tsn!YPH_DATROOT1/1/111/193
+
+### 左幅_1           命中 337
+    164    20260901.bdn!P1Manager
+    112    20260901.tsn!YPH_DATROOT1/1/111/113
+    36     20260901.tsn!YPH_DATROOT1/1/111/192
+    25     20260901.tsn!YPH_DATROOT1/1/111/193
+
+### 右幅_0           命中 173
+    149    20260901.bdn!P1Manager
+    24     20260901.tsn!YPH_DATROOT1/1/111/193
+
+### 右幅_1           命中 117
+    105    20260901.bdn!P1Manager
+    12     20260901.tsn!YPH_DATROOT1/1/111/193
+
+### P0             命中 446
+    438    20260901.acc
+    8      20260901.bdn!P1Manager
+
+### P1             命中 725
+    94     20260901.acc
+    79     20260901.tsn!YPH_DATROOT1/1/106/107
+    79     20260901.tsn!YPH_DATROOT1/1/106/108
+    79     20260901.tsn!YPH_DATROOT1/1/106/109
+    79     20260901.tsn!YPH_DATROOT1/1/106/185
+    78     20260901.bdn!P1Manager
+    77     20260901.tsn!YPH_DATROOT1/1/106/110
+    24     20260901.tsn!YPH_DATROOT1/1/111/113
+
+### 现浇             命中 203
+    28     20260901.bdn!P1Manager
+    17     20260901.bdn!模板对象列表/模板对象列表
+    15     20260901.acc
+    8      20260901.tsn!YPH_DATROOT1/1/111/189
+    8      20260901.tsn!YPH_DATROOT1/1/111/191
+    7      20260901.tsn!YPH_DATROOT1/1/60/61/62/63
+    7      20260901.tsn!YPH_DATROOT1/1/60/61/62/64
+    7      20260901.tsn!YPH_DATROOT1/1/60/61/62/65
+
+### 人群荷载           命中 8
+    4      20260901.bdn!P1Manager
+    4      20260901.bdn!模板对象列表/模板对象列表
+
+### 单车道荷载          命中 0
+
+### 等高通用箱梁1        命中 108
+    45     20260901.bdn!P1Manager
+    25     20260901.tsn!YPH_DATROOT1/1/111/192
+    17     20260901.tsn!YPH_DATROOT1/1/111/189
+    9      20260901.tsn!YPH_DATROOT1/1/111/113
+    9      20260901.tsn!YPH_DATROOT1/1/111/191
+    1      20260901.tsn!YPH_DATROOT1/1/111/112
+    1      20260901.tsn!YPH_DATROOT1/1/111/114
+    1      20260901.tsn!YPH_DATROOT1/1/111/115
+
+### 薄壁桥台1          命中 14
+    9      20260901.bdn!P1Manager
+    3      20260901.tsn!YPH_DATROOT1/1/146/190
+    2      20260901.tsn!YPH_DATROOT1/1/146/148
+
+### S0             命中 7
+    6      20260901.bdn!P1Manager
+    1      20260901.tsn!YPH_DATROOT1/1/60/61/62/63
+
+### 18D15          命中 188
+    88     20260901.bdn!P1Manager
+    28     20260901.tsn!YPH_DATROOT1/1/111/189
+    28     20260901.tsn!YPH_DATROOT1/1/111/191
+    22     20260901.tsn!YPH_DATROOT1/1/111/192
+    22     20260901.tsn!YPH_DATROOT1/1/111/193
+
+### C50            命中 1439
+    843    20260901.acc
+    143    20260901.bdn!P1Manager
+    8      20260901.tsn!YPH_DATROOT1/1/111/193
+    7      20260901.tsn!YPH_DATROOT1/1/111/189
+    7      20260901.tsn!YPH_DATROOT1/1/111/192
+    7      20260901.tsn!YPH_DATROOT1/1/32/33/34
+    7      20260901.tsn!YPH_DATROOT1/1/32/39/52/53
+    7      20260901.tsn!YPH_DATROOT1/1/32/39/52/54
+
+### 薄壁桥台1台帽        命中 0
+
+### N1@0710-BS     命中 0
+
+### 边界条件1-1        命中 0
+
+### 常规空间砼主梁        命中 0

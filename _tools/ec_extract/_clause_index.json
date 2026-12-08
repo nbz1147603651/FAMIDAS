@@ -1,0 +1,5106 @@
+{
+ "EN1990": {
+  "1.3": {
+   "title": "Assumptions",
+   "pdf_page": 13,
+   "printed": 11
+  },
+  "1.4": {
+   "title": "Distinction between Principles and Application Rules",
+   "pdf_page": 13,
+   "printed": 11
+  },
+  "1.5": {
+   "title": "Terms and definitions",
+   "pdf_page": 14,
+   "printed": 12
+  },
+  "1.5.1": {
+   "title": "Common terms used in EN 1990 to EN 1999",
+   "pdf_page": 14,
+   "printed": 12
+  },
+  "1.5.2": {
+   "title": "Special terms relating to design in general",
+   "pdf_page": 15,
+   "printed": 13
+  },
+  "1.5.3": {
+   "title": "Terms relating to actions",
+   "pdf_page": 18,
+   "printed": 16
+  },
+  "1.5.4": {
+   "title": "Terms relating to material and product properties",
+   "pdf_page": 21,
+   "printed": 19
+  },
+  "1.5.5": {
+   "title": "Terms relating to geometrical data",
+   "pdf_page": 21,
+   "printed": 19
+  },
+  "1.5.6": {
+   "title": "Terms relating to structural analysis",
+   "pdf_page": 22,
+   "printed": 20
+  },
+  "1.6": {
+   "title": "Symbols",
+   "pdf_page": 23,
+   "printed": 21
+  },
+  "2.1": {
+   "title": "Basic requirements",
+   "pdf_page": 26,
+   "printed": 24
+  },
+  "2.2": {
+   "title": "Reliability management",
+   "pdf_page": 27,
+   "printed": 25
+  },
+  "2.3": {
+   "title": "Design working life",
+   "pdf_page": 28,
+   "printed": 26
+  },
+  "2.4": {
+   "title": "Durability",
+   "pdf_page": 28,
+   "printed": 26
+  },
+  "2.5": {
+   "title": "Quality management",
+   "pdf_page": 29,
+   "printed": 27
+  },
+  "3.1": {
+   "title": "General",
+   "pdf_page": 30,
+   "printed": 28
+  },
+  "3.2": {
+   "title": "Design situations",
+   "pdf_page": 30,
+   "printed": 28
+  },
+  "3.3": {
+   "title": "Ultimate limit states",
+   "pdf_page": 31,
+   "printed": 29
+  },
+  "3.4": {
+   "title": "Serviceability limit states",
+   "pdf_page": 31,
+   "printed": 29
+  },
+  "3.5": {
+   "title": "Limit state design",
+   "pdf_page": 32,
+   "printed": 30
+  },
+  "4.1": {
+   "title": "Actions and environmental influences",
+   "pdf_page": 33,
+   "printed": 31
+  },
+  "4.1.1": {
+   "title": "Classification of actions",
+   "pdf_page": 33,
+   "printed": 31
+  },
+  "4.1.2": {
+   "title": "Characteristic values of actions",
+   "pdf_page": 33,
+   "printed": 31
+  },
+  "4.1.3": {
+   "title": "Other representative values of variable actions",
+   "pdf_page": 35,
+   "printed": 33
+  },
+  "4.1.4": {
+   "title": "Representation of fatigue actions",
+   "pdf_page": 35,
+   "printed": 33
+  },
+  "4.1.5": {
+   "title": "Representation of dynamic actions",
+   "pdf_page": 35,
+   "printed": 33
+  },
+  "4.1.6": {
+   "title": "Geotechnical actions",
+   "pdf_page": 36,
+   "printed": 34
+  },
+  "4.1.7": {
+   "title": "Environmental influences",
+   "pdf_page": 36,
+   "printed": 34
+  },
+  "4.2": {
+   "title": "Material and product properties",
+   "pdf_page": 36,
+   "printed": 34
+  },
+  "4.3": {
+   "title": "Geometrical data",
+   "pdf_page": 37,
+   "printed": 35
+  },
+  "5.1": {
+   "title": "Structural analysis",
+   "pdf_page": 38,
+   "printed": 36
+  },
+  "5.1.1": {
+   "title": "Structural modelling",
+   "pdf_page": 38,
+   "printed": 36
+  },
+  "5.1.2": {
+   "title": "Static actions",
+   "pdf_page": 38,
+   "printed": 36
+  },
+  "5.1.3": {
+   "title": "Dynamic actions",
+   "pdf_page": 38,
+   "printed": 36
+  },
+  "5.1.4": {
+   "title": "Fire design",
+   "pdf_page": 39,
+   "printed": 37
+  },
+  "5.2": {
+   "title": "Design assisted by testing",
+   "pdf_page": 40,
+   "printed": 38
+  },
+  "6.1": {
+   "title": "General",
+   "pdf_page": 41,
+   "printed": 39
+  },
+  "6.2": {
+   "title": "Limitations",
+   "pdf_page": 41,
+   "printed": 39
+  },
+  "6.3": {
+   "title": "Design values",
+   "pdf_page": 41,
+   "printed": 39
+  },
+  "6.3.1": {
+   "title": "Design values of actions",
+   "pdf_page": 41,
+   "printed": 39
+  },
+  "6.3.2": {
+   "title": "Design values of the effects of actions",
+   "pdf_page": 42,
+   "printed": 40
+  },
+  "6.3.3": {
+   "title": "Design values of material or product properties",
+   "pdf_page": 43,
+   "printed": 41
+  },
+  "6.3.4": {
+   "title": "Design values of geometrical data",
+   "pdf_page": 43,
+   "printed": 41
+  },
+  "6.3.5": {
+   "title": "Design resistance",
+   "pdf_page": 44,
+   "printed": 42
+  },
+  "6.4": {
+   "title": "Ultimate limit states",
+   "pdf_page": 45,
+   "printed": 43
+  },
+  "6.4.1": {
+   "title": "General",
+   "pdf_page": 45,
+   "printed": 43
+  },
+  "6.4.2": {
+   "title": "Verifications of static equilibrium and resistance",
+   "pdf_page": 46,
+   "printed": 44
+  },
+  "6.4.3": {
+   "title": "Combination of actions (fatigue verifications excluded)",
+   "pdf_page": 46,
+   "printed": 44
+  },
+  "6.4.3.1": {
+   "title": "General",
+   "pdf_page": 46,
+   "printed": 44
+  },
+  "6.4.3.2": {
+   "title": "Combinations of actions for persistent or transient design situations (funda-",
+   "pdf_page": 47,
+   "printed": 45
+  },
+  "6.4.3.3": {
+   "title": "Combinations of actions for accidental design situations",
+   "pdf_page": 48,
+   "printed": 46
+  },
+  "6.4.3.4": {
+   "title": "Combinations of actions for seismic design situations",
+   "pdf_page": 48,
+   "printed": 46
+  },
+  "6.4.4": {
+   "title": "Partial factors for actions and combinations of actions",
+   "pdf_page": 48,
+   "printed": 46
+  },
+  "6.4.5": {
+   "title": "Partial factors for materials and products",
+   "pdf_page": 49,
+   "printed": 47
+  },
+  "6.5": {
+   "title": "Serviceability limit states",
+   "pdf_page": 49,
+   "printed": 47
+  },
+  "6.5.1": {
+   "title": "Verifications",
+   "pdf_page": 49,
+   "printed": 47
+  },
+  "6.5.2": {
+   "title": "Serviceability criteria",
+   "pdf_page": 49,
+   "printed": 47
+  },
+  "6.5.3": {
+   "title": "Combination of actions",
+   "pdf_page": 49,
+   "printed": 47
+  },
+  "6.5.4": {
+   "title": "Partial factors for materials",
+   "pdf_page": 50,
+   "printed": 48
+  },
+  "A1.1": {
+   "title": "Field of application",
+   "pdf_page": 51,
+   "printed": 49
+  },
+  "A1.2": {
+   "title": "Combinations of actions",
+   "pdf_page": 51,
+   "printed": 49
+  },
+  "A1.2.1": {
+   "title": "General",
+   "pdf_page": 51,
+   "printed": 49
+  },
+  "A1.2.2": {
+   "title": "Values of ψ factors",
+   "pdf_page": 51,
+   "printed": 49
+  },
+  "A1.3": {
+   "title": "Ultimate limit states",
+   "pdf_page": 52,
+   "printed": 50
+  },
+  "A1.3.1": {
+   "title": "Design values of actions in persistent and transient design situations",
+   "pdf_page": 52,
+   "printed": 50
+  },
+  "A1.3.2": {
+   "title": "Design values of actions in the accidental and seismic design situations",
+   "pdf_page": 56,
+   "printed": 54
+  },
+  "A1.4": {
+   "title": "Serviceability limit states",
+   "pdf_page": 57,
+   "printed": 55
+  },
+  "A1.4.1": {
+   "title": "Partial factors for actions",
+   "pdf_page": 57,
+   "printed": 55
+  },
+  "A1.4.2": {
+   "title": "Serviceability criteria",
+   "pdf_page": 57,
+   "printed": 55
+  },
+  "A1.4.3": {
+   "title": "Deformations and horizontal displacements",
+   "pdf_page": 57,
+   "printed": 55
+  },
+  "A1.4.4": {
+   "title": "Vibrations",
+   "pdf_page": 59,
+   "printed": 57
+  },
+  "A2.2.1(2)": {
+   "title": "NOTE 1",
+   "pdf_page": 60,
+   "printed": 58
+  },
+  "A2.2.6(1)": {
+   "title": "NOTE 1",
+   "pdf_page": 60,
+   "printed": 58
+  },
+  "A2.3.1": {
+   "title": "Table A2.4(A)",
+   "pdf_page": 60,
+   "printed": 58
+  },
+  "A2.3.2": {
+   "title": "Table A2.5",
+   "pdf_page": 60,
+   "printed": 58
+  },
+  "A2.4.4.1(1)": {
+   "title": "NOTE 3",
+   "pdf_page": 61,
+   "printed": 59
+  },
+  "A2.7": {
+   "title": "NOTE",
+   "pdf_page": 61,
+   "printed": 59
+  },
+  "A2.8": {
+   "title": "NOTE 3",
+   "pdf_page": 61,
+   "printed": 59
+  },
+  "A2.1": {
+   "title": "Field of application",
+   "pdf_page": 62,
+   "printed": 60
+  },
+  "A2.1.1": {
+   "title": "General",
+   "pdf_page": 62,
+   "printed": 60
+  },
+  "A2.1.2": {
+   "title": "Symbols",
+   "pdf_page": 62,
+   "printed": 60
+  },
+  "A2.2": {
+   "title": "Combinations of actions",
+   "pdf_page": 63,
+   "printed": 61
+  },
+  "A2.2.1": {
+   "title": "General",
+   "pdf_page": 63,
+   "printed": 61
+  },
+  "A2.2.2": {
+   "title": "Combination rules for road bridges",
+   "pdf_page": 65,
+   "printed": 63
+  },
+  "A2.2.3": {
+   "title": "Combination rules for footbridges",
+   "pdf_page": 66,
+   "printed": 64
+  },
+  "A2.2.4": {
+   "title": "Combination rules for railway bridges",
+   "pdf_page": 66,
+   "printed": 64
+  },
+  "A2.2.5": {
+   "title": "Combinations of actions for accidental (non seismic) design situations",
+   "pdf_page": 67,
+   "printed": 65
+  },
+  "A2.2.6": {
+   "title": "Values of ψ factors",
+   "pdf_page": 67,
+   "printed": 65
+  },
+  "A2.3": {
+   "title": "Ultimate limit states",
+   "pdf_page": 70,
+   "printed": 68
+  },
+  "A2.4": {
+   "title": "Serviceability and other specific limit states",
+   "pdf_page": 76,
+   "printed": 74
+  },
+  "A2.4.1": {
+   "title": "General",
+   "pdf_page": 76,
+   "printed": 74
+  },
+  "A2.4.2": {
+   "title": "Serviceability criteria regarding deformation and vibration for road bridges",
+   "pdf_page": 77,
+   "printed": 75
+  },
+  "A2.4.3": {
+   "title": "Verifications concerning vibration for footbridges due to pedestrian traffic",
+   "pdf_page": 77,
+   "printed": 75
+  },
+  "A2.4.3.1": {
+   "title": "Design situations and associated traffic assumptions",
+   "pdf_page": 78,
+   "printed": 76
+  },
+  "A2.4.3.2": {
+   "title": "Pedestrian comfort criteria (for serviceability)",
+   "pdf_page": 78,
+   "printed": 76
+  },
+  "5": {
+   "title": "Hz for vertical vibrations,",
+   "pdf_page": 78,
+   "printed": 76
+  },
+  "A2.4.4": {
+   "title": "Verifications regarding deformations and vibrations for railway bridges",
+   "pdf_page": 79,
+   "printed": 77
+  },
+  "A2.4.4.1": {
+   "title": "General",
+   "pdf_page": 79,
+   "printed": 77
+  },
+  "A2.4.4.2": {
+   "title": "Criteria for traffic safety",
+   "pdf_page": 80,
+   "printed": 78
+  },
+  "A2.4.4.2.1": {
+   "title": "Vertical acceleration of the deck",
+   "pdf_page": 80,
+   "printed": 78
+  },
+  "30": {
+   "title": "Hz;",
+   "pdf_page": 80,
+   "printed": 78
+  },
+  "A2.4.4.2.2": {
+   "title": "Deck twist",
+   "pdf_page": 80,
+   "printed": 78
+  },
+  "A2.4.4.2.3": {
+   "title": "Vertical deformation of the deck",
+   "pdf_page": 81,
+   "printed": 79
+  },
+  "A2.4.4.2.4": {
+   "title": "Transverse deformation and vibration of the deck",
+   "pdf_page": 82,
+   "printed": 80
+  },
+  "A2.4.4.2.5": {
+   "title": "Longitudinal displacement of the deck",
+   "pdf_page": 83,
+   "printed": 81
+  },
+  "A2.4.4.3": {
+   "title": "Limiting values for the maximum vertical deflection for passenger",
+   "pdf_page": 83,
+   "printed": 81
+  },
+  "A2.4.4.3.1": {
+   "title": "Comfort criteria",
+   "pdf_page": 83,
+   "printed": 81
+  },
+  "A2.4.4.3.2": {
+   "title": "Deflection criteria for checking passenger comfort",
+   "pdf_page": 83,
+   "printed": 81
+  },
+  "A2.4.4.3.3": {
+   "title": "Requirements for a dynamic vehicle/bridge interaction analysis for checking",
+   "pdf_page": 85,
+   "printed": 83
+  },
+  "B1": {
+   "title": "Scope and field of application",
+   "pdf_page": 86,
+   "printed": 84
+  },
+  "B2": {
+   "title": "Symbols",
+   "pdf_page": 86,
+   "printed": 84
+  },
+  "B3": {
+   "title": "Reliability differentiation",
+   "pdf_page": 87,
+   "printed": 85
+  },
+  "B3.1": {
+   "title": "Consequences classes",
+   "pdf_page": 87,
+   "printed": 85
+  },
+  "B3.2": {
+   "title": "Differentiation by β values",
+   "pdf_page": 87,
+   "printed": 85
+  },
+  "B3.3": {
+   "title": "Differentiation by measures relating to the partial factors",
+   "pdf_page": 88,
+   "printed": 86
+  },
+  "B4": {
+   "title": "Design supervision differentiation",
+   "pdf_page": 88,
+   "printed": 86
+  },
+  "B5": {
+   "title": "Inspection during execution",
+   "pdf_page": 89,
+   "printed": 87
+  },
+  "B6": {
+   "title": "Partial factors for resistance properties",
+   "pdf_page": 90,
+   "printed": 88
+  },
+  "C1": {
+   "title": "Scope and Field of Applications",
+   "pdf_page": 91,
+   "printed": 89
+  },
+  "C2": {
+   "title": "Symbols",
+   "pdf_page": 91,
+   "printed": 89
+  },
+  "C3": {
+   "title": "Introduction",
+   "pdf_page": 92,
+   "printed": 90
+  },
+  "C4": {
+   "title": "Overview of reliability methods",
+   "pdf_page": 92,
+   "printed": 90
+  },
+  "C5": {
+   "title": "Reliability index β",
+   "pdf_page": 93,
+   "printed": 91
+  },
+  "C6": {
+   "title": "Target values of reliability index β",
+   "pdf_page": 94,
+   "printed": 92
+  },
+  "C7": {
+   "title": "Approach for calibration of design values",
+   "pdf_page": 95,
+   "printed": 93
+  },
+  "C8": {
+   "title": "Reliability verification formats in Eurocodes",
+   "pdf_page": 97,
+   "printed": 95
+  },
+  "C9": {
+   "title": "Partial factors in EN 1990",
+   "pdf_page": 98,
+   "printed": 96
+  },
+  "D1": {
+   "title": "Scope and field of application",
+   "pdf_page": 101,
+   "printed": 99
+  },
+  "D2": {
+   "title": "Symbols",
+   "pdf_page": 101,
+   "printed": 99
+  },
+  "D3": {
+   "title": "Types of tests",
+   "pdf_page": 102,
+   "printed": 100
+  },
+  "D4": {
+   "title": "Planning of tests",
+   "pdf_page": 103,
+   "printed": 101
+  },
+  "D5": {
+   "title": "Derivation of design values",
+   "pdf_page": 105,
+   "printed": 103
+  },
+  "D6": {
+   "title": "General principles for statistical evaluations",
+   "pdf_page": 106,
+   "printed": 104
+  },
+  "D7": {
+   "title": "Statistical determination of a single property",
+   "pdf_page": 106,
+   "printed": 104
+  },
+  "D7.1": {
+   "title": "General",
+   "pdf_page": 106,
+   "printed": 104
+  },
+  "D7.2": {
+   "title": "Assessment via the characteristic value",
+   "pdf_page": 107,
+   "printed": 105
+  },
+  "D7.3": {
+   "title": "Direct assessment of the design value for ULS verifications",
+   "pdf_page": 108,
+   "printed": 106
+  },
+  "D8": {
+   "title": "Statistical determination of resistance models",
+   "pdf_page": 109,
+   "printed": 107
+  },
+  "D8.1": {
+   "title": "General",
+   "pdf_page": 109,
+   "printed": 107
+  },
+  "D8.2": {
+   "title": "Standard evaluation procedure (Method (a))",
+   "pdf_page": 109,
+   "printed": 107
+  },
+  "D8.2.1": {
+   "title": "General",
+   "pdf_page": 109,
+   "printed": 107
+  },
+  "D8.2.2": {
+   "title": "Standard procedure",
+   "pdf_page": 110,
+   "printed": 108
+  },
+  "D8.2.2.1": {
+   "title": "Step 1 : Develop a design model",
+   "pdf_page": 110,
+   "printed": 108
+  },
+  "D8.2.2.2": {
+   "title": "Step 2 : Compare experimental and theoretical values",
+   "pdf_page": 110,
+   "printed": 108
+  },
+  "D8.2.2.3": {
+   "title": "Step 3 : Estimate the mean value correction factor b",
+   "pdf_page": 111,
+   "printed": 109
+  },
+  "D8.2.2.4": {
+   "title": "Step 4 : Estimate the coefficient of variation of the errors",
+   "pdf_page": 111,
+   "printed": 109
+  },
+  "D8.2.2.5": {
+   "title": "Step 5 : Analyse compatibility",
+   "pdf_page": 111,
+   "printed": 109
+  },
+  "D8.2.2.6": {
+   "title": "Step 6 : Determine the coefficients of variation VXi of the basic variables",
+   "pdf_page": 112,
+   "printed": 110
+  },
+  "D8.2.2.7": {
+   "title": "Step 7 : Determine the characteristic value  rk  of the resistance",
+   "pdf_page": 112,
+   "printed": 110
+  },
+  "D8.3": {
+   "title": "Standard evaluation procedure (Method (b))",
+   "pdf_page": 114,
+   "printed": 112
+  },
+  "D8.4": {
+   "title": "Use of additional prior knowledge",
+   "pdf_page": 114,
+   "printed": 112
+  }
+ },
+ "EN1990_NA": {
+  "15": {
+   "title": "December 2004",
+   "pdf_page": 2,
+   "printed": -2
+  }
+ },
+ "EN1991-1-1": {
+  "1.2": {
+   "title": "Normative References",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.3": {
+   "title": "Distinction between Principles and Application Rules",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.4": {
+   "title": "Terms and definitions",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.5": {
+   "title": "Symbols",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "2.1": {
+   "title": "Self-weight",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "2.2": {
+   "title": "Imposed loads",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "3.1": {
+   "title": "General",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "3.2": {
+   "title": "Permanent loads",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "3.3": {
+   "title": "Imposed loads",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "3.3.1": {
+   "title": "General",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "3.3.2": {
+   "title": "Additional provisions for buildings",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "4.1": {
+   "title": "General",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "5.1": {
+   "title": "Representation of actions",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "5.2": {
+   "title": "Characteristic values of self-weight",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "5.2.1": {
+   "title": "General",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "5.2.2": {
+   "title": "Additional provisions for buildings",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "5.2.3": {
+   "title": "Additional provisions specific for bridges",
+   "pdf_page": 22,
+   "printed": 18
+  },
+  "6.1": {
+   "title": "Representation of actions",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "6.2": {
+   "title": "Load arrangements",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "6.2.1": {
+   "title": "Floors, beams and roofs",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "6.2.2": {
+   "title": "Columns and walls",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "6.3": {
+   "title": "Characteristic values of Imposed Loads",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "6.3.1": {
+   "title": "Residential, social, commercial and administration areas",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "6.3.1.1": {
+   "title": "Categories",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "6.3.1.2": {
+   "title": "Values of actions",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "6.3.2": {
+   "title": "Areas for storage and industrial activities",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "6.3.2.1": {
+   "title": "Categories",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "6.3.2.2": {
+   "title": "Values for Actions",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "6.3.2.3": {
+   "title": "Actions induced by forklifts",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "6.3.2.4": {
+   "title": "Actions induced by transport vehicles",
+   "pdf_page": 30,
+   "printed": 26
+  },
+  "6.3.2.5": {
+   "title": "Actions induced by special devices for maintenance",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "6.3.3": {
+   "title": "Garages and vehicle traffic areas (excluding bridges)",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "6.3.3.1": {
+   "title": "Categories",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "6.3.3.2": {
+   "title": "Values of actions",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "6.3.4": {
+   "title": "Roofs",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "6.3.4.1": {
+   "title": "Categories",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "6.3.4.2": {
+   "title": "Values of actions",
+   "pdf_page": 33,
+   "printed": 29
+  },
+  "6.4": {
+   "title": "Horizontal loads on parapets and partition walls acting as barriers",
+   "pdf_page": 34,
+   "printed": 30
+  }
+ },
+ "EN1991-1-3": {
+  "24": {
+   "title": "July 2003",
+   "pdf_page": 2,
+   "printed": -2
+  },
+  "15": {
+   "title": "December 2004",
+   "pdf_page": 2,
+   "printed": -2
+  },
+  "1": {
+   "title": "Agreement between the Commission of the European Communities and the European Committee for",
+   "pdf_page": 8,
+   "printed": 4
+  },
+  "3": {
+   "title": "According to Art. 12 of the CPD the interpretative documents shall :",
+   "pdf_page": 9,
+   "printed": 5
+  },
+  "B1": {
+   "title": "Scope",
+   "pdf_page": 37,
+   "printed": 33
+  },
+  "B2": {
+   "title": "Multi-span roofs",
+   "pdf_page": 37,
+   "printed": 33
+  },
+  "B3": {
+   "title": "Roofs abutting and close to taller structures",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "B4": {
+   "title": "Roofs where drifting occurs at projections, obstructions and",
+   "pdf_page": 39,
+   "printed": 35
+  }
+ },
+ "EN1991-1-4": {
+  "1.1": {
+   "title": "Scope",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.2": {
+   "title": "Normative references",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.3": {
+   "title": "Assumptions",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.4": {
+   "title": "Distinction between Principles and Application Rules",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.5": {
+   "title": "Design assisted by testing and measurements",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.6": {
+   "title": "Definitions",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.7": {
+   "title": "Symbols",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "3.1": {
+   "title": "Nature",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "3.2": {
+   "title": "Representations of wind actions",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "3.3": {
+   "title": "Classification of wind actions",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "3.4": {
+   "title": "Characteristic values",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "3.5": {
+   "title": "Models",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "4.1": {
+   "title": "Basis for calculation",
+   "pdf_page": 22,
+   "printed": 18
+  },
+  "4.2": {
+   "title": "Basic values",
+   "pdf_page": 22,
+   "printed": 18
+  },
+  "4.3": {
+   "title": "Mean wind",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "4.3.1": {
+   "title": "Variation with height",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "4.3.2": {
+   "title": "Terrain roughness",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "4.3.3": {
+   "title": "Terrain orography",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "4.3.4": {
+   "title": "Large and considerably higher neighbouring structures",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "4.3.5": {
+   "title": "Closely spaced buildings and obstacles",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "4.4": {
+   "title": "Wind turbulence",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "4.5": {
+   "title": "Peak velocity pressure",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "5.1": {
+   "title": "General",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "5.2": {
+   "title": "Wind pressure on surfaces",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "5.3": {
+   "title": "Wind forces",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "6.1": {
+   "title": "General",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "6.2": {
+   "title": "Determination of cscd",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "6.3": {
+   "title": "Detailed procedure",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "6.3.1": {
+   "title": "Structural factor cscd",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "6.3.2": {
+   "title": "Serviceability assessments",
+   "pdf_page": 34,
+   "printed": 30
+  },
+  "6.3.3": {
+   "title": "Wake buffeting",
+   "pdf_page": 34,
+   "printed": 30
+  },
+  "7.1": {
+   "title": "General",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "7.1.1": {
+   "title": "Choice of aerodynamic coefficient",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "7.1.2": {
+   "title": "Asymmetric and counteracting pressures and forces",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "7.1.3": {
+   "title": "Effects of ice and snow",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "7.2": {
+   "title": "Pressure coefficients for buildings",
+   "pdf_page": 37,
+   "printed": 33
+  },
+  "7.2.1": {
+   "title": "General",
+   "pdf_page": 37,
+   "printed": 33
+  },
+  "7.2.2": {
+   "title": "Vertical walls of rectangular plan buildings",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "7.2.3": {
+   "title": "Flat roofs",
+   "pdf_page": 41,
+   "printed": 37
+  },
+  "7.2.4": {
+   "title": "Monopitch roofs",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "7.2.5": {
+   "title": "Duopitch roofs",
+   "pdf_page": 47,
+   "printed": 43
+  },
+  "7.2.6": {
+   "title": "Hipped roofs",
+   "pdf_page": 51,
+   "printed": 47
+  },
+  "7.2.7": {
+   "title": "Multispan roofs",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "7.2.8": {
+   "title": "Vaulted roofs and domes",
+   "pdf_page": 54,
+   "printed": 50
+  },
+  "7.2.9": {
+   "title": "Internal pressure",
+   "pdf_page": 55,
+   "printed": 51
+  },
+  "7.2.10": {
+   "title": "Pressure on walls or roofs with more than one skin",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "7.3": {
+   "title": "Canopy roofs",
+   "pdf_page": 58,
+   "printed": 54
+  },
+  "7.4": {
+   "title": "Free-standing walls, parapets, fences and signboards",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "7.4.1": {
+   "title": "Free-standing walls and parapets",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "7.4.2": {
+   "title": "Shelter factors for walls and fences",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "7.4.3": {
+   "title": "Signboards",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "7.5": {
+   "title": "Friction coefficients",
+   "pdf_page": 68,
+   "printed": 64
+  },
+  "7.6": {
+   "title": "Structural elements with rectangular sections",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "7.7": {
+   "title": "Structural elements with sharp edged section",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "7.8": {
+   "title": "Structural elements with regular polygonal section",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "7.9": {
+   "title": "Circular cylinders",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "7.9.1": {
+   "title": "External pressure coefficients",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "7.9.2": {
+   "title": "Force coefficients",
+   "pdf_page": 75,
+   "printed": 71
+  },
+  "7.9.3": {
+   "title": "Force coefficients for vertical cylinders in a row arrangement",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "7.10": {
+   "title": "Spheres",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "7.11": {
+   "title": "Lattice structures and scaffoldings",
+   "pdf_page": 80,
+   "printed": 76
+  },
+  "7.12": {
+   "title": "Flags",
+   "pdf_page": 82,
+   "printed": 78
+  },
+  "7.13": {
+   "title": "Effective slenderness λ and end-effect factor ψλ",
+   "pdf_page": 84,
+   "printed": 80
+  },
+  "8.1": {
+   "title": "General",
+   "pdf_page": 86,
+   "printed": 82
+  },
+  "8.2": {
+   "title": "Choice of the response calculation procedure",
+   "pdf_page": 89,
+   "printed": 85
+  },
+  "8.3": {
+   "title": "Force coefficients",
+   "pdf_page": 89,
+   "printed": 85
+  },
+  "8.3.1": {
+   "title": "Force coefficients in x-direction (general method)",
+   "pdf_page": 89,
+   "printed": 85
+  },
+  "8.3.2": {
+   "title": "Force in x-direction – Simplified Method",
+   "pdf_page": 92,
+   "printed": 88
+  },
+  "8.3.3": {
+   "title": "Wind forces on bridge decks in z-direction",
+   "pdf_page": 93,
+   "printed": 89
+  },
+  "8.3.4": {
+   "title": "Wind forces on bridge decks in y-direction",
+   "pdf_page": 94,
+   "printed": 90
+  },
+  "8.4": {
+   "title": "Bridge piers",
+   "pdf_page": 95,
+   "printed": 91
+  },
+  "8.4.1": {
+   "title": "Wind directions and design situations",
+   "pdf_page": 95,
+   "printed": 91
+  },
+  "8.4.2": {
+   "title": "Wind effects on piers",
+   "pdf_page": 95,
+   "printed": 91
+  }
+ },
+ "EN1991-1-5": {
+  "5.1": {
+   "title": "General",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "5.2": {
+   "title": "Determination of temperatures",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "5.3": {
+   "title": "Determination of temperature profiles",
+   "pdf_page": 22,
+   "printed": 18
+  },
+  "6.1.2": {
+   "title": "Consideration of thermal actions",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "6.1.3": {
+   "title": "Uniform temperature component",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "6.1.3.1": {
+   "title": "General",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "6.1.3.2": {
+   "title": "Shade air temperature",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "6.1.3.3": {
+   "title": "Range of uniform bridge temperature component",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "6.1.4.1": {
+   "title": "Vertical linear component (Approach 1)",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "6.1.4.2": {
+   "title": "Vertical temperature components with non-linear effects (Approach 2)",
+   "pdf_page": 30,
+   "printed": 26
+  },
+  "2": {
+   "title": "Concrete deck on steel box, truss",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "6.1.4.3": {
+   "title": "Horizontal components",
+   "pdf_page": 34,
+   "printed": 30
+  },
+  "6.1.4.4": {
+   "title": "Temperature difference components within walls of concrete box",
+   "pdf_page": 34,
+   "printed": 30
+  },
+  "1": {
+   "title": "Outer face warmer",
+   "pdf_page": 39,
+   "printed": 35
+  }
+ },
+ "EN1991-2": {
+  "4.3.3(4)": {
+   "title": "NOTE",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "4.4.1(2)": {
+   "title": "NOTE",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "4.5.2": {
+   "title": "NOTE 3",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "4.6.1(2)": {
+   "title": "NOTE",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "4.6.1(3)": {
+   "title": "NOTE",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "4.6.5(1)": {
+   "title": "NOTE",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "4.8(1)": {
+   "title": "NOTE 2",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "4.9.1(1)": {
+   "title": "NOTE",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "5.6.3(2)": {
+   "title": "NOTE",
+   "pdf_page": 17,
+   "printed": 13
+  },
+  "1.1": {
+   "title": "Scope",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "1.2": {
+   "title": "Normative references",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.3": {
+   "title": "Distinction between Principles and Application Rules",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.4": {
+   "title": "Terms and definitions",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "1.4.1": {
+   "title": "Harmonised terms and common definitions",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "5": {
+   "title": "ETAG : European Technical Approval Guideline",
+   "pdf_page": 21,
+   "printed": 17
+  },
+  "1.4.2": {
+   "title": "Terms and definitions specifically for road bridges",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "1.4.3": {
+   "title": "Terms and definitions specifically for railway bridges",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "1.5": {
+   "title": "Symbols",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "1.5.1": {
+   "title": "Common symbols",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "1.5.2": {
+   "title": "Symbols specifically for sections 4 and 5",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "1.5.3": {
+   "title": "Symbols specifically for section 6",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.1": {
+   "title": "General",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "2.2": {
+   "title": "Variable actions",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "2.3": {
+   "title": "Actions for accidental design situations",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "4.1": {
+   "title": "Field of application",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "4.2": {
+   "title": "Representation of actions",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "4.2.1": {
+   "title": "Models of road traffic loads",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "4.2.2": {
+   "title": "Loading classes",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "4.2.3": {
+   "title": "Divisions of the carriageway into notional lanes",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "4.2.4": {
+   "title": "Location and numbering of the lanes for design",
+   "pdf_page": 37,
+   "printed": 33
+  },
+  "1": {
+   "title": "Notional Lane Nr. 1",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "2": {
+   "title": "Notional Lane Nr. 2",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "3": {
+   "title": "Notional Lane Nr. 3",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "4": {
+   "title": "Remaining area",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "4.2.5": {
+   "title": "Application of the load models on the individual lanes",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "4.3": {
+   "title": "Vertical loads - Characteristic values",
+   "pdf_page": 39,
+   "printed": 35
+  },
+  "4.3.1": {
+   "title": "General and associated design situations",
+   "pdf_page": 39,
+   "printed": 35
+  },
+  "4.3.2": {
+   "title": "Load Model 1",
+   "pdf_page": 39,
+   "printed": 35
+  },
+  "4.3.3": {
+   "title": "Load Model 2",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "4.3.4": {
+   "title": "Load Model 3 (special vehicles)",
+   "pdf_page": 43,
+   "printed": 39
+  },
+  "4.3.5": {
+   "title": "Load Model 4 (crowd loading)",
+   "pdf_page": 43,
+   "printed": 39
+  },
+  "4.3.6": {
+   "title": "Dispersal of concentrated loads",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "4.4": {
+   "title": "Horizontal forces - Characteristic values",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "4.4.1": {
+   "title": "Braking and acceleration forces",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "6": {
+   "title": "STANAG : Military STANdardization AGreements (STANAG 2021)",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "4.4.2": {
+   "title": "Centrifugal and other transverse forces",
+   "pdf_page": 46,
+   "printed": 42
+  },
+  "4.5": {
+   "title": "Groups of traffic loads on road bridges",
+   "pdf_page": 46,
+   "printed": 42
+  },
+  "4.5.1": {
+   "title": "Characteristic values of the multi-component action",
+   "pdf_page": 46,
+   "printed": 42
+  },
+  "4.5.3": {
+   "title": "Groups of loads in transient design situations",
+   "pdf_page": 48,
+   "printed": 44
+  },
+  "4.6": {
+   "title": "Fatigue load models",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "4.6.1": {
+   "title": "General",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "4.6.2": {
+   "title": "Fatigue Load Model 1 (similar to LM1)",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "4.6.3": {
+   "title": "Fatigue Load Model 2 (set of \"frequent\" lorries)",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "4.6.4": {
+   "title": "Fatigue Load Model 3 (single vehicle model)",
+   "pdf_page": 53,
+   "printed": 49
+  },
+  "4.6.5": {
+   "title": "Fatigue Load Model 4 (set of \"standard\" lorries)",
+   "pdf_page": 54,
+   "printed": 50
+  },
+  "4.6.6": {
+   "title": "Fatigue Load Model 5 (based on recorded road traffic data)",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "4.7": {
+   "title": "Actions for accidental design situations",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "4.7.1": {
+   "title": "General",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "4.7.2": {
+   "title": "Collision forces from vehicles under the bridge",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "4.7.2.1": {
+   "title": "Collision forces on piers and other supporting members",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "4.7.2.2": {
+   "title": "Collision forces on decks",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "4.7.3": {
+   "title": "Actions from vehicles on the bridge",
+   "pdf_page": 58,
+   "printed": 54
+  },
+  "4.7.3.1": {
+   "title": "Vehicle on footways and cycle tracks on road bridges",
+   "pdf_page": 58,
+   "printed": 54
+  },
+  "4.7.3.2": {
+   "title": "Collision forces on kerbs",
+   "pdf_page": 59,
+   "printed": 55
+  },
+  "4.7.3.3": {
+   "title": "Collision forces on vehicle restraint systems",
+   "pdf_page": 59,
+   "printed": 55
+  },
+  "4.7.3.4": {
+   "title": "Collision forces on structural members",
+   "pdf_page": 60,
+   "printed": 56
+  },
+  "4.8": {
+   "title": "Actions on pedestrian parapets",
+   "pdf_page": 60,
+   "printed": 56
+  },
+  "4.9": {
+   "title": "Load models for abutments and walls adjacent to bridges",
+   "pdf_page": 61,
+   "printed": 57
+  },
+  "4.9.1": {
+   "title": "Vertical loads",
+   "pdf_page": 61,
+   "printed": 57
+  },
+  "4.9.2": {
+   "title": "Horizontal force",
+   "pdf_page": 61,
+   "printed": 57
+  },
+  "5.1": {
+   "title": "Field of application",
+   "pdf_page": 63,
+   "printed": 59
+  },
+  "5.2": {
+   "title": "Representation of actions",
+   "pdf_page": 63,
+   "printed": 59
+  },
+  "5.2.1": {
+   "title": "Models of the loads",
+   "pdf_page": 63,
+   "printed": 59
+  },
+  "5.2.2": {
+   "title": "Loading classes",
+   "pdf_page": 64,
+   "printed": 60
+  },
+  "5.2.3": {
+   "title": "Application of the load models",
+   "pdf_page": 64,
+   "printed": 60
+  },
+  "5.3": {
+   "title": "Static models for vertical loads - characteristic values",
+   "pdf_page": 64,
+   "printed": 60
+  },
+  "5.3.1": {
+   "title": "General",
+   "pdf_page": 64,
+   "printed": 60
+  },
+  "5.3.2": {
+   "title": "Load Models",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.3.2.1": {
+   "title": "Uniformly distributed load",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.3.2.2": {
+   "title": "Concentrated load",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.3.2.3": {
+   "title": "Service vehicle",
+   "pdf_page": 66,
+   "printed": 62
+  },
+  "5.4": {
+   "title": "Static model for horizontal forces - Characteristic values",
+   "pdf_page": 66,
+   "printed": 62
+  },
+  "5.5": {
+   "title": "Groups of traffic loads on footbridges",
+   "pdf_page": 66,
+   "printed": 62
+  },
+  "5.6": {
+   "title": "Actions for accidental design situations for footbridges",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.6.1": {
+   "title": "General",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.6.2": {
+   "title": "Collision forces from road vehicles under the bridge",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.6.2.1": {
+   "title": "Collision forces on piers",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.6.2.2": {
+   "title": "Collision forces on decks",
+   "pdf_page": 68,
+   "printed": 64
+  },
+  "5.6.3": {
+   "title": "Accidental presence of vehicles on the bridge",
+   "pdf_page": 68,
+   "printed": 64
+  },
+  "5.7": {
+   "title": "Dynamic models of pedestrian loads",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.8": {
+   "title": "Actions on parapets",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.9": {
+   "title": "Load model for abutments and walls adjacent to bridges",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "6.1": {
+   "title": "Field of application",
+   "pdf_page": 70,
+   "printed": 66
+  },
+  "6.2": {
+   "title": "Representation of actions – nature of rail traffic loads",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "6.3": {
+   "title": "Vertical loads - Characteristic values (static effects) and eccentricity and",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "6.3.1": {
+   "title": "General",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "6.3.2": {
+   "title": "Load Model 71",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "6.3.3": {
+   "title": "Load Models SW/0 and SW/2",
+   "pdf_page": 72,
+   "printed": 68
+  },
+  "6.3.4": {
+   "title": "Load Model “unloaded train”",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "6.3.5": {
+   "title": "Eccentricity of vertical loads (Load Models 71 and SW/0)",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "6.3.6": {
+   "title": "Distribution of axle loads by the rails, sleepers and ballast",
+   "pdf_page": 74,
+   "printed": 70
+  },
+  "6.3.6.1": {
+   "title": "Longitudinal distribution of a point force or wheel load by the rail",
+   "pdf_page": 74,
+   "printed": 70
+  },
+  "6.3.6.2": {
+   "title": "Longitudinal distribution of load by sleepers and ballast",
+   "pdf_page": 75,
+   "printed": 71
+  },
+  "6.3.6.3": {
+   "title": "Transverse distribution of actions by the sleepers and ballast",
+   "pdf_page": 75,
+   "printed": 71
+  },
+  "6.3.6.4": {
+   "title": "Equivalent vertical loading for earthworks and earth pressure effects",
+   "pdf_page": 77,
+   "printed": 73
+  },
+  "6.3.7": {
+   "title": "Actions for non-public footpaths",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "6.4": {
+   "title": "Dynamic effects (including resonance)",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "6.4.1": {
+   "title": "Introduction",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "6.4.2": {
+   "title": "Factors influencing dynamic behaviour",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "6.4.3": {
+   "title": "General design rules",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "6.4.4": {
+   "title": "Requirement for a static or dynamic analysis",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "6.4.5": {
+   "title": "Dynamic factor \u0006 (\u00062, \u00063)",
+   "pdf_page": 82,
+   "printed": 78
+  },
+  "6.4.5.1": {
+   "title": "Field of application",
+   "pdf_page": 82,
+   "printed": 78
+  },
+  "6.4.5.2": {
+   "title": "Definition of the dynamic factor \u0006",
+   "pdf_page": 82,
+   "printed": 78
+  },
+  "6.4.5.3": {
+   "title": "Determinant length L\u0001",
+   "pdf_page": 83,
+   "printed": 79
+  },
+  "6.4.5.4": {
+   "title": "Reduced dynamic effects",
+   "pdf_page": 86,
+   "printed": 82
+  },
+  "6.4.6": {
+   "title": "Requirements for a dynamic analysis",
+   "pdf_page": 87,
+   "printed": 83
+  },
+  "6.4.6.1": {
+   "title": "Loading and load combinations",
+   "pdf_page": 87,
+   "printed": 83
+  },
+  "6.4.6.1.1": {
+   "title": "Loading",
+   "pdf_page": 87,
+   "printed": 83
+  },
+  "6.4.6.1.2": {
+   "title": "Load combinations and partial factors",
+   "pdf_page": 90,
+   "printed": 86
+  },
+  "6.4.6.2": {
+   "title": "Speeds to be considered",
+   "pdf_page": 91,
+   "printed": 87
+  },
+  "6.4.6.3": {
+   "title": "Bridge parameters",
+   "pdf_page": 92,
+   "printed": 88
+  },
+  "6.4.6.3.1": {
+   "title": "Structural damping",
+   "pdf_page": 92,
+   "printed": 88
+  },
+  "6.4.6.3.2": {
+   "title": "Mass of the bridge",
+   "pdf_page": 92,
+   "printed": 88
+  },
+  "6.4.6.3.3": {
+   "title": "Stiffness of the bridge",
+   "pdf_page": 93,
+   "printed": 89
+  },
+  "6.4.6.4": {
+   "title": "Modelling the excitation and dynamic behaviour of the structure",
+   "pdf_page": 93,
+   "printed": 89
+  },
+  "6.4.6.5": {
+   "title": "Verifications of the limit states",
+   "pdf_page": 95,
+   "printed": 91
+  },
+  "6.4.6.6": {
+   "title": "Additional verification for fatigue where dynamic analysis is required",
+   "pdf_page": 96,
+   "printed": 92
+  },
+  "6.5": {
+   "title": "Horizontal forces - characteristic values",
+   "pdf_page": 97,
+   "printed": 93
+  },
+  "6.5.1": {
+   "title": "Centrifugal forces",
+   "pdf_page": 97,
+   "printed": 93
+  },
+  "6.5.2": {
+   "title": "Nosing force",
+   "pdf_page": 101,
+   "printed": 97
+  },
+  "6.5.3": {
+   "title": "Actions due to traction and braking",
+   "pdf_page": 101,
+   "printed": 97
+  },
+  "6.5.4": {
+   "title": "Combined response of structure and track to variable actions",
+   "pdf_page": 102,
+   "printed": 98
+  },
+  "6.5.4.1": {
+   "title": "General principles",
+   "pdf_page": 102,
+   "printed": 98
+  },
+  "6.5.4.2": {
+   "title": "Parameters affecting the combined response of the structure and track",
+   "pdf_page": 103,
+   "printed": 99
+  },
+  "6.5.4.3": {
+   "title": "Actions to be considered",
+   "pdf_page": 105,
+   "printed": 101
+  },
+  "6.5.4.4": {
+   "title": "Modelling and calculation of the combined track/structure system",
+   "pdf_page": 106,
+   "printed": 102
+  },
+  "6.5.4.5": {
+   "title": "Design criteria",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "6.5.4.5.1": {
+   "title": "Track",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "72": {
+   "title": "N/mm²,",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "92": {
+   "title": "N/mm².",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "6.5.4.5.2": {
+   "title": "Limiting values for the deformation of the structure",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "6.5.4.6": {
+   "title": "Calculation methods",
+   "pdf_page": 109,
+   "printed": 105
+  },
+  "6.5.4.6.1": {
+   "title": "Simplified calculation method for a single deck",
+   "pdf_page": 110,
+   "printed": 106
+  },
+  "6.6": {
+   "title": "Aerodynamic actions from passing trains",
+   "pdf_page": 112,
+   "printed": 108
+  },
+  "6.6.1": {
+   "title": "General",
+   "pdf_page": 112,
+   "printed": 108
+  },
+  "6.6.2": {
+   "title": "Simple vertical surfaces parallel to the track (e.g. noise barriers)",
+   "pdf_page": 113,
+   "printed": 109
+  },
+  "6.6.3": {
+   "title": "Simple horizontal surfaces above the track (e.g. overhead protective",
+   "pdf_page": 114,
+   "printed": 110
+  },
+  "6.6.4": {
+   "title": "Simple horizontal surfaces adjacent to the track (e.g. platform canopies with",
+   "pdf_page": 115,
+   "printed": 111
+  },
+  "6.6.5": {
+   "title": "Multiple-surface structures alongside the track with vertical and horizontal",
+   "pdf_page": 116,
+   "printed": 112
+  },
+  "6.6.6": {
+   "title": "Surfaces enclosing the structure gauge of the tracks over a limited length (up",
+   "pdf_page": 116,
+   "printed": 112
+  },
+  "6.7": {
+   "title": "Derailment and other actions for railway bridges",
+   "pdf_page": 117,
+   "printed": 113
+  },
+  "6.7.1": {
+   "title": "Derailment actions from rail traffic on a railway bridge",
+   "pdf_page": 117,
+   "printed": 113
+  },
+  "6.7.2": {
+   "title": "Derailment under or adjacent to a structure and other actions for Accidental",
+   "pdf_page": 119,
+   "printed": 115
+  },
+  "6.7.3": {
+   "title": "Other actions",
+   "pdf_page": 119,
+   "printed": 115
+  },
+  "6.8": {
+   "title": "Application of traffic loads on railway bridges",
+   "pdf_page": 119,
+   "printed": 115
+  },
+  "6.8.1": {
+   "title": "General",
+   "pdf_page": 119,
+   "printed": 115
+  },
+  "6.8.2": {
+   "title": "Groups of Loads - Characteristic values of the multicomponent action",
+   "pdf_page": 122,
+   "printed": 118
+  },
+  "6.8.3": {
+   "title": "Groups of Loads - Other representative values of the multicomponent actions",
+   "pdf_page": 124,
+   "printed": 120
+  },
+  "6.8.3.1": {
+   "title": "Frequent values of the multicomponent actions",
+   "pdf_page": 124,
+   "printed": 120
+  },
+  "6.8.3.2": {
+   "title": "Quasi-permanent values of the multicomponent actions",
+   "pdf_page": 125,
+   "printed": 121
+  },
+  "6.8.4": {
+   "title": "Traffic loads in Transient Design Situations",
+   "pdf_page": 125,
+   "printed": 121
+  },
+  "6.9": {
+   "title": "Traffic loads for fatigue",
+   "pdf_page": 125,
+   "printed": 121
+  },
+  "7": {
+   "title": "ISO 8608:1995 – Mechanical vibration – Road surface profiles – Reporting of measured data",
+   "pdf_page": 132,
+   "printed": 128
+  },
+  "18": {
+   "title": "D \f 27",
+   "pdf_page": 145,
+   "printed": 141
+  },
+  "10": {
+   "title": "D \f 14",
+   "pdf_page": 145,
+   "printed": 141
+  },
+  "8": {
+   "title": "DIC \f 11",
+   "pdf_page": 145,
+   "printed": 141
+  },
+  "20": {
+   "title": "L for L \u0006 \u0007\u0004\u0005",
+   "pdf_page": 165,
+   "printed": 161
+  }
+ },
+ "EN1991-4": {
+  "1": {
+   "title": "Equivalent surface",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "2": {
+   "title": "Inside dimension",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "3": {
+   "title": "Transition",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "4": {
+   "title": "Surface profile for full condition",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "5": {
+   "title": "Silo centre line",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.2": {
+   "title": "Normative references",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.3": {
+   "title": "Assumptions",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "1.4": {
+   "title": "Distinction between principles and application rules",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "1.5": {
+   "title": "Definitions",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "1.6": {
+   "title": "Symbols used in Part 4 of Eurocode 1",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "1.6.1": {
+   "title": "Roman upper case letters",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "1.6.2": {
+   "title": "Roman lower case letters",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.6.3": {
+   "title": "Greek upper case letters",
+   "pdf_page": 23,
+   "printed": 19
+  },
+  "1.6.4": {
+   "title": "Greek lower case letters",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "1.6.5": {
+   "title": "Subscripts",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "2.1": {
+   "title": "Representation of actions on silos",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.2": {
+   "title": "Representation of actions on tanks",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.3": {
+   "title": "Classification of actions on silos",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4": {
+   "title": "Classification of actions on tanks",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.5": {
+   "title": "Action assessment classification",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "3.1": {
+   "title": "General",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "3.2": {
+   "title": "Design situations for stored solids in silos",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "3.3": {
+   "title": "Design situations for different silo geometrical arrangements",
+   "pdf_page": 30,
+   "printed": 26
+  },
+  "6": {
+   "title": "Stationary",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "7": {
+   "title": "Effective transmission",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "8": {
+   "title": "Effective hopper",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "3.4": {
+   "title": "Design situations for specific construction forms",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "3.5": {
+   "title": "Design situations for stored liquids in tanks",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "3.6": {
+   "title": "Principles for design for explosions",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "4.1": {
+   "title": "General",
+   "pdf_page": 37,
+   "printed": 33
+  },
+  "4.2": {
+   "title": "Particulate solids properties",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "4.2.1": {
+   "title": "General",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "4.2.2": {
+   "title": "Testing and evaluation of solids properties",
+   "pdf_page": 39,
+   "printed": 35
+  },
+  "4.2.3": {
+   "title": "Simplified approach",
+   "pdf_page": 40,
+   "printed": 36
+  },
+  "4.3": {
+   "title": "Testing particulate solids",
+   "pdf_page": 40,
+   "printed": 36
+  },
+  "4.3.1": {
+   "title": "Test procedures",
+   "pdf_page": 40,
+   "printed": 36
+  },
+  "4.3.2": {
+   "title": "Bulk unit weight γ",
+   "pdf_page": 41,
+   "printed": 37
+  },
+  "4.3.3": {
+   "title": "Coefficient of wall friction µ",
+   "pdf_page": 41,
+   "printed": 37
+  },
+  "4.3.4": {
+   "title": "Angle of internal friction φi",
+   "pdf_page": 41,
+   "printed": 37
+  },
+  "4.3.5": {
+   "title": "Lateral pressure ratio K",
+   "pdf_page": 41,
+   "printed": 37
+  },
+  "4.3.6": {
+   "title": "Cohesion c",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "4.3.7": {
+   "title": "Patch load solid reference factor Cop",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "5.1": {
+   "title": "General",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "5.2": {
+   "title": "Slender silos",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "5.2.1": {
+   "title": "Filling loads on vertical walls",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "5.2.2": {
+   "title": "Discharge loads on vertical walls",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "5.2.3": {
+   "title": "Substitute uniform pressure increase for filling and discharge patch loads",
+   "pdf_page": 54,
+   "printed": 50
+  },
+  "5.2.4": {
+   "title": "Discharge loads for circular silos with large outlet eccentricities",
+   "pdf_page": 55,
+   "printed": 51
+  },
+  "5.3": {
+   "title": "Squat and intermediate slenderness silos",
+   "pdf_page": 60,
+   "printed": 56
+  },
+  "5.3.1": {
+   "title": "Filling loads on vertical walls",
+   "pdf_page": 60,
+   "printed": 56
+  },
+  "5.3.2": {
+   "title": "Discharge loads on vertical walls",
+   "pdf_page": 62,
+   "printed": 58
+  },
+  "5.3.3": {
+   "title": "Large eccentricity filling loads in squat and intermediate circular silos",
+   "pdf_page": 64,
+   "printed": 60
+  },
+  "5.3.4": {
+   "title": "Large eccentricity discharge loads in squat and intermediate circular silos",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.4": {
+   "title": "Retaining silos",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.4.1": {
+   "title": "Filling loads on vertical walls",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.4.2": {
+   "title": "Discharge loads on vertical walls",
+   "pdf_page": 66,
+   "printed": 62
+  },
+  "5.5": {
+   "title": "Silos containing solids with entrained air",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.5.1": {
+   "title": "General",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.5.2": {
+   "title": "Loads in silos containing fluidized solids",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.6": {
+   "title": "Thermal differentials between stored solids and the silo structure",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.6.1": {
+   "title": "General",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.6.2": {
+   "title": "Pressures due to reduction in ambient atmospheric temperature",
+   "pdf_page": 68,
+   "printed": 64
+  },
+  "5.6.3": {
+   "title": "Pressures due to filling with hot solids",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.7": {
+   "title": "Loads in rectangular silos",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.7.1": {
+   "title": "Rectangular silos",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.7.2": {
+   "title": "Silos with internal ties",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "6.1": {
+   "title": "General",
+   "pdf_page": 70,
+   "printed": 66
+  },
+  "6.1.1": {
+   "title": "Physical properties",
+   "pdf_page": 70,
+   "printed": 66
+  },
+  "6.1.2": {
+   "title": "General rules",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "6.2": {
+   "title": "Flat bottoms",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "6.2.1": {
+   "title": "Vertical pressures on flat bottoms in slender silos",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "6.2.2": {
+   "title": "Vertical pressures on flat bottoms in squat and intermediate silos",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "6.3": {
+   "title": "Steep hoppers",
+   "pdf_page": 74,
+   "printed": 70
+  },
+  "6.3.1": {
+   "title": "Mobilized friction",
+   "pdf_page": 74,
+   "printed": 70
+  },
+  "6.3.2": {
+   "title": "Filling loads",
+   "pdf_page": 75,
+   "printed": 71
+  },
+  "6.3.3": {
+   "title": "Discharge loads",
+   "pdf_page": 75,
+   "printed": 71
+  },
+  "6.4": {
+   "title": "Shallow hoppers",
+   "pdf_page": 76,
+   "printed": 72
+  },
+  "6.4.1": {
+   "title": "Mobilized friction",
+   "pdf_page": 76,
+   "printed": 72
+  },
+  "6.4.2": {
+   "title": "Filling loads",
+   "pdf_page": 77,
+   "printed": 73
+  },
+  "6.4.3": {
+   "title": "Discharge loads",
+   "pdf_page": 77,
+   "printed": 73
+  },
+  "6.5": {
+   "title": "Hoppers in silos containing solids with entrained air",
+   "pdf_page": 77,
+   "printed": 73
+  },
+  "7.1": {
+   "title": "General",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "7.2": {
+   "title": "Loads due to stored liquids",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "7.3": {
+   "title": "Liquid properties",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "7.4": {
+   "title": "Suction due to inadequate venting",
+   "pdf_page": 78,
+   "printed": 74
+  }
+ },
+ "EN1992-1-1": {
+  "1.1.1": {
+   "title": "Scope of Eurocode 2",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "1.1.2": {
+   "title": "Scope of Part 1-1 of Eurocode 2",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "1.2.1": {
+   "title": "General reference standards",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "1.2.2": {
+   "title": "Other reference standards",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "1.5.1": {
+   "title": "General",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.5.2": {
+   "title": "Additional terms and definitions used in this Standard",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.5.2.1": {
+   "title": "Precast structures.  Precast structures are characterised by structural elements",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.5.2.2": {
+   "title": "Plain or lightly reinforced concrete members.  Structural concrete members having",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.5.2.3": {
+   "title": "Unbonded and external tendons.  Unbonded tendons for post-tensioned members",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "1.5.2.4": {
+   "title": "Prestress.  The process of prestressing consists in applying forces to the concrete",
+   "pdf_page": 20,
+   "printed": 16
+  },
+  "2.1.1": {
+   "title": "Basic requirements",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "2.1.2": {
+   "title": "Reliability management",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "2.1.3": {
+   "title": "Design working life, durability and quality management",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "2.3.1": {
+   "title": "Actions and environmental influences",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "2.3.1.1": {
+   "title": "General",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "2.3.1.2": {
+   "title": "Thermal effects",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "2.3.1.3": {
+   "title": "Differential settlements/movements",
+   "pdf_page": 25,
+   "printed": 21
+  },
+  "2.3.1.4": {
+   "title": "Prestress",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.3.2": {
+   "title": "Material and product properties",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.3.2.1": {
+   "title": "General",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.3.2.2": {
+   "title": "Shrinkage and creep",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.3.3": {
+   "title": "Deformations of concrete",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.3.4": {
+   "title": "Geometric data",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.3.4.1": {
+   "title": "General",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.3.4.2": {
+   "title": "Supplementary requirements for cast in place piles",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4.1": {
+   "title": "General",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4.2": {
+   "title": "Design values",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4.2.1": {
+   "title": "Partial factor for shrinkage action",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4.2.2": {
+   "title": "Partial factors for prestress",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4.2.3": {
+   "title": "Partial factor for fatigue loads",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "2.4.2.4": {
+   "title": "Partial factors for materials",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "2.4.2.5": {
+   "title": "Partial factors for materials for foundations",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "2.4.3": {
+   "title": "Combinations of actions",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "2.4.4": {
+   "title": "Verification of static equilibrium - EQU",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "3.1.1": {
+   "title": "General",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "3.1.2": {
+   "title": "Strength",
+   "pdf_page": 31,
+   "printed": 27
+  },
+  "3.1.3": {
+   "title": "Elastic deformation",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "3.1.4": {
+   "title": "Creep and shrinkage",
+   "pdf_page": 34,
+   "printed": 30
+  },
+  "3.1.5": {
+   "title": "Stress-strain relation for non-linear structural analysis",
+   "pdf_page": 37,
+   "printed": 33
+  },
+  "3.1.6": {
+   "title": "Design compressive and tensile strengths",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "3.1.7": {
+   "title": "Stress-strain relations for the design of cross-sections",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "3.1.8": {
+   "title": "Flexural tensile strength",
+   "pdf_page": 40,
+   "printed": 36
+  },
+  "3.1.9": {
+   "title": "Confined concrete",
+   "pdf_page": 40,
+   "printed": 36
+  },
+  "3.2.1": {
+   "title": "General",
+   "pdf_page": 41,
+   "printed": 37
+  },
+  "3.2.2": {
+   "title": "Properties",
+   "pdf_page": 41,
+   "printed": 37
+  },
+  "3.2.3": {
+   "title": "Strength",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "3.2.4": {
+   "title": "Ductility characteristics",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "3.2.5": {
+   "title": "Welding",
+   "pdf_page": 43,
+   "printed": 39
+  },
+  "3.2.6": {
+   "title": "Fatigue",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "3.2.7": {
+   "title": "Design assumptions",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "3.3.1": {
+   "title": "General",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "3.3.2": {
+   "title": "Properties",
+   "pdf_page": 46,
+   "printed": 42
+  },
+  "3.3.3": {
+   "title": "Strength",
+   "pdf_page": 47,
+   "printed": 43
+  },
+  "3.3.4": {
+   "title": "Ductility characteristics",
+   "pdf_page": 47,
+   "printed": 43
+  },
+  "3.3.5": {
+   "title": "Fatigue",
+   "pdf_page": 48,
+   "printed": 44
+  },
+  "3.3.6": {
+   "title": "Design assumptions",
+   "pdf_page": 48,
+   "printed": 44
+  },
+  "3.3.7": {
+   "title": "Prestressing tendons in sheaths",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.4.1": {
+   "title": "Anchorages and couplers",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.4.1.1": {
+   "title": "General",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.4.1.2": {
+   "title": "Mechanical properties",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.4.1.2.1": {
+   "title": "Anchored tendons",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.4.1.2.2": {
+   "title": "Anchorage devices and anchorage zones",
+   "pdf_page": 50,
+   "printed": 46
+  },
+  "3.4.2": {
+   "title": "External non-bonded tendons",
+   "pdf_page": 50,
+   "printed": 46
+  },
+  "3.4.2.1": {
+   "title": "General",
+   "pdf_page": 50,
+   "printed": 46
+  },
+  "3.4.2.2": {
+   "title": "Anchorages",
+   "pdf_page": 50,
+   "printed": 46
+  },
+  "1": {
+   "title": "No risk of corrosion or attack",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "2": {
+   "title": "Corrosion induced by carbonation",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "3": {
+   "title": "Corrosion induced by chlorides",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "4": {
+   "title": "Corrosion induced by chlorides from sea water",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "4.4.1": {
+   "title": "Concrete cover",
+   "pdf_page": 53,
+   "printed": 49
+  },
+  "4.4.1.1": {
+   "title": "General",
+   "pdf_page": 53,
+   "printed": 49
+  },
+  "4.4.1.2": {
+   "title": "Minimum cover, cmin",
+   "pdf_page": 53,
+   "printed": 49
+  },
+  "4.4.1.3": {
+   "title": "Allowance in design for deviation",
+   "pdf_page": 56,
+   "printed": 52
+  },
+  "5.1.1": {
+   "title": "General requirements",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "5.1.2": {
+   "title": "Special requirements for foundations",
+   "pdf_page": 57,
+   "printed": 53
+  },
+  "5.1.3": {
+   "title": "Load cases and combinations",
+   "pdf_page": 58,
+   "printed": 54
+  },
+  "5.1.4": {
+   "title": "Second order effects",
+   "pdf_page": 58,
+   "printed": 54
+  },
+  "5.3.1": {
+   "title": "Structural models for overall analysis",
+   "pdf_page": 61,
+   "printed": 57
+  },
+  "5.3.2": {
+   "title": "Geometric data",
+   "pdf_page": 61,
+   "printed": 57
+  },
+  "5.3.2.1": {
+   "title": "Effective width of flanges (all limit states)",
+   "pdf_page": 61,
+   "printed": 57
+  },
+  "5.3.2.2": {
+   "title": "Effective span of beams and slabs in buildings",
+   "pdf_page": 62,
+   "printed": 58
+  },
+  "5.6.1": {
+   "title": "General",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.6.2": {
+   "title": "Plastic analysis for beams, frames and slabs",
+   "pdf_page": 65,
+   "printed": 61
+  },
+  "5.6.3": {
+   "title": "Rotation capacity",
+   "pdf_page": 66,
+   "printed": 62
+  },
+  "5.6.4": {
+   "title": "Analysis with strut and tie models",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "5.8.1": {
+   "title": "Definitions",
+   "pdf_page": 68,
+   "printed": 64
+  },
+  "5.8.2": {
+   "title": "General",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.8.3": {
+   "title": "Simplified criteria for second order effects",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.8.3.1": {
+   "title": "Slenderness criterion for isolated members",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "5.8.3.2": {
+   "title": "Slenderness and effective length of isolated members",
+   "pdf_page": 70,
+   "printed": 66
+  },
+  "5.8.3.3": {
+   "title": "Global second order effects in buildings",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "5.8.4": {
+   "title": "Creep",
+   "pdf_page": 72,
+   "printed": 68
+  },
+  "5.8.5": {
+   "title": "Methods of analysis",
+   "pdf_page": 72,
+   "printed": 68
+  },
+  "5.8.6": {
+   "title": "General method",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "5.8.7": {
+   "title": "Method based on nominal stiffness",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "5.8.7.1": {
+   "title": "General",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "5.8.7.2": {
+   "title": "Nominal stiffness",
+   "pdf_page": 74,
+   "printed": 70
+  },
+  "5.8.7.3": {
+   "title": "Moment magnification factor",
+   "pdf_page": 75,
+   "printed": 71
+  },
+  "5.8.8": {
+   "title": "Method based on nominal curvature",
+   "pdf_page": 76,
+   "printed": 72
+  },
+  "5.8.8.1": {
+   "title": "General",
+   "pdf_page": 76,
+   "printed": 72
+  },
+  "5.8.8.2": {
+   "title": "Bending moments",
+   "pdf_page": 76,
+   "printed": 72
+  },
+  "5.8.8.3": {
+   "title": "Curvature",
+   "pdf_page": 77,
+   "printed": 73
+  },
+  "5.8.9": {
+   "title": "Biaxial bending",
+   "pdf_page": 77,
+   "printed": 73
+  },
+  "5.10": {
+   "title": "Prestressed members and structures",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "5.10.1": {
+   "title": "General",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "5.10.2": {
+   "title": "Prestressing force during tensioning",
+   "pdf_page": 80,
+   "printed": 76
+  },
+  "5.10.2.1": {
+   "title": "Maximum stressing force",
+   "pdf_page": 80,
+   "printed": 76
+  },
+  "5.10.2.2": {
+   "title": "Limitation of concrete stress",
+   "pdf_page": 81,
+   "printed": 77
+  },
+  "5.10.2.3": {
+   "title": "Measurements",
+   "pdf_page": 81,
+   "printed": 77
+  },
+  "5.10.3": {
+   "title": "Prestress force",
+   "pdf_page": 81,
+   "printed": 77
+  },
+  "5.10.4": {
+   "title": "Immediate losses of prestress for pre-tensioning",
+   "pdf_page": 82,
+   "printed": 78
+  },
+  "5.10.5": {
+   "title": "Immediate losses of prestress for post-tensioning",
+   "pdf_page": 82,
+   "printed": 78
+  },
+  "5.10.5.1": {
+   "title": "Losses due to the instantaneous deformation of concrete",
+   "pdf_page": 82,
+   "printed": 78
+  },
+  "5.10.5.2": {
+   "title": "Losses due to friction",
+   "pdf_page": 83,
+   "printed": 79
+  },
+  "5.10.5.3": {
+   "title": "Losses at anchorage",
+   "pdf_page": 83,
+   "printed": 79
+  },
+  "5.10.6": {
+   "title": "Time dependent losses of prestress for pre- and post-tensioning",
+   "pdf_page": 84,
+   "printed": 80
+  },
+  "5.10.7": {
+   "title": "Consideration of prestress in analysis",
+   "pdf_page": 85,
+   "printed": 81
+  },
+  "5.10.8": {
+   "title": "Effects of prestressing at ultimate limit state",
+   "pdf_page": 85,
+   "printed": 81
+  },
+  "5.10.9": {
+   "title": "Effects of prestressing at serviceability limit state and limit state of fatigue",
+   "pdf_page": 85,
+   "printed": 81
+  },
+  "5.11": {
+   "title": "Analysis for some particular structural members",
+   "pdf_page": 86,
+   "printed": 82
+  },
+  "6.2.1": {
+   "title": "General verification procedure",
+   "pdf_page": 88,
+   "printed": 84
+  },
+  "6.2.2": {
+   "title": "Members not requiring design shear reinforcement",
+   "pdf_page": 89,
+   "printed": 85
+  },
+  "6.2.3": {
+   "title": "Members requiring design shear reinforcement",
+   "pdf_page": 92,
+   "printed": 88
+  },
+  "6.2.4": {
+   "title": "Shear between web and flanges of T-sections",
+   "pdf_page": 95,
+   "printed": 91
+  },
+  "6.2.5": {
+   "title": "Shear at the interface between concrete cast at different times",
+   "pdf_page": 96,
+   "printed": 92
+  },
+  "6.3.1": {
+   "title": "General",
+   "pdf_page": 98,
+   "printed": 94
+  },
+  "6.3.2": {
+   "title": "Design procedure",
+   "pdf_page": 99,
+   "printed": 95
+  },
+  "6.3.3": {
+   "title": "Warping torsion",
+   "pdf_page": 100,
+   "printed": 96
+  },
+  "6.4.1": {
+   "title": "General",
+   "pdf_page": 101,
+   "printed": 97
+  },
+  "6.4.2": {
+   "title": "Load distribution and basic control perimeter",
+   "pdf_page": 102,
+   "printed": 98
+  },
+  "6.4.3": {
+   "title": "Punching shear calculation",
+   "pdf_page": 105,
+   "printed": 101
+  },
+  "6.4.4": {
+   "title": "Punching shear resistance of slabs and column bases without shear reinforcement",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "6.4.5": {
+   "title": "Punching shear resistance of slabs and column bases with shear reinforcement",
+   "pdf_page": 109,
+   "printed": 105
+  },
+  "6.5.1": {
+   "title": "General",
+   "pdf_page": 111,
+   "printed": 107
+  },
+  "6.5.2": {
+   "title": "Struts",
+   "pdf_page": 111,
+   "printed": 107
+  },
+  "6.5.3": {
+   "title": "Ties",
+   "pdf_page": 111,
+   "printed": 107
+  },
+  "6.5.4": {
+   "title": "Nodes",
+   "pdf_page": 112,
+   "printed": 108
+  },
+  "6.8.1": {
+   "title": "Verification conditions",
+   "pdf_page": 116,
+   "printed": 112
+  },
+  "6.8.2": {
+   "title": "Internal forces and stresses for fatigue verification",
+   "pdf_page": 116,
+   "printed": 112
+  },
+  "6.8.3": {
+   "title": "Combination of actions",
+   "pdf_page": 117,
+   "printed": 113
+  },
+  "6.8.4": {
+   "title": "Verification procedure for reinforcing and prestressing steel",
+   "pdf_page": 117,
+   "printed": 113
+  },
+  "6.8.5": {
+   "title": "Verification using damage equivalent stress range",
+   "pdf_page": 119,
+   "printed": 115
+  },
+  "6.8.6": {
+   "title": "Other verifications",
+   "pdf_page": 120,
+   "printed": 116
+  },
+  "6.8.7": {
+   "title": "Verification of concrete under compression or shear",
+   "pdf_page": 120,
+   "printed": 116
+  },
+  "7.3.1": {
+   "title": "General considerations",
+   "pdf_page": 123,
+   "printed": 119
+  },
+  "7.3.2": {
+   "title": "Minimum reinforcement areas",
+   "pdf_page": 124,
+   "printed": 120
+  },
+  "7.3.3": {
+   "title": "Control of cracking without direct calculation",
+   "pdf_page": 126,
+   "printed": 122
+  },
+  "7.3.4": {
+   "title": "Calculation of crack widths",
+   "pdf_page": 128,
+   "printed": 124
+  },
+  "7.4.1": {
+   "title": "General considerations",
+   "pdf_page": 130,
+   "printed": 126
+  },
+  "7.4.2": {
+   "title": "Cases where calculations may be omitted",
+   "pdf_page": 131,
+   "printed": 127
+  },
+  "7.4.3": {
+   "title": "Checking deflections by calculation",
+   "pdf_page": 133,
+   "printed": 129
+  },
+  "8.4.1": {
+   "title": "General",
+   "pdf_page": 136,
+   "printed": 132
+  },
+  "8.4.2": {
+   "title": "Ultimate bond stress",
+   "pdf_page": 137,
+   "printed": 133
+  },
+  "8.4.3": {
+   "title": "Basic anchorage length",
+   "pdf_page": 138,
+   "printed": 134
+  },
+  "8.4.4": {
+   "title": "Design anchorage length",
+   "pdf_page": 139,
+   "printed": 135
+  },
+  "8.7.1": {
+   "title": "General",
+   "pdf_page": 142,
+   "printed": 138
+  },
+  "8.7.2": {
+   "title": "Laps",
+   "pdf_page": 142,
+   "printed": 138
+  },
+  "8.7.3": {
+   "title": "Lap length",
+   "pdf_page": 143,
+   "printed": 139
+  },
+  "8.7.4": {
+   "title": "Transverse reinforcement in the lap zone",
+   "pdf_page": 144,
+   "printed": 140
+  },
+  "8.7.4.1": {
+   "title": "Transverse reinforcement for bars in tension",
+   "pdf_page": 144,
+   "printed": 140
+  },
+  "8.7.4.2": {
+   "title": "Transverse reinforcement for bars permanently in compression",
+   "pdf_page": 144,
+   "printed": 140
+  },
+  "8.7.5": {
+   "title": "Laps for welded mesh fabrics made of ribbed wires",
+   "pdf_page": 145,
+   "printed": 141
+  },
+  "8.7.5.1": {
+   "title": "Laps of the main reinforcement",
+   "pdf_page": 145,
+   "printed": 141
+  },
+  "8.7.5.2": {
+   "title": "Laps of secondary or distribution reinforcement",
+   "pdf_page": 146,
+   "printed": 142
+  },
+  "8.9.1": {
+   "title": "General",
+   "pdf_page": 148,
+   "printed": 144
+  },
+  "8.9.2": {
+   "title": "Anchorage of bundles of bars",
+   "pdf_page": 148,
+   "printed": 144
+  },
+  "8.9.3": {
+   "title": "Lapping bundles of bars",
+   "pdf_page": 149,
+   "printed": 145
+  },
+  "8.10": {
+   "title": "Prestressing tendons",
+   "pdf_page": 149,
+   "printed": 145
+  },
+  "8.10.1": {
+   "title": "Arrangement of prestressing tendons and ducts",
+   "pdf_page": 149,
+   "printed": 145
+  },
+  "8.10.1.1": {
+   "title": "General",
+   "pdf_page": 149,
+   "printed": 145
+  },
+  "8.10.1.2": {
+   "title": "Pre-tensioned tendons",
+   "pdf_page": 149,
+   "printed": 145
+  },
+  "8.10.1.3": {
+   "title": "Post-tension ducts",
+   "pdf_page": 150,
+   "printed": 146
+  },
+  "8.10.2": {
+   "title": "Anchorage of pre-tensioned tendons",
+   "pdf_page": 150,
+   "printed": 146
+  },
+  "8.10.2.1": {
+   "title": "General",
+   "pdf_page": 150,
+   "printed": 146
+  },
+  "8.10.2.2": {
+   "title": "Transfer of prestress",
+   "pdf_page": 151,
+   "printed": 147
+  },
+  "8.10.2.3": {
+   "title": "Anchorage of tensile force for the ultimate limit state",
+   "pdf_page": 152,
+   "printed": 148
+  },
+  "8.10.3": {
+   "title": "Anchorage zones of post-tensioned members",
+   "pdf_page": 153,
+   "printed": 149
+  },
+  "8.10.4": {
+   "title": "Anchorages and couplers for prestressing tendons",
+   "pdf_page": 154,
+   "printed": 150
+  },
+  "8.10.5": {
+   "title": "Deviators",
+   "pdf_page": 154,
+   "printed": 150
+  },
+  "9.2.1": {
+   "title": "Longitudinal reinforcement",
+   "pdf_page": 156,
+   "printed": 152
+  },
+  "9.2.1.1": {
+   "title": "Minimum and maximum reinforcement areas",
+   "pdf_page": 156,
+   "printed": 152
+  },
+  "9.2.1.2": {
+   "title": "Other detailing arrangements",
+   "pdf_page": 156,
+   "printed": 152
+  },
+  "9.2.1.3": {
+   "title": "Curtailment of longitudinal tension reinforcement",
+   "pdf_page": 157,
+   "printed": 153
+  },
+  "9.2.1.4": {
+   "title": "Anchorage of bottom reinforcement at an end supports",
+   "pdf_page": 158,
+   "printed": 154
+  },
+  "9.2.1.5": {
+   "title": "Anchorage of bottom reinforcement at intermediate supports",
+   "pdf_page": 159,
+   "printed": 155
+  },
+  "9.2.2": {
+   "title": "Shear reinforcement",
+   "pdf_page": 159,
+   "printed": 155
+  },
+  "9.2.3": {
+   "title": "Torsion reinforcement",
+   "pdf_page": 161,
+   "printed": 157
+  },
+  "9.2.4": {
+   "title": "Surface reinforcement",
+   "pdf_page": 161,
+   "printed": 157
+  },
+  "9.2.5": {
+   "title": "Indirect supports",
+   "pdf_page": 162,
+   "printed": 158
+  },
+  "9.3.1": {
+   "title": "Flexural reinforcement",
+   "pdf_page": 162,
+   "printed": 158
+  },
+  "9.3.1.1": {
+   "title": "General",
+   "pdf_page": 162,
+   "printed": 158
+  },
+  "9.3.1.2": {
+   "title": "Reinforcement in slabs near supports",
+   "pdf_page": 163,
+   "printed": 159
+  },
+  "9.3.1.3": {
+   "title": "Corner reinforcement",
+   "pdf_page": 163,
+   "printed": 159
+  },
+  "9.3.1.4": {
+   "title": "Reinforcement at the free edges",
+   "pdf_page": 163,
+   "printed": 159
+  },
+  "9.3.2": {
+   "title": "Shear reinforcement",
+   "pdf_page": 163,
+   "printed": 159
+  },
+  "9.4": {
+   "title": "Flat slabs",
+   "pdf_page": 164,
+   "printed": 160
+  },
+  "9.4.1": {
+   "title": "Slab at internal columns",
+   "pdf_page": 164,
+   "printed": 160
+  },
+  "9.4.2": {
+   "title": "Slab at edge and corner columns",
+   "pdf_page": 164,
+   "printed": 160
+  },
+  "9.4.3": {
+   "title": "Punching shear reinforcement",
+   "pdf_page": 165,
+   "printed": 161
+  },
+  "9.5.1": {
+   "title": "General",
+   "pdf_page": 166,
+   "printed": 162
+  },
+  "9.5.2": {
+   "title": "Longitudinal reinforcement",
+   "pdf_page": 166,
+   "printed": 162
+  },
+  "9.5.3": {
+   "title": "Transverse reinforcement",
+   "pdf_page": 166,
+   "printed": 162
+  },
+  "9.6.1": {
+   "title": "General",
+   "pdf_page": 167,
+   "printed": 163
+  },
+  "9.6.2": {
+   "title": "Vertical reinforcement",
+   "pdf_page": 167,
+   "printed": 163
+  },
+  "9.6.3": {
+   "title": "Horizontal reinforcement",
+   "pdf_page": 167,
+   "printed": 163
+  },
+  "9.6.4": {
+   "title": "Transverse reinforcement",
+   "pdf_page": 168,
+   "printed": 164
+  },
+  "9.8.1": {
+   "title": "Pile caps",
+   "pdf_page": 168,
+   "printed": 164
+  },
+  "9.8.2": {
+   "title": "Column and wall footings",
+   "pdf_page": 169,
+   "printed": 165
+  },
+  "9.8.2.1": {
+   "title": "General",
+   "pdf_page": 169,
+   "printed": 165
+  },
+  "9.8.2.2": {
+   "title": "Anchorage of bars",
+   "pdf_page": 170,
+   "printed": 166
+  },
+  "9.8.3": {
+   "title": "Tie beams",
+   "pdf_page": 171,
+   "printed": 167
+  },
+  "9.8.4": {
+   "title": "Column footing on rock",
+   "pdf_page": 171,
+   "printed": 167
+  },
+  "9.8.5": {
+   "title": "Bored piles",
+   "pdf_page": 172,
+   "printed": 168
+  },
+  "9.10": {
+   "title": "Tying systems",
+   "pdf_page": 172,
+   "printed": 168
+  },
+  "9.10.1": {
+   "title": "General",
+   "pdf_page": 172,
+   "printed": 168
+  },
+  "9.10.2": {
+   "title": "Proportioning of ties",
+   "pdf_page": 173,
+   "printed": 169
+  },
+  "9.10.2.2": {
+   "title": "Peripheral ties",
+   "pdf_page": 173,
+   "printed": 169
+  },
+  "9.10.2.3": {
+   "title": "Internal ties",
+   "pdf_page": 173,
+   "printed": 169
+  },
+  "9.10.2.4": {
+   "title": "Horizontal ties to columns and/or walls",
+   "pdf_page": 174,
+   "printed": 170
+  },
+  "9.10.2.5": {
+   "title": "Vertical ties",
+   "pdf_page": 174,
+   "printed": 170
+  },
+  "9.10.3": {
+   "title": "Continuity and anchorage of ties",
+   "pdf_page": 175,
+   "printed": 171
+  },
+  "10.1": {
+   "title": "General",
+   "pdf_page": 176,
+   "printed": 172
+  },
+  "10.1.1": {
+   "title": "Special terms used in this section",
+   "pdf_page": 176,
+   "printed": 172
+  },
+  "10.2": {
+   "title": "Basis of design, fundamental requirements",
+   "pdf_page": 176,
+   "printed": 172
+  },
+  "10.3": {
+   "title": "Materials",
+   "pdf_page": 177,
+   "printed": 173
+  },
+  "10.3.1": {
+   "title": "Concrete",
+   "pdf_page": 177,
+   "printed": 173
+  },
+  "10.3.1.1": {
+   "title": "Strength",
+   "pdf_page": 177,
+   "printed": 173
+  },
+  "10.3.1.2": {
+   "title": "Creep and shrinkage",
+   "pdf_page": 177,
+   "printed": 173
+  },
+  "10.3.2": {
+   "title": "Prestressing steel",
+   "pdf_page": 177,
+   "printed": 173
+  },
+  "10.3.2.2": {
+   "title": "Technological properties of prestressing steel",
+   "pdf_page": 177,
+   "printed": 173
+  },
+  "10.5": {
+   "title": "Structural analysis",
+   "pdf_page": 178,
+   "printed": 174
+  },
+  "10.5.1": {
+   "title": "General",
+   "pdf_page": 178,
+   "printed": 174
+  },
+  "10.5.2": {
+   "title": "Losses of prestress",
+   "pdf_page": 178,
+   "printed": 174
+  },
+  "10.9": {
+   "title": "Particular rules for design and detailing",
+   "pdf_page": 179,
+   "printed": 175
+  },
+  "10.9.1": {
+   "title": "Restraining moments in slabs",
+   "pdf_page": 179,
+   "printed": 175
+  },
+  "10.9.2": {
+   "title": "Wall to floor connections",
+   "pdf_page": 179,
+   "printed": 175
+  },
+  "10.9.3": {
+   "title": "Floor systems",
+   "pdf_page": 179,
+   "printed": 175
+  },
+  "10.9.4": {
+   "title": "Connections and supports for precast elements",
+   "pdf_page": 181,
+   "printed": 177
+  },
+  "10.9.4.1": {
+   "title": "Materials",
+   "pdf_page": 181,
+   "printed": 177
+  },
+  "10.9.4.2": {
+   "title": "General rules for design and detailing of connections",
+   "pdf_page": 182,
+   "printed": 178
+  },
+  "10.9.4.3": {
+   "title": "Connections transmitting compressive forces",
+   "pdf_page": 182,
+   "printed": 178
+  },
+  "10.9.4.4": {
+   "title": "Connections transmitting shear forces",
+   "pdf_page": 183,
+   "printed": 179
+  },
+  "10.9.4.5": {
+   "title": "Connections transmitting bending moments or tensile forces",
+   "pdf_page": 183,
+   "printed": 179
+  },
+  "10.9.4.6": {
+   "title": "Half joints",
+   "pdf_page": 183,
+   "printed": 179
+  },
+  "10.9.4.7": {
+   "title": "Anchorage of reinforcement at supports",
+   "pdf_page": 184,
+   "printed": 180
+  },
+  "10.9.5": {
+   "title": "Bearings",
+   "pdf_page": 185,
+   "printed": 181
+  },
+  "10.9.5.1": {
+   "title": "General",
+   "pdf_page": 185,
+   "printed": 181
+  },
+  "10.9.5.2": {
+   "title": "Bearings for connected (non-isolated) members",
+   "pdf_page": 185,
+   "printed": 181
+  },
+  "10.9.5.3": {
+   "title": "Bearings for isolated members",
+   "pdf_page": 187,
+   "printed": 183
+  },
+  "10.9.6": {
+   "title": "Pocket foundations",
+   "pdf_page": 187,
+   "printed": 183
+  },
+  "10.9.6.1": {
+   "title": "General",
+   "pdf_page": 187,
+   "printed": 183
+  },
+  "10.9.6.2": {
+   "title": "Pockets with keyed surfaces",
+   "pdf_page": 187,
+   "printed": 183
+  },
+  "10.9.6.3": {
+   "title": "Pockets with smooth surfaces",
+   "pdf_page": 188,
+   "printed": 184
+  },
+  "10.9.7": {
+   "title": "Tying systems",
+   "pdf_page": 188,
+   "printed": 184
+  },
+  "11.1": {
+   "title": "General",
+   "pdf_page": 189,
+   "printed": 185
+  },
+  "11.1.1": {
+   "title": "Scope",
+   "pdf_page": 189,
+   "printed": 185
+  },
+  "11.1.2": {
+   "title": "Special symbols",
+   "pdf_page": 189,
+   "printed": 185
+  },
+  "11.2": {
+   "title": "Basis of design",
+   "pdf_page": 189,
+   "printed": 185
+  },
+  "11.3": {
+   "title": "Materials",
+   "pdf_page": 190,
+   "printed": 186
+  },
+  "11.3.1": {
+   "title": "Concrete",
+   "pdf_page": 190,
+   "printed": 186
+  },
+  "11.3.2": {
+   "title": "Elastic deformation",
+   "pdf_page": 190,
+   "printed": 186
+  },
+  "11.3.3": {
+   "title": "Creep and shrinkage",
+   "pdf_page": 192,
+   "printed": 188
+  },
+  "11.3.4": {
+   "title": "Stress-strain relations for non-linear structural analysis",
+   "pdf_page": 192,
+   "printed": 188
+  },
+  "11.3.5": {
+   "title": "Design compressive and tensile strengths",
+   "pdf_page": 192,
+   "printed": 188
+  },
+  "11.3.6": {
+   "title": "Stress-strain relations for the design of sections",
+   "pdf_page": 192,
+   "printed": 188
+  },
+  "11.3.7": {
+   "title": "Confined concrete",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.4": {
+   "title": "Durability and cover to reinforcement",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.4.1": {
+   "title": "Environmental conditions",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.4.2": {
+   "title": "Concrete cover and properties of concrete",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.5": {
+   "title": "Structural analysis",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.5.1": {
+   "title": "Rotational capacity",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.6": {
+   "title": "Ultimate limit states",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.6.1": {
+   "title": "Members not requiring design shear reinforcement",
+   "pdf_page": 193,
+   "printed": 189
+  },
+  "11.6.2": {
+   "title": "Members requiring design shear reinforcement",
+   "pdf_page": 194,
+   "printed": 190
+  },
+  "11.6.3": {
+   "title": "Torsion",
+   "pdf_page": 194,
+   "printed": 190
+  },
+  "11.6.3.1": {
+   "title": "Design procedure",
+   "pdf_page": 194,
+   "printed": 190
+  },
+  "11.6.4": {
+   "title": "Punching",
+   "pdf_page": 194,
+   "printed": 190
+  },
+  "11.6.4.1": {
+   "title": "Punching shear resistance of slabs or column bases without shear",
+   "pdf_page": 194,
+   "printed": 190
+  },
+  "11.6.4.2": {
+   "title": "Punching shear resistance of slabs or column bases with shear reinforcement",
+   "pdf_page": 195,
+   "printed": 191
+  },
+  "11.6.5": {
+   "title": "Partially loaded areas",
+   "pdf_page": 195,
+   "printed": 191
+  },
+  "11.6.6": {
+   "title": "Fatigue",
+   "pdf_page": 195,
+   "printed": 191
+  },
+  "11.7": {
+   "title": "Serviceability limit states",
+   "pdf_page": 195,
+   "printed": 191
+  },
+  "11.8": {
+   "title": "Detailing of reinforcement - General",
+   "pdf_page": 195,
+   "printed": 191
+  },
+  "11.8.1": {
+   "title": "Permissible mandrel diameters for bent bars",
+   "pdf_page": 195,
+   "printed": 191
+  },
+  "11.8.2": {
+   "title": "Ultimate bond stress",
+   "pdf_page": 196,
+   "printed": 192
+  },
+  "11.9": {
+   "title": "Detailing of members and particular rules",
+   "pdf_page": 196,
+   "printed": 192
+  },
+  "11.10": {
+   "title": "Additional rules for precast concrete elements and structures",
+   "pdf_page": 196,
+   "printed": 192
+  },
+  "11.12": {
+   "title": "Plain and lightly reinforced concrete structures",
+   "pdf_page": 196,
+   "printed": 192
+  },
+  "12.1": {
+   "title": "General",
+   "pdf_page": 197,
+   "printed": 193
+  },
+  "12.3": {
+   "title": "Materials",
+   "pdf_page": 197,
+   "printed": 193
+  },
+  "12.3.1": {
+   "title": "Concrete: additional design assumptions",
+   "pdf_page": 197,
+   "printed": 193
+  },
+  "12.5": {
+   "title": "Structural analysis: ultimate limit states",
+   "pdf_page": 197,
+   "printed": 193
+  },
+  "12.6": {
+   "title": "Ultimate limit states",
+   "pdf_page": 198,
+   "printed": 194
+  },
+  "12.6.1": {
+   "title": "Design resistance to bending and axial force",
+   "pdf_page": 198,
+   "printed": 194
+  },
+  "12.6.2": {
+   "title": "Local failure",
+   "pdf_page": 198,
+   "printed": 194
+  },
+  "12.6.3": {
+   "title": "Shear",
+   "pdf_page": 199,
+   "printed": 195
+  },
+  "12.6.4": {
+   "title": "Torsion",
+   "pdf_page": 199,
+   "printed": 195
+  },
+  "12.6.5": {
+   "title": "Ultimate limit states induced by structural deformation (buckling)",
+   "pdf_page": 199,
+   "printed": 195
+  },
+  "12.6.5.1": {
+   "title": "Slenderness of columns and walls",
+   "pdf_page": 199,
+   "printed": 195
+  },
+  "12.6.5.2": {
+   "title": "Simplified design method for walls and columns",
+   "pdf_page": 201,
+   "printed": 197
+  },
+  "12.7": {
+   "title": "Serviceability limit states",
+   "pdf_page": 201,
+   "printed": 197
+  },
+  "12.9": {
+   "title": "Detailing of members and particular rules",
+   "pdf_page": 202,
+   "printed": 198
+  },
+  "12.9.1": {
+   "title": "Structural members",
+   "pdf_page": 202,
+   "printed": 198
+  },
+  "12.9.2": {
+   "title": "Construction joints",
+   "pdf_page": 202,
+   "printed": 198
+  },
+  "12.9.3": {
+   "title": "Strip and pad footings",
+   "pdf_page": 202,
+   "printed": 198
+  }
+ },
+ "EN1992-3": {
+  "7.3": {
+   "title": "Cracking",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "8.10.1": {
+   "title": "Arrangement of prestressing tendons and ducts",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "8.10.1.3": {
+   "title": "Post-tension ducts",
+   "pdf_page": 18,
+   "printed": 14
+  },
+  "8.10.4": {
+   "title": "Anchorages and couplers for prestressing tendons",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "9.6": {
+   "title": "Reinforced concrete walls",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "9.11": {
+   "title": "Prestressed walls",
+   "pdf_page": 19,
+   "printed": 15
+  },
+  "9.11.1": {
+   "title": "Minimum area of passive reinforcement and cross-sectional dimensions",
+   "pdf_page": 19,
+   "printed": 15
+  }
+ },
+ "EN1993-1-1": {
+  "1": {
+   "title": "General",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.1": {
+   "title": "Scope",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.2": {
+   "title": "Normative references",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.3": {
+   "title": "Assumptions",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "1.4": {
+   "title": "Distinction between principles and application rules",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "1.5": {
+   "title": "Terms and definitions",
+   "pdf_page": 15,
+   "printed": 11
+  },
+  "1.6": {
+   "title": "Symbols",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "1.7": {
+   "title": "Conventions for member axes",
+   "pdf_page": 24,
+   "printed": 20
+  },
+  "2": {
+   "title": "Basis of design",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.1": {
+   "title": "Requirements",
+   "pdf_page": 26,
+   "printed": 22
+  },
+  "2.2": {
+   "title": "Principles of limit state design",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.3": {
+   "title": "Basic variables",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4": {
+   "title": "Verification by the partial factor method",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.5": {
+   "title": "Design assisted by testing",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "3": {
+   "title": "Materials",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "3.1": {
+   "title": "General",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "3.2": {
+   "title": "Structural steel",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "3.3": {
+   "title": "Connecting devices",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "3.4": {
+   "title": "Other prefabricated products in buildings",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "4": {
+   "title": "Durability",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "5": {
+   "title": "Structural analysis",
+   "pdf_page": 33,
+   "printed": 29
+  },
+  "5.1": {
+   "title": "Structural modelling for analysis",
+   "pdf_page": 33,
+   "printed": 29
+  },
+  "5.2": {
+   "title": "Global analysis",
+   "pdf_page": 34,
+   "printed": 30
+  },
+  "5.3": {
+   "title": "Imperfections",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "5.4": {
+   "title": "Methods of analysis considering material non-linearities",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "5.5": {
+   "title": "Classification of cross sections",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "5.6": {
+   "title": "Cross-section requirements for plastic global analysis",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "6": {
+   "title": "Ultimate limit states",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "6.1": {
+   "title": "General",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "6.2": {
+   "title": "Resistance of cross-sections",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "6.2.10": {
+   "title": "Bending, shear and axial force",
+   "pdf_page": 60,
+   "printed": 56
+  },
+  "6.3": {
+   "title": "Buckling resistance of members",
+   "pdf_page": 60,
+   "printed": 56
+  },
+  "6.4": {
+   "title": "Uniform built-up compression members",
+   "pdf_page": 73,
+   "printed": 69
+  },
+  "7": {
+   "title": "Serviceability limit states",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "7.1": {
+   "title": "General",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "7.2": {
+   "title": "Serviceability limit states for buildings",
+   "pdf_page": 79,
+   "printed": 75
+  }
+ },
+ "EN1997-1": {
+  "1.1.1": {
+   "title": "Scope of EN 1997",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.1.2": {
+   "title": "Scope of EN 1997-1",
+   "pdf_page": 13,
+   "printed": 9
+  },
+  "1.1.3": {
+   "title": "Further Parts of EN 1997",
+   "pdf_page": 14,
+   "printed": 10
+  },
+  "1.5.1": {
+   "title": "Definitions common to all Eurocodes",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "1.5.2": {
+   "title": "Definitions specific for EN 1997-1",
+   "pdf_page": 16,
+   "printed": 12
+  },
+  "2.4.1": {
+   "title": "General",
+   "pdf_page": 27,
+   "printed": 23
+  },
+  "2.4.2": {
+   "title": "Actions",
+   "pdf_page": 28,
+   "printed": 24
+  },
+  "2.4.3": {
+   "title": "Ground properties",
+   "pdf_page": 29,
+   "printed": 25
+  },
+  "2.4.4": {
+   "title": "Geometrical data",
+   "pdf_page": 30,
+   "printed": 26
+  },
+  "2.4.5": {
+   "title": "Characteristic values",
+   "pdf_page": 30,
+   "printed": 26
+  },
+  "2.4.6": {
+   "title": "Design values",
+   "pdf_page": 32,
+   "printed": 28
+  },
+  "2.4.7": {
+   "title": "Ultimate Limit States",
+   "pdf_page": 34,
+   "printed": 30
+  },
+  "2.4.7.3.1": {
+   "title": "General",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "2.4.7.3.2": {
+   "title": "Design effects of actions",
+   "pdf_page": 35,
+   "printed": 31
+  },
+  "2.4.7.3.3": {
+   "title": "Design resistances",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "2.4.7.3.4": {
+   "title": "Design Approaches",
+   "pdf_page": 36,
+   "printed": 32
+  },
+  "2.4.8": {
+   "title": "Serviceability limit states",
+   "pdf_page": 38,
+   "printed": 34
+  },
+  "2.4.9": {
+   "title": "Limiting values for movements of foundations",
+   "pdf_page": 39,
+   "printed": 35
+  },
+  "3.2.1": {
+   "title": "General",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "3.2.2": {
+   "title": "Preliminary investigations",
+   "pdf_page": 42,
+   "printed": 38
+  },
+  "3.2.3": {
+   "title": "Design investigations",
+   "pdf_page": 43,
+   "printed": 39
+  },
+  "3.3.1": {
+   "title": "General",
+   "pdf_page": 43,
+   "printed": 39
+  },
+  "3.3.2": {
+   "title": "Characterisation of soil and rock type",
+   "pdf_page": 44,
+   "printed": 40
+  },
+  "3.3.3": {
+   "title": "Weight density",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "3.3.4": {
+   "title": "Density index",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "3.3.5": {
+   "title": "Degree of compaction",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "3.3.6": {
+   "title": "Shear strength",
+   "pdf_page": 45,
+   "printed": 41
+  },
+  "3.3.7": {
+   "title": "Soil stiffness",
+   "pdf_page": 46,
+   "printed": 42
+  },
+  "3.3.8": {
+   "title": "Quality and properties of rocks and rock masses",
+   "pdf_page": 46,
+   "printed": 42
+  },
+  "3.3.9": {
+   "title": "Permeability and consolidation parameters of soil and rock",
+   "pdf_page": 48,
+   "printed": 44
+  },
+  "3.3.10": {
+   "title": "Geotechnical parameters from field tests",
+   "pdf_page": 48,
+   "printed": 44
+  },
+  "3.3.10.1": {
+   "title": "Cone penetration test",
+   "pdf_page": 48,
+   "printed": 44
+  },
+  "3.3.10.2": {
+   "title": "Standard penetration and dynamic probing test",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.3.10.3": {
+   "title": "Vane test",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.3.10.4": {
+   "title": "Weight sounding test",
+   "pdf_page": 49,
+   "printed": 45
+  },
+  "3.3.10.5": {
+   "title": "Pressuremeter test",
+   "pdf_page": 50,
+   "printed": 46
+  },
+  "3.3.10.6": {
+   "title": "Dilatometer test",
+   "pdf_page": 50,
+   "printed": 46
+  },
+  "3.3.10.7": {
+   "title": "Compactibility tests",
+   "pdf_page": 50,
+   "printed": 46
+  },
+  "3.4.1": {
+   "title": "Requirements",
+   "pdf_page": 51,
+   "printed": 47
+  },
+  "3.4.2": {
+   "title": "Presentation of geotechnical information",
+   "pdf_page": 51,
+   "printed": 47
+  },
+  "3.4.3": {
+   "title": "Evaluation of geotechnical information",
+   "pdf_page": 52,
+   "printed": 48
+  },
+  "4.2.1": {
+   "title": "Plan of supervision",
+   "pdf_page": 53,
+   "printed": 49
+  },
+  "4.2.2": {
+   "title": "Inspection and control",
+   "pdf_page": 54,
+   "printed": 50
+  },
+  "4.2.3": {
+   "title": "Assessment of the design",
+   "pdf_page": 54,
+   "printed": 50
+  },
+  "4.3.1": {
+   "title": "Soil and rock",
+   "pdf_page": 55,
+   "printed": 51
+  },
+  "4.3.2": {
+   "title": "Ground-water",
+   "pdf_page": 55,
+   "printed": 51
+  },
+  "5.3.1": {
+   "title": "Principles",
+   "pdf_page": 59,
+   "printed": 55
+  },
+  "5.3.2": {
+   "title": "Selection of fill material",
+   "pdf_page": 60,
+   "printed": 56
+  },
+  "5.3.3": {
+   "title": "Selection of procedures for fill placement and compaction",
+   "pdf_page": 61,
+   "printed": 57
+  },
+  "5.3.4": {
+   "title": "Checking the fill",
+   "pdf_page": 62,
+   "printed": 58
+  },
+  "6.5.1": {
+   "title": "Overall stability",
+   "pdf_page": 66,
+   "printed": 62
+  },
+  "6.5.2": {
+   "title": "Bearing resistance",
+   "pdf_page": 67,
+   "printed": 63
+  },
+  "6.5.3": {
+   "title": "Sliding resistance",
+   "pdf_page": 68,
+   "printed": 64
+  },
+  "6.5.4": {
+   "title": "Loads with large eccentricities",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "6.5.5": {
+   "title": "Structural failure due to foundation movement",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "6.6.1": {
+   "title": "General",
+   "pdf_page": 69,
+   "printed": 65
+  },
+  "6.6.2": {
+   "title": "Settlement",
+   "pdf_page": 70,
+   "printed": 66
+  },
+  "6.6.3": {
+   "title": "Heave",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "6.6.4": {
+   "title": "Vibration analysis",
+   "pdf_page": 71,
+   "printed": 67
+  },
+  "7.3.1": {
+   "title": "General",
+   "pdf_page": 74,
+   "printed": 70
+  },
+  "7.3.2": {
+   "title": "Actions due to ground displacement",
+   "pdf_page": 75,
+   "printed": 71
+  },
+  "7.4.1": {
+   "title": "Design methods",
+   "pdf_page": 76,
+   "printed": 72
+  },
+  "7.4.2": {
+   "title": "Design considerations",
+   "pdf_page": 77,
+   "printed": 73
+  },
+  "7.5.1": {
+   "title": "General",
+   "pdf_page": 78,
+   "printed": 74
+  },
+  "7.5.2": {
+   "title": "Static load tests",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "7.5.3": {
+   "title": "Dynamic load tests",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "5": {
+   "title": "See: ISSMFE Subcommittee on Field and Laboratory Testing, Axial Pile Loading Test,  Suggest",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "6": {
+   "title": "See: ASTM Designation D 4945, Standard Test Method for High-Strain Dynamic Testing of Piles",
+   "pdf_page": 79,
+   "printed": 75
+  },
+  "7.5.4": {
+   "title": "Load test report",
+   "pdf_page": 80,
+   "printed": 76
+  },
+  "7.6.1": {
+   "title": "General",
+   "pdf_page": 80,
+   "printed": 76
+  },
+  "7.6.2": {
+   "title": "Compressive ground resistance",
+   "pdf_page": 81,
+   "printed": 77
+  },
+  "7.6.3": {
+   "title": "Ground tensile resistance",
+   "pdf_page": 86,
+   "printed": 82
+  },
+  "7.6.4": {
+   "title": "Vertical displacements of pile foundations (Serviceability of supported structure)",
+   "pdf_page": 90,
+   "printed": 86
+  },
+  "7.7.1": {
+   "title": "General",
+   "pdf_page": 90,
+   "printed": 86
+  },
+  "7.7.2": {
+   "title": "Transverse load resistance from pile load tests",
+   "pdf_page": 91,
+   "printed": 87
+  },
+  "7.7.3": {
+   "title": "Transverse load resistance from ground test results and pile strength parameters",
+   "pdf_page": 91,
+   "printed": 87
+  },
+  "7.7.4": {
+   "title": "Transverse displacement",
+   "pdf_page": 91,
+   "printed": 87
+  },
+  "8.1.1": {
+   "title": "Scope",
+   "pdf_page": 95,
+   "printed": 91
+  },
+  "8.1.2": {
+   "title": "Definitions",
+   "pdf_page": 95,
+   "printed": 91
+  },
+  "8.5.1": {
+   "title": "Design of the anchorage",
+   "pdf_page": 98,
+   "printed": 94
+  },
+  "8.5.2": {
+   "title": "Design values of pull-out resistance determined from the results of tests",
+   "pdf_page": 98,
+   "printed": 94
+  },
+  "8.5.3": {
+   "title": "Design values of pull-out resistance determined by calculations",
+   "pdf_page": 98,
+   "printed": 94
+  },
+  "8.5.4": {
+   "title": "Design value of the structural resistance of the anchorage",
+   "pdf_page": 99,
+   "printed": 95
+  },
+  "8.5.5": {
+   "title": "Design value of the anchorage load",
+   "pdf_page": 99,
+   "printed": 95
+  },
+  "9.1.1": {
+   "title": "Scope",
+   "pdf_page": 101,
+   "printed": 97
+  },
+  "9.1.2": {
+   "title": "Definitions",
+   "pdf_page": 101,
+   "printed": 97
+  },
+  "9.3.1": {
+   "title": "Actions",
+   "pdf_page": 102,
+   "printed": 98
+  },
+  "9.3.2": {
+   "title": "Geometrical data",
+   "pdf_page": 104,
+   "printed": 100
+  },
+  "9.3.3": {
+   "title": "Design situations",
+   "pdf_page": 104,
+   "printed": 100
+  },
+  "9.4.1": {
+   "title": "General",
+   "pdf_page": 105,
+   "printed": 101
+  },
+  "9.4.2": {
+   "title": "Drainage systems",
+   "pdf_page": 106,
+   "printed": 102
+  },
+  "9.5.1": {
+   "title": "General",
+   "pdf_page": 106,
+   "printed": 102
+  },
+  "9.5.2": {
+   "title": "At rest values of earth pressure",
+   "pdf_page": 107,
+   "printed": 103
+  },
+  "9.5.3": {
+   "title": "Limiting values of earth pressure",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "9.5.4": {
+   "title": "Intermediate values of earth pressure",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "9.5.5": {
+   "title": "Compaction effects",
+   "pdf_page": 108,
+   "printed": 104
+  },
+  "9.7.1": {
+   "title": "General",
+   "pdf_page": 109,
+   "printed": 105
+  },
+  "9.7.2": {
+   "title": "Overall stability",
+   "pdf_page": 109,
+   "printed": 105
+  },
+  "9.7.3": {
+   "title": "Foundation failure of gravity walls",
+   "pdf_page": 110,
+   "printed": 106
+  },
+  "9.7.4": {
+   "title": "Rotational failure of embedded walls",
+   "pdf_page": 111,
+   "printed": 107
+  },
+  "9.7.5": {
+   "title": "Vertical failure of embedded walls",
+   "pdf_page": 111,
+   "printed": 107
+  },
+  "9.7.6": {
+   "title": "Structural design of retaining structures",
+   "pdf_page": 112,
+   "printed": 108
+  },
+  "9.7.7": {
+   "title": "Failure by pull-out of anchorages",
+   "pdf_page": 113,
+   "printed": 109
+  },
+  "9.8.1": {
+   "title": "General",
+   "pdf_page": 113,
+   "printed": 109
+  },
+  "9.8.2": {
+   "title": "Displacements",
+   "pdf_page": 113,
+   "printed": 109
+  },
+  "10.1": {
+   "title": "General",
+   "pdf_page": 115,
+   "printed": 111
+  },
+  "10.2": {
+   "title": "Failure by uplift",
+   "pdf_page": 116,
+   "printed": 112
+  },
+  "10.3": {
+   "title": "Failure by heave",
+   "pdf_page": 118,
+   "printed": 114
+  },
+  "10.4": {
+   "title": "Internal erosion",
+   "pdf_page": 118,
+   "printed": 114
+  },
+  "10.5": {
+   "title": "Failure by piping",
+   "pdf_page": 119,
+   "printed": 115
+  },
+  "11.1": {
+   "title": "General",
+   "pdf_page": 121,
+   "printed": 117
+  },
+  "11.2": {
+   "title": "Limit states",
+   "pdf_page": 121,
+   "printed": 117
+  },
+  "11.3": {
+   "title": "Actions and design situations",
+   "pdf_page": 121,
+   "printed": 117
+  },
+  "11.4": {
+   "title": "Design and construction considerations",
+   "pdf_page": 122,
+   "printed": 118
+  },
+  "11.5": {
+   "title": "Ultimate limit state design",
+   "pdf_page": 123,
+   "printed": 119
+  },
+  "11.5.1": {
+   "title": "Stability analysis for slopes",
+   "pdf_page": 123,
+   "printed": 119
+  },
+  "11.5.2": {
+   "title": "Slopes and cuts in rock masses",
+   "pdf_page": 124,
+   "printed": 120
+  },
+  "11.5.3": {
+   "title": "Stability of excavations",
+   "pdf_page": 125,
+   "printed": 121
+  },
+  "11.6": {
+   "title": "Serviceability limit state design",
+   "pdf_page": 125,
+   "printed": 121
+  },
+  "11.7": {
+   "title": "Monitoring",
+   "pdf_page": 125,
+   "printed": 121
+  },
+  "12.1": {
+   "title": "General",
+   "pdf_page": 127,
+   "printed": 123
+  },
+  "12.2": {
+   "title": "Limit states",
+   "pdf_page": 127,
+   "printed": 123
+  },
+  "12.3": {
+   "title": "Actions and design situations",
+   "pdf_page": 127,
+   "printed": 123
+  },
+  "12.4": {
+   "title": "Design and construction considerations",
+   "pdf_page": 128,
+   "printed": 124
+  },
+  "12.5": {
+   "title": "Ultimate limit state design",
+   "pdf_page": 129,
+   "printed": 125
+  },
+  "12.6": {
+   "title": "Serviceability limit state design",
+   "pdf_page": 130,
+   "printed": 126
+  },
+  "12.7": {
+   "title": "Supervision and monitoring",
+   "pdf_page": 130,
+   "printed": 126
+  },
+  "1": {
+   "title": "Group 1 rocks,",
+   "pdf_page": 167,
+   "printed": 163
+  },
+  "2": {
+   "title": "Group 2 rocks,  3 Group 3 rocks,",
+   "pdf_page": 167,
+   "printed": 163
+  },
+  "4": {
+   "title": "Group 4 rocks,",
+   "pdf_page": 167,
+   "printed": 163
+  }
+ }
+}

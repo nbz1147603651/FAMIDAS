@@ -1,0 +1,116 @@
+======= EN1990
+  A2.1         pdf=   5 printed=   3  FIELD OF APPLICATION ......................................................................
+  A2.2.1       pdf=   5 printed=   3  General ...................................................................................
+  A2.2.2       pdf=   5 printed=   3  Combination rules for road bridges ........................................................
+  A2.2.3       pdf=   5 printed=   3  Combination rules for footbridges .........................................................
+  A2.2.4       pdf=   5 printed=   3  Combination rules for railway bridges .....................................................
+  A2.2.5       pdf=   5 printed=   3  Combinations of actions for accidental (non seismic) design situations ....................
+  A2.2.6       pdf=   5 printed=   3  Values of ȥ factors .......................................................................
+  A2.3.1       pdf=   5 printed=   3  Design values of actions in persistent and transient design situations ....................
+  A2.3.2       pdf=   5 printed=   3  Design values of actions in the accidental and seismic design situations ..................
+  A2.3.3       NOT-FOUND-IN-INDEX
+  A2.4.1       pdf=   5 printed=   3  General ...................................................................................
+  A2.4.2       pdf=   5 printed=   3  Serviceability criteria regarding deformation and vibration for road bridges ..............
+  A2.4.3       pdf=   6 printed=   4  Verifications concerning vibration for footbridges due to pedestrian trafic ...............
+  A2.5         NOT-FOUND-IN-INDEX
+  A2.6         NOT-FOUND-IN-INDEX
+  A2.7         pdf=  61 printed=  59  NOTE
+======= EN1991-2
+  4.2          pdf=   6 printed=   2  REPRESENTATION OF ACTIONS .................................................................
+  4.3.1        pdf=   6 printed=   2  General and associated design situations...................................................
+  4.3.2        pdf=   6 printed=   2  Load Model 1 ..............................................................................
+  4.3.3        pdf=   6 printed=   2  Load Model 2 ..............................................................................
+  4.3.4        pdf=   6 printed=   2  Load Model 3 (special vehicles)............................................................
+  4.3.4.2      NOT-FOUND-IN-INDEX
+  4.4          pdf=   6 printed=   2  HORIZONTAL FORCES - CHARACTERISTIC VALUES.................................................4
+  4.4.2        pdf=   7 printed=   3  Centrifugal and other transverse forces ...................................................
+  4.5          pdf=   7 printed=   3  GROUPS OF TRAFFIC LOADS ON ROAD BRIDGES ...................................................
+  4.5.1        pdf=   7 printed=   3  Characteristic values of the multi-component action ....................................42
+  4.6          pdf=   7 printed=   3  FATIGUE LOAD MODELS .......................................................................
+  4.6.1        pdf=   7 printed=   3  General....................................................................................
+  4.7          pdf=   7 printed=   3  ACTIONS FOR ACCIDENTAL DESIGN SITUATIONS...................................................
+  4.8          pdf=   7 printed=   3  ACTIONS ON PEDESTRIAN PARAPETS ............................................................
+  4.9          pdf=   7 printed=   3  LOAD MODELS FOR ABUTMENTS AND WALLS ADJACENT TO BRIDGES.....................57
+======= EN1991-4
+  4.1          pdf=  37 printed=  33  General
+  4.2          pdf=  38 printed=  34  Particulate solids properties
+  4.3          pdf=  40 printed=  36  Testing particulate solids
+  4.4          NOT-FOUND-IN-INDEX
+  4.5          NOT-FOUND-IN-INDEX
+  4.5.1        NOT-FOUND-IN-INDEX
+  4.5.2        NOT-FOUND-IN-INDEX
+  4.6          NOT-FOUND-IN-INDEX
+  4.7          NOT-FOUND-IN-INDEX
+  4.8          NOT-FOUND-IN-INDEX
+  5.1          pdf=  44 printed=  40  General
+======= EN1991-1-5
+  5.1          pdf=   6 printed=   2  GENERAL ...................................................................................
+  5.2          pdf=   6 printed=   2  DETERMINATION OF TEMPERATURES..............................................................
+  5.3          pdf=   6 printed=   2  DETERMINATION OF TEMPERATURE PROFILES......................................................
+  5.4          NOT-FOUND-IN-INDEX
+  5.5          NOT-FOUND-IN-INDEX
+======= EN1992-1-1
+  3.1.3        pdf=   7 printed=   3  Elastic deformation
+  3.1.4        pdf=   7 printed=   3  Creep and shrinkage
+  3.1.5        pdf=   7 printed=   3  Stress-strain relation for non-linear structural analysis
+  3.1.6        pdf=   7 printed=   3  Design compressive and tensile strengths
+  3.1.7        pdf=   7 printed=   3  Stress-strain relations for the design of sections
+  3.2.3        pdf=   7 printed=   3  Strength
+  3.2.4        pdf=   7 printed=   3  Ductility characteristics
+  3.2.7        pdf=   7 printed=   3  Design assumptions
+  5.5.4        NOT-FOUND-IN-INDEX
+  5.8.3        pdf=   8 printed=   4  Simplified criteria for second order effects
+  5.8.4        pdf=   8 printed=   4  Creep
+  5.8.5        pdf=   8 printed=   4  Methods of analysis
+  5.8.6        pdf=   8 printed=   4  General method
+  5.10.1       pdf=   8 printed=   4  General
+  6.1          NOT-FOUND-IN-INDEX
+  6.2.2        pdf=   9 printed=   5  Members not requiring design shear reinforcement
+  6.2.3        pdf=   9 printed=   5  Members requiring design shear reinforcement
+  6.3          NOT-FOUND-IN-INDEX
+  6.4.2        pdf=   9 printed=   5  Load distribution and basic control perimeter
+  6.4.3        pdf=   9 printed=   5  Punching shear calculation
+  6.4.4        pdf=   9 printed=   5  Punching shear resistance of slabs and column bases without shear reinforcement
+  6.4.5        pdf=   9 printed=   5  Punching shear resistance of slabs and column bases with shear reinforcement
+  6.4.6        NOT-FOUND-IN-INDEX
+  7.2          NOT-FOUND-IN-INDEX
+  7.3          NOT-FOUND-IN-INDEX
+  7.4          NOT-FOUND-IN-INDEX
+  8.2          NOT-FOUND-IN-INDEX
+  8.3          NOT-FOUND-IN-INDEX
+  8.4          NOT-FOUND-IN-INDEX
+  8.5          NOT-FOUND-IN-INDEX
+======= EN1992-2
+  4.1          NOT-FOUND-IN-INDEX
+  4.2          NOT-FOUND-IN-INDEX
+  5.1          pdf=  22 printed=  18  General
+  5.2          pdf=  22 printed=  18  Geometric imperfections
+  5.3          pdf=  22 printed=  18  Idealisation of the structure
+  5.4          NOT-FOUND-IN-INDEX
+  5.5          NOT-FOUND-IN-INDEX
+  6.1          pdf=  26 printed=  22  Bending with or without axial force
+  7.1          NOT-FOUND-IN-INDEX
+  8.1          NOT-FOUND-IN-INDEX
+  9.1          pdf=  47 printed=  43  General
+======= EN1992-3
+  5.1          NOT-FOUND-IN-INDEX
+  6.1          NOT-FOUND-IN-INDEX
+  7.1          NOT-FOUND-IN-INDEX
+  8.1          NOT-FOUND-IN-INDEX
+  9.1          NOT-FOUND-IN-INDEX
+======= EN1993-1-1
+  6.1          pdf=  49 printed=  45  General
+  6.2          pdf=  49 printed=  45  Resistance of cross-sections
+  6.2.6        NOT-FOUND-IN-INDEX
+  6.3          pdf=  60 printed=  56  Buckling resistance of members
+  6.4          pdf=  73 printed=  69  Uniform built-up compression members
+  6.4.1        NOT-FOUND-IN-INDEX
+  6.4.2        NOT-FOUND-IN-INDEX
+======= EN1997-1
+  8.1          NOT-FOUND-IN-INDEX
+  8.2          NOT-FOUND-IN-INDEX
+  8.3          NOT-FOUND-IN-INDEX
+  8.4          NOT-FOUND-IN-INDEX
+  8.5          NOT-FOUND-IN-INDEX
+  9.1          NOT-FOUND-IN-INDEX
+  9.2          NOT-FOUND-IN-INDEX

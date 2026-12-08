@@ -1,0 +1,2674 @@
+
+===== PDF p1 (printed p-3) =====
+NA to BS EN 
+NATIONAL ANNEX
+1992-1-1:2004
+UK National Annex to 
+Eurocode 2: Design of 
+concrete structures —
+Part 1-1: General rules and rules for 
+buildings
+ICS 91.010.30; 91.080.40
+	
+	
+
+
+===== PDF p2 (printed p-2) =====
+NA to BS EN 1992-1-1:2004
+Committees responsible for this 
+National Annex
+The preparation of this National Annex was entrusted by Committee B/525, 
+Building and civil engineering structures, to B/525/2, Structural use of 
+concrete, upon which the following bodies were represented:
+Association of Consulting Engineers
+British Cement Association
+British Precast Concrete Federation Ltd.
+Building Research Establishment
+Concrete Society
+Department of Transport (Highways Agency)
+Institution of Civil Engineers
+Institution of Structural Engineers
+Office of the Deputy Prime Minister
+Scottish Building Standards Agency
+UK Steel
+Co-opted members
+Summary of pages
+This National Annex was 
+published under the authority 
+This document comprises a front cover, an inside front cover, page i, a blank 
+of the Standards Policy and 
+page, pages 1 to 20, an inside back cover and a back cover.
+Strategy Committee 
+on 8 December 2005
+The BSI copyright notice displayed in this document indicates when the 
+document was last issued.
+© BSI 8 December 2005
+First edition December 2005 
+Amendments issued since publication
+Amd. No.DateComments
+The following BSI references 
+relate to the work on this 
+National Annex:
+Committee reference B/525/2
+Draft for comment 05/30134002
+ISBN 0 580 47244 2
+
+===== PDF p3 (printed p-1) =====
+NA to BS EN 1992-1-1:2004
+Contents
+Page
+Committees responsibleInside front cover
+Introduction1
+NA.1Scope 1
+NA.2Nationally Determined Parameters 1
+NA.3Decisions on the status of informative annexes 19
+NA.4References to non-contradictory complementary information 19
+Bibliography 20
+Table NA.1 — UK decisions for Nationally Determined Parameters described in 
+BS EN 1992-1-1:2004 2
+Table NA.2 — Recommendations for normal-weight concrete quality for 
+exposure classes XC, XD and XS and cover to reinforcement for a 50 year 
+intended working life and 20 mm maximum aggregate size 15
+Table NA.3 — Recommendations for normal-weight concrete quality for 
+exposure class XC and cover to reinforcement for a 100 year intended working 
+life and 20 mm maximum aggregate size 17
+Table NA.4 — Recommended values of w_{max}18
+Table NA.5 — Basic ratios of span/effective depth for reinforced concrete 
+members without axial compression 18
+Table NA.6a) — Minimum mandrel diameter to avoid damage to reinforcement 
+for bars and wire 19
+Table NA.6b) — Minimum mandrel diameter to avoid damage to reinforcement 
+for welded reinforcement and fabrics bent after welding 19
+i
+© BSI 8 December 2005
+
+===== PDF p4 (printed p0) =====
+blank
+
+===== PDF p5 (printed p1) =====
+NA to BS EN 1992-1-1:2004
+National Annex (informative) to BS EN 1992-1-1:2004, Eurocode 2: Design of 
+concrete structures — Part 1-1: General rules and rules for buildings
+Introduction
+This National Annex has been prepared by BSI Subcommittee B/525/2, Structural use of concrete. In the 
+UK it is to be used in conjunction with BS EN 1992-1-1:2004.
+NA.1 Scope
+NA.1.1 This National Annex gives:
+a) the UK decisions for the Nationally Determined Parameters described in the following subclauses of 
+BS EN 19921-1-1:2004:
+— 2.3.3 (3)
+— 4.4.1.3 (4)
+— 6.4.3 (6)
+— 9.2.1.3 (1)
+— 11.3.5 (1)P
+— 2.4.2.1 (1)
+— 5.1.3 (1)P
+— 6.4.4 (1)
+— 9.2.1.4 (1)
+— 11.3.5 (2)P
+— 2.4.2.2 (1)
+— 5.2 (5)
+— 6.4.5 (3)
+— 9.2.2 (4)
+— 11.3.7 (1)
+— 2.4.2.2 (2)
+— 5.5 (4)
+— 6.4.5 (4)
+— 9.2.2 (5)
+— 11.6.1 (1)
+— 2.4.2.2 (3)
+— 5.6.3 (4)
+— 6.5.2 (2)
+— 9.2.2 (2)
+— 11.6.1 (2)
+— 2.4.2.3 (1)
+— 5.8.3.1 (1)
+— 6.5.4 (4)
+— 9.2.2 (7)
+— 11.6.2 (1)
+— 2.4.2.4 (1)
+— 5.8.3.3 (1)
+— 6.5.4 (6)
+— 9.2.2 (8)
+— 11.6.4.1 (1)
+— 2.4.2.4 (2)
+— 5.8.3.3 (2)
+— 6.8.4 (1)
+— 9.3.1.1 (3)
+— 12.3.1 (1)
+— 2.4.2.5 (2)
+— 5.8.5 (1)
+— 6.8.4 (5)
+— 9.5.2 (21)
+— 12.6.3 (2)
+— 3.1.2 (2)P
+— 5.8.6 (3)
+— 6.8.6 (1)
+— 9.5.2 (2)
+— A.2.1 (1)
+— 3.1.2 (4)
+— 5.10.1 (6)
+— 6.8.6 (3)
+— 9.5.2 (3)
+— A.2.1 (2)
+— 3.1.6 (1)P
+— 5.10.2.1 (1)P
+— 6.8.7 (1)
+— 9.5.3 (3)
+— A.2.2 (1)
+— 3.1.6 (2)P
+— 5.10.2.1 (2)
+— 7.2 (2)
+— 9.6.2 (1)
+— A.2.2 (2)
+— 3.2.2 (3)P
+— 5.10.2.2 (4)
+— 7.2 (3)
+— 9.6.3 (1)
+— A.2.3 (1)
+— 3.2.7 (2)
+— 5.10.2.2 (5)
+— 7.2 (5)
+— 9.7 (1)
+— C.1 (1)
+— 3.3.4 (5)
+— 5.10.3 (2)
+— 7.3.1 (5)
+— 9.8.1 (3)
+— C.1 (3)
+— 3.3.6 (7)
+— 5.10.8 (2)
+— 7.3.2 (4)
+— 9.8.2.1 (1)
+— E.1 (2)
+— 4.4.1.2 (3)
+— 5.10.8 (3)
+— 7.3.4 (3)
+— 9.8.3 (1)
+— J.1 (3)
+— 4.4.1.2 (5)
+— 5.10.9 (1)P
+— 7.4.2 (2)
+— 9.8.3 (2)
+— J.2.2 (2)
+— 4.4.1.2 (6)
+— 6.2.2 (1)
+— 8.2 (2)
+— 9.8.4 (1)
+— J.3 (2)
+— 4.4.1.2 (7)
+— 6.2.2 (6)
+— 8.3 (2)
+— 9.8.5 (3)
+— J.3 (3)
+— 4.4.1.2 (8)
+— 6.2.3 (2)
+— 8.6 (2)
+— 9.10.2.2 (2)
+— 4.4.1.2 (13)
+— 6.2.3 (3)
+— 8.8 (1)
+— 9.10.2.3 (3)
+— 4.4.1.3 (1)P
+— 6.2.4 (4)
+— 9.2.1.1 (1)
+— 9.10.2.3 (4)
+— 4.4.1.3 (3)
+— 6.2.4 (6)
+— 9.2.1.1 (3)
+— 9.10.2.4 (2)
+b) the UK decisions on the status of BS EN 1992–1–2:2004 informative annexes; and
+c) references to non-contradictory complementary information.
+NA.2 Nationally Determined Parameters
+UK decisions for the Nationally Determined Parameters described in BS EN 1992-1-1:2004 are given in 
+Table NA.1.
+1
+© BSI 8 December 2005
+
+===== PDF p6 (printed p2) =====
+NA to BS EN 1992-1-1:2004
+Use the recommended value. However, the shear strength 
+0,85 for compression in flexure and axial loading and 1,0 
+shear strength of concrete strength classes higher than 
+including the type of aggregates used. Alternatively, 
+satisfactory past performance of the particular mix 
+ may be taken 
+of concrete classes higher than C50/60 should be 
+determined by tests, unless there is evidence of 
+Table NA.1 — UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+conservatively as 0,85 for all phenomena.
+C50/60 may be limited to that of C50/60.
+UK decision
+µ^{cc}
+for other phenomena. However, 
+Use the recommended values
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+0,9
+1,1
+1,0
+Eurocode recommendation
+Table 2.1N
+600 MPa
+C90/105
+30 m
+0,85
+¼^{uk}
+1,0
+1,0
+1,3
+1,2
+1,0
+1,0
+1,1
+1,0
+1,0
+0,9
+1,1
+Partial factors for materials for ^{S}
+Partial factors for materials for 
+Nationally Determined Parameter
+Partial factor for fatigue loads 
+¾
+ and 
+Partial factor for shrinkage 
+Partial factor for prestress 
+Partial factor for prestress 
+Partial factor for prestress 
+¾^{C}
+serviceability limit states 
+¼^{ud}
+Design assumptions for reinforcement: value of 
+¾^{C}
+ for local effects
+ultimate limit states 
+f^{yk}
+Upper limit of 
+C^{max}
+µ^{cc}
+µ^{ct}
+Value of d^{joint}
+k^{f}
+k^{t}
+k
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+¾^{SH}
+action 
+¾^{S}
+and 
+¾^{P,fav}
+¾^{P,unfav}
+¾^{P,unfav}
+¾^{F,fat}
+Subclause
+ (1)
+ (1)
+ (2)
+ (3)
+ (1)
+ (1)
+ (2)
+ (2)
+ (2)P
+ (1)P
+ (2)P
+ (3)P
+ (3)
+ (4)
+ (2)
+ (5)
+2.4.2.1
+2.4.2.2
+2.4.2.2
+2.4.2.2
+2.4.2.3
+2.4.2.4
+2.4.2.4
+2.4.2.5
+2.3.3
+3.1.2
+3.1.2
+3.1.6
+3.1.6
+3.2.2
+3.2.7
+3.3.4
+2© BSI 8 December 2005
+
+===== PDF p7 (printed p3) =====
+NA to BS EN 1992-1-1:2004
+Table NA.2 and Table NA.3 may also be used because they 
+present the same information given in BS 8500-1 but in a 
+0 mm unless justified by reference to specialist literature 
+.
+0 mm unless justified by reference to specialist literature
+A.13 and A.14 for recommendations for concrete quality c
+for a particular exposure class and cover reinforcement 
+Use BS 8500-1:2002, Tables A.6, A.7, A.10, A.11, A.12, 
+such as the Concrete Society’s guidance on the use of 
+)
+continued
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+stainless steel reinforcement [1].
+Use the recommended values
+Use the recommended values
+Use the recommended values
+Use the recommended value
+Use the recommended value
+Use the recommended value
+more compact form.
+Pre-tensioned tendons: 1,5 × diameter of strand or plain wire, 2,5 × diameter 
+Table 4.3N for structural classification
+smaller dimension or half the greater 
+ or if more accurate values are 
+Tables 4.4N and 4.5N for values of 
+Post-tensioned bonded tendons in 
+rectangular ducts: greater of the 
+Post-tensioned bonded tendons 
+Eurocode recommendation
+Expressions (4.3N) and (4.4N)
+circular ducts: diameter.
+of indented wire.
+ = 0,9
+ = 10 mm
+ = 15 mm
+not known:
+dimension.
+ = 5 mm
+ = 0,02
+10 mm
+f^{pk}
+0 mm
+0 mm
+0 mm
+/_{p0,1k}
+¼^{uk}
+0,9
+k^{1}
+k^{2}
+k^{3}
+¼^{ud}
+c^{min,dur}
+f
+ under controlled 
+Nationally Determined Parameter
+prestressing tendons: value of 
+values of minimum cover due 
+Structural classification and to environmental conditions 
+Design assumptions for 
+k^{3}
+, 
+k^{2}
+, 
+c^{dur,}^{¾}
+c^{dur,st}
+c^{dur,add}
+c^{dev}
+c^{dev}
+%
+%
+%
+%
+Table NA.1 — 
+%conditions
+k^{1}
+c^{min,b}
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+¼^{ud}
+c^{min,dur}
+ (1)P
+ (13)
+Subclause
+ (3)
+ (5)
+ (6)
+ (7)
+ (8)
+ (3)
+ (7) 
+4.4.1.2
+4.4.1.2
+4.4.1.2
+4.4.1.2
+4.4.1.2
+4.4.1.2
+4.4.1.3
+4.4.1.3
+3.3.6
+3
+© BSI 8 December 2005
+
+===== PDF p8 (printed p4) =====
+NA to BS EN 1992-1-1:2004
+BS EN 1990:2002, Expression (6.10). Although not shown 
+b) Consider the two following arrangements for all spans 
+When analysis is carried out using the load arrangement those at the supports of cantilevers should be reduced by 20 %, with a consequential increase in the span moments.
+a) Consider the two load arrangements recommended in 
+The load arrangements in a), b) and c) are drafted using 
+In this context a bay means a strip across the full width of a structure bounded on the other two sides by lines of 
+described in b)1), the resulting support moments except 
+here, they can also be drafted using BS EN 1990:2002, 
+ to the permanent 
+;  should be used throughout the 
+2) alternate spans carrying the design variable and ^{m}
+1) in a one-way spanning slab the area of each bay 
+P
+), other spans  + 
+c) For slabs, use the all spans loaded arrangement 
+ does not exceed 5 kN/m^{2}
+G^{k}
+1) all spans carrying the design variable and 
+the Eurocode for alternate and adjacent spans.
+)
+continued
+¾^{G}
+carrying only the design permanent load 
+Use any of the following three options.
+);_{m}
+(
+P
+P^{m}
+Q^{k} does not exceed 1,25; and
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+ + 
+ + 
+UK decision
+2) the ratio of the variable load 
+Expressions (6.10a) and (6.10b).
+G^{k}
+G^{k}
+Use the recommended value
+¾^{G}
+¾^{G}
+ + 
+ + 
+Q^{k}
+Q^{k}
+Q^{k}_{G}
+excluding partitions.
+3) the variable load 
+¾_Q
+and alternate spans:
+¾^{Q}
+¾the same value of 
+permanent load (
+permanent load (
+described in b)1) if:
+;_{2}
+exceeds 30 m
+structure;
+ = 40 mm
+ = 65 mm
+G^{k}
+support.
+load 
+k^{1}
+k^{2}
+b) any two adjacent spans carrying the 
+a) alternate spans carrying the design 
+design variable and permanent loads 
+carrying only the design permanent 
+carrying only the design permanent 
+); all other spans 
+The following load arrangements 
+), other spans 
+Eurocode recommendation
+variable and permanent load 
+should be considered:
+P^{m}
+P^{m}
+.
+ + ^{m};
+ + ^{m}
+P
+P_k
+ + ^{k}
+G + 
+G
+ = 40 mm
+ = 75 mm
+¾^{G}^{k}G
+¾^{G}^{k}
+G
+ + ^{G}
+ + ^{G}
+¾
+¾_k
+1/200
+load, ^{k}
+Qload 
+Q
+¾^{Q}
+¾^{Q}
+k^{1}
+k^{2}
+(
+(
+Nationally Determined Parameter
+Simplified load arrangements
+k^{2}
+ and 
+k^{1}
+Table NA.1 — 
+Ú^{0}
+Values of 
+Value of 
+Subclause
+ (1)P 
+ (4)
+4.4.1.3
+ (5)
+5.1.3
+5.2
+4© BSI 8 December 2005
+
+===== PDF p9 (printed p5) =====
+NA to BS EN 1992-1-1:2004
+ > 500 MPa, more restrictive values than  500 MPa may be need to 
+PD 6687 gives further guidance on the redistribution of 
+)
+continued
+Any of the methods A to E may be used.
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+k
+ 500 MPa
+Use the recommended values
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+f^{yk}
+those given for steels with 
+¼^{cu2}
+ = 0,6 + 0,001 4/
+k
+Use either method
+bending moments.
+f^{yk}
+f^{yk}
+For steels with 
+For steels with 
+ = 0,4
+be used.
+ = 0,7
+ = 0,8
+k^{3}
+k^{4}
+ = 
+ = 
+k^{1}
+k^{2}
+k^{5}
+k^{6}
+Choice of the following two simplified 
+a) Method based on nominal stiffness.
+Eurocode recommendation
+b) Method based on nominal 
+)_{cu2}
+)_{cu2}
+¼
+¼
+ = 1,25(0,6 + 0,001 4/
+ = 1,25(0,6 + 0,001 4/
+n
+Æ
+/
+Methods A to E
+C
+·
+B
+·
+Figure 5.6N
+A
+curvature.
+·
+ = 50 %
+ = 30 %
+methods.
+ = 0,44
+ = 0,54
+ = 20
+ = 0,7
+ = 0,8
+ = 0,8
+ = 0,9
+0,31
+0,62
+0,95
+1,2
+k^{1}
+k^{2}
+k^{3}
+k^{4}
+k^{5}
+k^{6}
+k^{1}
+k^{2}
+k^{4}
+k^{5}
+Æ^{lim}
+Methods to avoid brittle failure 
+, 
+Minimum strength of concrete 
+Nationally Determined Parameter
+k^{4}
+, 
+Maximum stressing force: 
+Maximum stressing force: 
+k^{3}
+Methods of second order 
+, 
+k^{4}
+of prestressed members
+Moment redistribution ^{2}
+prestressing: values of 
+k
+, 
+at various stages of 
+k^{1}
+formula: values of 
+k^{2}
+ and 
+Ú^{pl,d}
+k^{1}
+Table NA.1 — 
+k^{1}
+k^{2}
+¾^{cE}
+Æ^{lim}
+Values of 
+k^{3}
+values of 
+Value of 
+Value of 
+Value of 
+Value of 
+value of 
+analysis
+k^{6}
+ and 
+k^{5}
+and 
+k^{5}
+ (1)P
+ (2)
+ (4)
+Subclause
+ (1)
+ (1)
+ (2)
+ (6)
+ (4)
+ (1)
+ (3)
+5.10.2.1
+5.10.2.1
+5.10.2.2
+5.8.3.1
+5.8.3.3
+5.8.3.3
+ (4)
+5.10.1
+5.6.3
+5.8.5
+5.8.6
+5.5
+5
+© BSI 8 December 2005
+
+===== PDF p10 (printed p6) =====
+NA to BS EN 1992-1-1:2004
+ 2,5, except in elements in which shear co-exists 
+ from the tension  1 000 mm; 
+Ú
+restraint is not considered here). In these elements, cot
+with externally applied tension (i.e. tension caused by 
+ (2)P for a requirement for concrete 
+ (2)P for a requirement for concrete 
+ between 500 mm 
+ may be 
+)
+U
+continued
+d
+ = 0,1 for 
+d
+¶¶
+100 MPa unless the tendon is outwith  500 mm; the value of 
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+¶
+ = 0. d
+interpolated for the values of ^{p,ULS}
+Use the recommended values
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+should be taken as 1,0.
+%Ö
+face, in which case 
+k
+and 1 000 mm.
+class > C50/60
+class > C50/60
+3.1.2
+3.1.2
+d
+ = 0,25 for 
+k
+ = 1,0
+See also 
+See also 
+ = 1,0
+Ú
+ cot
+k
+1 
+¶
+r^{sup}
+r^{inf}
+direct measurements of pretensioning) 
+For pre-tensioning, unbonded tendons:
+For post-tensioning, bonded tendons:
+analysis with uncracked sections is 
+Both values taken as 1,0 if linear 
+When appropriate measures (e.g. 
+Eurocode recommendation
+ = 0,95
+ = 0,90
+ = 1,0
+/250]
+r^{inf}
+r^{inf}
+f_{3/2}^{1/2}^{ck}
+ = 1,05 and 
+ = 1,10 and 
+r^{inf}
+ 2,5
+ = 1,0 and 
+¾^{c}
+k
+ = 0,18/
+ = 0,035
+f^{ck}
+ = 1,2
+k
+ = 0,8
+ = 0,6[1 – 
+are taken:
+100 MPa
+ = 0,75
+ = 0,85
+ = 0,15
+Ú
+ = 0,7
+applied
+ cot
+k
+1 
+C^{Rd,c}
+k^{6}
+k^{7}
+k^{8}
+k^{1}
+¾^{P,sup}^{%}
+¾^{P,inf}^{%}
+É
+v^{min}
+r^{sup}
+r^{sup}
+r^{sup}
+Prestressing force immediately 
+ for 
+Nationally Determined Parameter
+Increase of stress at time of 
+k^{7}
+transfer of prestress: value 
+after tensioning: values of 
+k^{1}
+, and 
+Ú
+¾^{P,inf}^{%}
+Limiting values of cot
+ and 
+r^{inf}
+ and 
+v^{min}
+, 
+normal shear^{Rd,c}
+%Ö^{p,ULS}
+C
+¾^{P,sup}^{%}
+r^{sup}
+Table NA.1 — 
+É
+Values of 
+Values of 
+Values of 
+Value of 
+Value of 
+k^{8}
+and 
+k^{6}
+of 
+ (5)
+Subclause
+ (1)P
+ (2)
+ (2)
+ (3)
+ (1)
+ (6)
+ (2)
+5.10.2.2
+5.10.3
+5.10.8
+5.10.8
+5.10.9
+6.2.2
+6.2.2
+6.2.3
+6© BSI 8 December 2005
+
+===== PDF p11 (printed p7) =====
+NA to BS EN 1992-1-1:2004
+ may 
+ from the edge of a support. For this 
+may be assumed that the prestressing force is distributed compression field due to shear only should be considered 
+ is the mean compressive stress, measured positive, in the concrete due to the design axial force. This should be obtained by averaging it over the concrete section taking  need not be  from the edge 
+However, if the design stress of the shear reinforcement 
+ should not be such as  at 
+In the case of straight tendons, a high level of prestress 
+extremity of beams to disperse the prestressing force it 
+ does not need to be reduced for 
+ 60 MPa
+)^{2}_{w}
+É^{1}
+ > 0,5) and thin webs, if the tension and the 
+b
+, _{yk}
+ (2)P for a requirement for concrete 
+ greater than 200(
+prestressing force and blocks are provided at the 
+between the chords. In these circumstances, the 
+compression chords are able to carry the whole 
+f
+is below 80 % of the characteristic yield stress 
+)
+U
+continued
+Ö^{cp}
+account of the reinforcement. The value of Ú
+f^{ck}
+cot
+) > 0,5 for 
+ 60 MPa
+d
+calculated at a distance less than 0,5
+(
+f^{cd}
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+ < 1,0
+1 for non-prestressed structures
+µ^{cw}_{Rd,max}
+µ
+ and 
+k
+f^{cd}
+/200)(1 – 0,5cos
+ 0,25
+f^{cd}
+Ö^{cp}
+ 0,5
+f^{ck}
+V^{1}
+ < 
+) for 
+Éto give rise to a value of 
+k
+Note that the values of ^{w}
+ = 1.
+k
+b
+f^{cd}
+dpurpose the value of 
+) for 0,5
+µ
+Ö^{cp}
+sections more than 
+ = 0,54(1 – 0,5cos
+) for 0 < 
+Ö^{cp}
+ < 
+µ^{cw}
+ is as follows:
+in the web, i.e. 
+class > C50/60.
+of the support.
+3.1.2
+f^{cd}
+f^{ck}
+1,25 for 0,25
+be taken as:
+ = (0,84 – 
+f^{cd}
+/_{cp}
+See also 
+Ö
+f^{cd}
+/_{cp}
+2,5(1 – 
+where:
+ducts.
+Ö
+É
+f^{cd}
+ = 
+(1 + 
+/_{cp}
+Ö
+µ^{cw}
+Ö^{cp}
+É^{1}
+É^{1}
+É^{1}
+(
+Expression (6.3N) or takes the values 
+Expressions (6.11.aN), (6.11.bN) and 
+Eurocode recommendation
+given in Expressions (6.10.aN) 
+ takes the values given in 
+ as described by 
+and (6.10.bN)
+(6.11.cN)
+É
+ = 
+µ^{cw}
+É^{1}
+Nationally Determined Parameter
+µ^{cw}
+ and 
+É^{1}
+Table NA.1 — 
+Values of 
+Subclause
+ (3)
+6.2.3
+7
+© BSI 8 December 2005
+
+===== PDF p12 (printed p8) =====
+NA to BS EN 1992-1-1:2004
+ = 1,5 unless the perimeter at which reinforcement is no  from the face of the loaded 
+area/column. In this case the reinforcement should be 
+Use the recommended values unless other values are 
+ from the face of the 
+To be determined by consulting specialist literature
+ (2)P for a requirement for concrete 
+)
+continued
+agreed with appropriate authorities
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+d
+ and 1,5
+d
+Use the recommended values
+Use the recommended values
+longer required is less than 3
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+d
+placed in the zone 0,3
+class > C50/60
+3.1.2
+See also 
+column.
+k
+ 1,25 for tension flanges
+Values of parameters for S-N curves 
+Values of parameters for S-N curves 
+ 2,0 for compression 
+Eurocode recommendation
+for prestressing steels given in 
+ = 1,15 for an internal column
+for reinforcing steels given in 
+ = 1,5 for a corner column
+ = 1,4 for an edge column
+f_{3/2}^{1/2}^{ck}
+f^{cd}
+/250
+É
+k
+k
+¾^{c}
+k
+ = 0,5
+ = 70 MPa
+ = 35 MPa
+ = 0,18/
+ = 0,035
+Table 6.3N
+Table 6.4N
+Ú^{f}
+Ú^{f}
+ = 1,0
+ cot
+ cot
+ = 0,85
+ = 0,75
+f^{ck}
+’ = 1 – 
+ = 0,1
+ = 1,0
+ = 3,0
+flanges
+ = 1,5
+k
+k
+1,0 
+1,0 
+0,4
+C^{Rd,c}
+V^{Rd,max}
+k^{1}
+k
+k^{1}
+k^{2}
+k^{3}
+k^{4}
+5
+k^{1}
+k^{2}
+¶
+¶
+¶
+¾^{F,fat}
+É
+v^{min}
+ and parameters 
+Nationally Determined Parameter
+ for 
+punching resistance adjacent 
+ of the outer perimeter of punching shear 
+k^{1}
+ and 
+reinforcement from the 
+The value of maximum 
+Ú^{f}
+Range of values of cot
+k^{2}
+ and 
+v^{min}
+k^{3}
+kd
+, _{Rd,c}punching shear
+, 
+for S-N curves^{F,fat}
+The distance ^{out}
+k^{2}
+U
+, 
+V^{Rd,max}
+C
+2
+k^{1}
+¶
+¾
+perimeter 
+to column 
+Table NA.1 — 
+’É
+k
+k^{1}
+k^{4}
+k
+Values of 
+Values of 
+Values of 
+Values of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Subclause
+ (4)
+ (6)
+ (6)
+ (1)
+ (3)
+ (4)
+ (2)
+ (4)
+ (6)
+ (1)
+ (5)
+ (1)
+6.2.4
+6.2.4
+6.4.3
+6.4.4
+6.4.5
+6.4.5
+6.5.2
+6.5.4
+6.5.4
+6.8.4
+6.8.4
+6.8.6
+8© BSI 8 December 2005
+
+===== PDF p13 (printed p9) =====
+NA to BS EN 1992-1-1:2004
+)
+continued
+Use in Table NA.6a) and Table NA.6b)
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use Table NA.4
+Use Table NA.5
+ > 40 mm
+1,0
+Ì^{large}
+d
+b^{t}
+ 0,001 3
+ (2)
+Eurocode recommendation
+7.3.2
+U
+ in accordance with 
+d
+b^{t}
+)_{yk}
+F^{wd}
+f
+/_{ctm}
+k
+ > 32 mm
+ cycles
+A^{c}
+f
+ = 0,26(
+ = 0,04
+Ö^{td}
+Table 7.1N
+Table 7.4N
+Table 8.1N
+ = 1 mm
+ = 5 mm
+ = 0,425
+Ì_{td}^{t}
+ = 0,85
+ = 0,75
+ = 0,8
+ = 1,0
+ = 3,4
+l
+ = 10^{6}
+ = 
+0,45
+0,9
+0,6
+N
+A^{s,min}
+A^{s,max}
+F^{btd}
+Ì^{large}
+k^{1}
+k^{3}
+k^{4}
+k^{5}
+k^{3}
+k^{4}
+k^{1}
+k^{2}
+f^{ct,eff}
+Anchorage capacity of a welded 
+diameter bars: limiting bar size
+Nationally Determined Parameter
+k^{3}
+Expression (7.11): values for 
+Maximum crack spacing in 
+k^{1}
+Values of basic span/depth 
+ and 
+Additional rules for large 
+N
+Limitations of crack 
+reinforcement areas
+reinforcement areas
+Minimum mandrel 
+Fatigue: values for 
+Beams: maximum 
+Beams: minimum 
+k^{2}
+ and 
+k^{5}
+, 
+k^{4}
+, 
+k^{1}
+Ì^{m,min}
+Table NA.1 — 
+Ö^{ct,p}
+k^{3}
+k^{1}
+k^{2}
+k^{3}
+Values of 
+diameter 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+w^{max}
+width 
+ratios
+k^{4}
+and 
+bar
+Subclause
+ (1)
+ (3)
+ (3)
+ (1)
+ (5)
+ (4)
+ (3)
+ (2)
+9.2.1.1
+9.2.1.1
+ (2)
+ (3)
+ (5)
+ (2)
+ (2)
+ (2)
+ (1)
+6.8.6
+6.8.7
+7.3.1
+7.3.2
+7.3.4
+7.4.2
+7.2
+7.2
+7.2
+8.2
+8.3
+8.6
+8.8
+9
+© BSI 8 December 2005
+
+===== PDF p14 (printed p10) =====
+NA to BS EN 1992-1-1:2004
+slabs where reference may be made to specialist literature 
+Use the recommended values except for post-tensioned 
+such as The Concrete Society’s design handbook [2].
+)
+continued
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+ = 12 mm
+ = 0,25
+Ì^{min}
+¶^{1}
+Except in areas with concentrated loads or maximum moment where:
+Eurocode recommendation
+, 
+For secondary reinforcement: 
+For secondary reinforcement: 
+A^{c}
+For principal reinforcement: 
+For principal reinforcement: 
+ or 0,002
+ 600 mm
+)
+µ
+)
+µ
+whichever is greater^{yd}
+(1 + cot
+(1 + cot
+f^{yk}
+)/_{ck}
+f
+/_{Ed}
+k
+ 450 mm
+f
+Æ
+N
+ 400 mm
+ 250 mm
+ 400 mm
+d
+ = (0,08
+d
+ = 8 mm
+ = 0,10
+d
+ = 0,75
+ = 0,75
+ = 0,6
+ = 0,15
+ = 0,25
+ = 0,5
+k
+k
+k
+k
+h
+3,5
+h
+h
+h
+A^{s,min}
+Ì^{min}
+3
+2
+3
+¶^{1}
+¶^{2}
+¶^{3}
+Ô^{w,min}
+s^{l,max}
+s^{b,max}
+s^{t,max}
+Maximum longitudinal spacing 
+Maximum longitudinal spacing 
+Beams: minimum ratio of span bending moment to be assumed 
+support: area of steel provided 
+Nationally Determined Parameter
+Minimum area of longitudinal 
+Minimum shear reinforcement
+over supports with little or no 
+Maximum transverse spacing 
+longitudinal reinforcement in 
+reinforcement in the form of 
+at supports in monolithic 
+reinforcement in columns
+reinforcement at an end 
+Minimum ratio of shear 
+Minimum diameter of 
+Anchorage of bottom 
+of shear assemblies
+end fixity in design
+of bent-up bars
+construction
+Table NA.1 — 
+s^{max,slabs}
+Value of 
+columns
+of links
+links
+Subclause
+ (1)
+ (1)
+ (3)
+ (4)
+ (5)
+ (6)
+ (7)
+ (8)
+ (1)
+ (2)
+9.2.1.2
+9.2.1.4
+9.3.1.1
+9.2.2
+9.2.2
+9.2.2
+9.2.2
+9.2.2
+9.5.2
+9.5.2
+10© BSI 8 December 2005
+
+===== PDF p15 (printed p11) =====
+NA to BS EN 1992-1-1:2004
+important early age thermal and shrinkage effects should 
+consider the practical upper limit taking into account the ability to place the concrete around the rebar. This issue 
+The recommended values apply. The designer should 
+Use the recommended values. Where crack control is 
+)
+continued
+To be determined for each individual project
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+is considered further in PD 6687.
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+be considered explicitly.
+0,2 % in each face
+integrity of the concrete is not affected at the ULS. This limit may be doubled 
+, whichever is 
+can be shown that the integrity of the 
+a) 20 times the minimum diameter of 
+b) the lesser dimension of the column;
+and that the full strength is achieved 
+concrete will not be affected and that 
+ outside lap locations 
+ outside laps unless it 
+/m in each face and in each 
+the full strength is achieved at the 
+ should take the least of the 
+ = 0,1 % but not less than 
+unless it can be shown that the 
+Eurocode recommendation
+A^{c}
+following three values:
+ = 25 % or 0,001
+ at laps
+the longitudinal bars;
+A^{c}
+A^{c}
+ = 0,002
+A^{c}
+A^{c}
+ = 0,04
+ = 10 kN/m
+ = 0,04
+ = 0,08
+c) 400 mm.
+direction^{2}
+150 mm
+at laps.^{s,vmax}
+greater^{s,hmin}
+8 mm
+8 mm
+8 mm
+ULS.^{s,max}
+A
+A^{s,max}
+A^{s,vmin}
+A
+A
+A^{s,dbmin}
+q^{1}
+s^{cl,tmax}
+Maximum area of longitudinal 
+Nationally Determined Parameter
+Minimum and maximum area 
+Minimum area of distribution 
+ for columns and 
+Minimum downward load for 
+reinforcement in deep beams
+Minimum area of horizontal 
+transverse reinforcement in 
+of vertical reinforcement in 
+ for tie beams
+ for pile caps
+reinforcement in columns
+reinforcement in walls
+Maximum spacing of 
+wall footings^{min}
+Table NA.1 — 
+Ì^{min}
+Ì
+Ì^{min}
+s^{cl,tmax}
+tie beams
+columns 
+Value of 
+Value of 
+Value of 
+walls
+Subclause
+ (1)
+ (3)
+ (3)
+ (1)
+ (1)
+ (3)
+ (1)
+ (2)
+9.8.2.1
+ (1)
+9.5.2
+9.5.3
+9.6.2
+9.6.3
+9.8.1
+9.8.3
+9.8.3
+9.7
+11
+© BSI 8 December 2005
+
+===== PDF p16 (printed p12) =====
+NA to BS EN 1992-1-1:2004
+) is the sum of the average permanent and variable 
+) is the sum of the average permanent and variable 
+two adjacent floor spans in the direction of the tie under 
+two adjacent floor spans in the direction of the tie under 
+centres of the columns, frames or walls supporting any 
+centres of the columns, frames or walls supporting any 
+ is the greater of the distances (in m) between the 
+ is the greater of the distances (in m) between the 
+ is the number of storeys
+)
+continued
+._{r}
+l
+Maximum spacing of transverse ties = 1,5
+._{r}
+ kN/m
+l
+Maximum spacing of internal ties = 1,5
+ kN/m
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+F^{t}
+UK decision
+U
+F^{t}
+) 
+U
+Use the recommended values
+Use the recommended values
+F^{t}
+/5)(
+F^{t}
+/5)
+n^{0}
+l^{r}
+)/7,5](
+);
+);
+) where 
+l^{r}
+)(
+ 60.
+ 60.
+floor loads (in kN/m^{2}
+floor loads (in kN/m^{2}
+q^{k}
+consideration; and
+consideration; and
+ + 
+k
+k
+g^{k}
+) 
+) 
+ + 
+g^{k}
+ = (1/7,5)(
+n^{0}
+n^{0}
+n^{0}
+ = (20 + 4
+ = (20 + 4
+ = (20 + 4
+q^{k}
+ = 60 kN
+ = [(_{tie,int}
+q^{k}
+g^{k}
+where
+where
+ + 
+ + 
+q^{k}
+g^{k}
+F
+F^{t}
+F^{tie}
+F^{t}
+q^{1}
+q^{2}
+(
+l^{r}
+(
+l^{r}
+Eurocode recommendation
+ from Table 9.6N
+ = 20 kN/m
+ = 10 kN/m
+ = 20 kN/m
+ = 600 mm
+ = 8 mm
+ = 5 MPa
+ = 70 kN
+ = 70 kN
+A^{s,bpmin}
+F^{tie,int}
+Ì^{min}
+h^{1}
+q^{2}
+q^{1}
+q^{2}
+q^{3}
+q^{4}
+ and 
+Minimum tensile force that an 
+Nationally Determined Parameter
+Internal ties on floors without 
+q^{1}
+q^{4}
+internal tie is capable of 
+peripheral tie: values of 
+ and 
+Force to be resisted by 
+A^{s,bpmin}
+Ì^{min}
+q^{3}
+ and 
+screed: values of 
+ and 
+h^{1}
+q^{2}
+Table NA.1 — 
+Values of 
+Values of 
+resisting
+q^{2}
+ (2)
+ (3)
+ (4)
+Subclause
+ (1)
+ (3)
+9.10.2.2
+9.10.2.3
+9.10.2.3
+9.8.4
+9.8.5
+12© BSI 8 December 2005
+
+===== PDF p17 (printed p13) =====
+NA to BS EN 1992-1-1:2004
+ in kN per metre run of 
+PD 6687 gives additional requirements related to the UK 
+Tying of external walls is only required if the peripheral 
+ and 3 % of 
+the total design ultimate vertical load carried by the 
+)
+continued
+F^{t}
+/2,5
+l^{s}
+k_{tie,fac}
+(
+ is the floor to ceiling height in m.
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+tie is not located within the wall.
+ = the greater of 2^{F}^{t}
+F in kN per column.
+Use the recommended values
+column or wall at that level. 
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+Use the recommended value
+building regulations.
+1/2
+lck
+f
+3/2
+¾^{c}
+k
+ = 0,15/
+ = 0,03
+ = 0,6
+ = 0,6
+F^{tie,col}_{tie,col}
+ = 0,15
+ = 
+F
+wall. ^{tie,fac}
+l,min
+C^{lRd,c}
+F
+µ^{cc,pl}
+µ^{ct,pl}
+k^{1}
+v
+l^{s}
+ = 1,0 for lightweight aggregate (both 
+ = 20 kN per metre of the façade
+concrete with sand as fine aggregate
+fine and coarse aggregate) concrete
+ = 1,1 for lightweight aggregate 
+Eurocode recommendation
+/250]
+1/2
+lck
+f
+ = 150 kN
+3/2
+f^{lck}
+[1 – 
+¾^{c}
+k
+ = 0,15/
+ = 1,05
+ = 1,45
+ = 0,30
+ = 0,8
+ = 0,8
+ = 0,15
+½^{1}
+ = 0,5
+l,min
+0,85
+0,85
+0,08
+1,35
+1,5
+1,1
+1,4
+C^{lRd,c}
+F^{tie,fac}
+F^{tie,col}
+µ^{cc,pl}
+µ^{ct,pl}
+k
+k
+k^{1}
+¾^{s,red2}
+¾^{c,red2}
+É^{1}
+v
+columns and/or walls provided 
+Nationally Determined Parameter
+ (plain 
+at each floor level: values of 
+k^{1}
+horizontal ties to external 
+ and 
+ (lightweight 
+ (lightweight 
+Force to be resisted by 
+µ^{ct,pl}
+¾^{c,red2}
+aggregate concrete)
+aggregate concrete)
+ and 
+ and 
+v^{l,min}
+, _{lRd,c}
+F^{tie,col}
+C
+µ^{cc,pl}
+ and 
+Table NA.1 — 
+µ^{lcc}
+µ^{lct}
+k
+k^{2}
+k
+¾^{s,red1}
+¾^{c,red1}
+¾^{s,red2}
+¾^{c,red3}
+É^{1}
+Values of 
+Values of 
+concrete)
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+Value of 
+F^{tie,fac}
+ (2)
+ (1)
+Subclause
+ (1)P
+ (2)P
+ (1)
+ (1)
+ (1)
+ (1)
+ (2)
+ (1)
+ (2)
+ (1)
+ (2)
+9.10.2.4
+11.6.4.1
+11.3.5
+11.3.5
+11.3.7
+11.6.1
+11.6.2
+12.3.1
+12.6.3
+A.2.1
+A.2.1
+A.2.2
+A.2.2
+13
+© BSI 8 December 2005
+
+===== PDF p18 (printed p14) =====
+NA to BS EN 1992-1-1:2004
+Does not apply in the UK — see PD 6687 for an alternative 
+Does not apply in the UK — see PD 6687 for an alternative 
+Does not apply in the UK — see PD 6687 for an alternative 
+Does not apply in the UK — see PD 6687 for an alternative 
+ (5)
+4.4.1.2
+Does not apply in the UK — see the guidance in 
+)
+continued
+(
+UK decisions for Nationally Determined Parameters described in BS EN 1992-1-1:2004
+UK decision
+Use the recommended values
+Use the recommended values
+Use the recommended values
+Annex J
+Annex J
+Annex J
+Annex J
+, 
+ in accordance with Table C.3N^{yk}
+f
+Minimum and maximum values for 
+Eurocode recommendation
+ = 10 MPa 
+ = 0
+ 1
+ a
+k
+Table C.2N
+Table E.1N
+¼^{uk}
+ = 1,3
+Ú
+ and 
+ tan
+ a
+ = 0,85
+ = 0,6
+A^{ct,ext}
+k
+k
+f^{yk}
+0,01
+0,25
+For 
+For 
+0,4 
+¼^{uk}
+0,5
+, 
+k
+½
+¶
+¾^{c,red4}
+Values for fatigue stress range, 
+Nationally Determined Parameter
+Values of indicative strength 
+minimum relative rib area 
+¼^{uk}
+, 
+k
+¾^{c,red4}
+, _{yk}
+ and 
+Ú
+f
+, 
+Value of tan
+a
+A^{s,surfmin}
+Table NA.1 — 
+k^{1}
+k^{2}
+½
+Values of 
+Value of 
+Value of 
+Value of 
+Value of 
+classes
+¶
+and 
+Subclause
+ (1)
+ (2)
+ (1)
+ (3)
+ (2)
+ (2)
+ (2)
+ (3)
+A.2.3
+J.2.2
+C.1
+C.1
+E.1
+J.1
+J.3
+J.3
+14© BSI 8 December 2005
+
+===== PDF p19 (printed p15) =====
+NA to BS EN 1992-1-1:2004
+NOTE 2  Reference should be made to BS 8500-1:2002, Annex A for selecting the quality of concrete subjected to freeze/thaw conditions and concrete in aggressive ground conditions.
+The recommended designed concrete is taken from BS 8500-1:2002 and described in this table in terms of strength class, maximum w/c ratio, minimum cement or combination 
+ to reinforcement (including prestressing steel) in mm and associated 
+360
+C35/45, 
+C28/35, ^{340}
+C25/30, ^{40}
+c^{dev}
+0,50, 3
+%
+0,45, 
+0,50, 
+Table NA.2 — Recommendations for normal-weight concrete quality for exposure classes XC, XD and XS and cover to 
+50 + 
+\
+\
+\
+\
+380
+C40/50, 
+C32/40, ^{360}
+C28/35, ^{360}
+c^{dev}
+recommended designed concrete and equivalent designated concrete^{d}
+%
+0,40, 
+0,45, 
+0,45, 
+45 + 
+\
+\
+\
+\
+. The equivalent recommended designated concrete is taken from BS 8500-1:2002 and indicated in this table by the designation RC.
+reinforcement for a 50 year intended working life and 20 mm maximum aggregate size
+320
+380
+C28/35, 
+C25/30, ^{\}^{\}^{320}
+C20/25, ^{\}^{\}^{320}
+C45/55, 
+C35/45, ^{380}
+C32/40, ^{380}
+c^{dev}
+%
+0,55, 
+0,55, 
+0,55, 
+0,35, 
+0,40, _{IIB-V, IIIA}_{—}_{—}_{—}_{—}_{—}
+0,40, _{IIIB, IVB}_{—}_{—}_{—}_{—}_{—}
+40 + 
+\
+\
+\
+0,65, 260 
+340
+C25/30, 
+C28/35, ^{\}^{\}^{\}^{300}
+C32/40, 
+C28/35, ^{340}
+C25/30, ^{340}
+or RC30
+c^{dev}
+%
+0,60, 
+0,50, 
+0,50, 
+0,50, 
+35 + 
+—
+\
+\
+0,60, 280 
+380
+C28/35, 
+C32/40, ^{320}
+C40/50, 
+C35/45, ^{380}
+C32/40, ^{380}
+or RC35
+c^{dev}
+%
+0,55, 
+0,40, 
+0,40, _{IIB-V, IIIA}_{—}_{—}_{—}
+0,40, _{IIIB, IVB}_{—}_{—}_{—}
+30 + 
+—
+\
+\
+0,65, 260 or 
+0,55, 300 
+C40/50,  ^{360}
+C32/40, 
+or RC40
+C25/30, 
+c^{dev}
+%
+0,45, _{XD1}_{Moderate }_{All}_{—}_{—}_{humidity}
+RC30
+25 + 
+)^{c}_{dev}
+—
+—
+\
+c
+%
+ + _{min}
+340 
+or RC50
+C40/50, 
+c^{dev}
+%
+c
+0,45,  
+20 + 
+Nominal cover (
+—
+—
+—
+\
+C20/25, 0,7,
+ indicates that the concrete given in the cell to the left applies.
+c^{dev}
+or 
+%
+Cement/combination types are defined in BS 8500-2:2002, Table 1._{b}
+RC25_240 
+15 + 
+ (1) and (3).
+—
+—
+—
+—
+combination 
+All except IVB
+I, IIA, IIB-S, 
+I, IIA, IIB-S, 
+Cement/ 
+4.4.1.3
+types^{b}
+Exposure conditions conform to BS EN 206-1:2000._{a}
+SRPC
+SRPC
+dev, see BS EN 1992-1-1:2003, 
+All
+All
+Cyclic wet and 
+Cyclic wet and 
+permanently 
+Wet, rarely 
+Wet, rarely 
+Moderate 
+humidity
+Dry or 
+Exposure conditions^{a}
+wet
+dry
+dry
+dry
+dry
+XD2
+XD3
+XC1
+XC2
+XC3
+XC4
+c
+content in kg/m_{d}^{3}
+%
+For values of _{c}
+Carbonation 
+\
+corrosion excluding chlorides 
+corrosion
+Chloride seawater
+induced 
+induced 
+NOTE 1  
+from 
+15
+© BSI 8 December 2005
+
+===== PDF p20 (printed p16) =====
+NA to BS EN 1992-1-1:2004
+Recommendations for normal-weight concrete quality for exposure classes XC, XD and XS and cover to reinforcement 
+NOTE 2  Reference should be made to BS 8500-1:2002, Annex A for selecting the quality of concrete subjected to freeze/thaw conditions and concrete in aggressive ground conditions.
+The recommended designed concrete is taken from BS 8500-1:2002 and described in this table in terms of strength class, maximum w/c ratio, minimum cement or combination 
+ to reinforcement (including prestressing steel) in mm and associated 
+380
+C40/50, 
+C28/35, ^{340}
+C25/30, ^{340}
+c^{dev}
+%
+0,40, 
+0,50, 
+0,50, 
+50 + 
+\
+380
+C45/55, 
+C32/40, ^{360}
+C28/35, ^{360}
+c^{dev}
+recommended designed concrete and equivalent designated concrete^{d}
+%
+0,35, 
+0,45, 
+0,45, 
+45 + 
+\
+. The equivalent recommended designated concrete is taken from BS 8500-1:2002 and indicated in this table by the designation RC.
+)
+320
+C35/45, ^{\}^{\}^{340}
+C32/40, ^{\}^{\}^{340}
+C25/30, ^{\}^{\}^{320}
+C28/35, 
+C25/30, ^{\}^{\}^{320}
+C20/25, ^{\}^{\}^{320}
+C35/45, ^{380}
+C32/40, ^{380}
+continued
+c^{dev}
+%
+0,50, 
+0,50, 
+0,55, 
+0,55, 
+0,55, 
+0,55, 
+0,40, _{IIB-V, IIIA}_{—}_{—}_{—}_{—}_{—}
+0,40, _{IIIB, IVB}_{—}_{—}_{—}_{—}_{—}
+40 + 
+—
+(
+for a 50 year intended working life and 20 mm maximum aggregate size
+340
+C40/50, ^{360}
+C35/45, ^{360}
+C28/35, ^{340}
+C32/40, 
+C28/35, ^{340}
+C25/30, ^{340}
+c^{dev}
+%
+0,45, 
+0,45, 
+0,50, 
+0,50, 
+0,50, 
+0,50, 
+35 + 
+—
+380
+C50/60, ^{380}
+C45/55, ^{380}
+C35/45, ^{380}
+C40/50, 
+C35/45, ^{380}
+C32/40, ^{380}
+c^{dev}
+%
+0,35, _{I, IIA, IIB-S, }_{—}_{—}_{—}_{SRPC}
+0,35, _{IIB-V, IIIA}_{—}_{—}_{—}
+0,40, _{IIIB, IVB}_{—}_{—}_{—}
+0,40, 
+0,40, _{IIB-V, IIIA}_{—}_{—}_{—}
+0,40, _{IIIB, IVB}_{—}_{—}_{—}
+30 + 
+—
+c^{dev}
+%
+25 + 
+)^{c}_{dev}
+—
+—
+c
+%
+ + _{min}
+c^{dev}
+%
+c
+20 + 
+Nominal cover (
+—
+—
+ indicates that the concrete given in the cell to the left applies.
+c^{dev}
+%
+Cement/combination types are defined in BS 8500-2:2002, Table 1.
+15 + 
+ (1) and (3).
+—
+—
+combination 
+I, IIA, IIB-S, 
+I, IIA, IIB-S, 
+Cement/ 
+4.4.1.3
+types^{b}
+Exposure conditions conform to BS EN 206-1:2000.
+SRPC
+SRPC
+dev, see BS EN 1992-1-1:2003, 
+Airborne salts 
+Tidal, splash 
+but no direct 
+Wet, rarely 
+and spray 
+contact
+Exposure conditions^{a}
+zones
+dry
+XS1
+XS2
+XS3
+c
+content in kg/m_{d}^{3}
+%
+Table NA.2 — 
+For values of _{a}_{b}_{c}
+Seawater 
+\
+corrosion
+induced 
+NOTE 1  
+16© BSI 8 December 2005
+
+===== PDF p21 (printed p17) =====
+NA to BS EN 1992-1-1:2004
+The recommended designed concrete is taken from BS 8500-1:2002 and described in this table in terms of strength class, maximum w/c ratio, minimum cement or combination 
+ to reinforcement (including prestressing steel) in mm and associated 
+Table NA.3 — Recommendations for normal-weight concrete quality for exposure class XC and cover to reinforcement for 
+c^{dev}
+%
+50 + 
+\
+\
+\
+0,60, 280 or 
+NOTE 2  Reference should be made to BS 8500-1:2002 for selection of concrete with a one hundred year intended working life and in XD and XS exposure classes.
+C28/35, 
+c^{dev}
+recommended designed concrete and equivalent designated concrete^{d}
+%
+RC35
+45 + 
+\
+\
+. The equivalent recommended designated concrete is taken from BS 8500-1:2002 and indicated in this table by the designation RC.
+0,55, 300 or 
+C32/40, 
+c^{dev}
+%
+RC40
+40 + 
+\
+\
+a 100 year intended working life and 20 mm maximum aggregate size
+0,50, 320 or 
+C35/45, 
+c^{dev}
+%
+RC45
+35 + 
+\
+\
+0,45, 340 or 
+C40/50, 
+c^{dev}
+%
+RC50
+30 + 
+\
+\
+0,65, 260 or 
+C25/30, 
+c^{dev}
+%
+RC30
+25 + 
+)^{c}_{dev}
+—
+\
+c
+%
+ + _{min}
+c^{dev}
+%
+c
+20 + 
+Nominal cover (
+—
+—
+\
+C20/25, 0,7, 
+ indicates that the concrete given in the cell to the left applies.
+c^{dev}
+240 or 
+%
+Cement/combination types are defined in BS 8500-2:2002, Table 1._{b}
+RC25
+15 + 
+ (1) and (3).
+—
+—
+combination 
+Cement/ 
+All except 
+4.4.1.3
+types^{b}
+Exposure conditions conform to BS EN 206-1:2000._{a}
+IVB
+, see BS EN 1992-1-1:2003, 
+All
+All
+Cyclic wet and 
+permanently 
+Wet, rarely 
+Moderate 
+humidity
+Dry or 
+Exposure conditions^{a}
+wet
+dry
+dry
+XC1
+XC2
+XC3
+XC4
+c^{dev}
+content in kg/m_{d}^{3}
+%
+For values of _{c}
+Carbonation 
+\
+corrosion
+induced 
+NOTE 1  
+17
+© BSI 8 December 2005
+
+===== PDF p22 (printed p18) =====
+NA to BS EN 1992-1-1:2004
+Table NA.4 — Recommended values of w_{max}
+ExposureReinforced members and prestressed 
+Prestressed members with bonded tendons 
+members without bonded tendons 
+(frequent load combination)
+(quasi-permanent load combination)
+mm
+mm
+X0, XC10,3^{a}0,2
+XC2, XC3, XC40,30,2^{b}
+XD1, XD2, XD3, XS1, 
+0,2 and decompression^{c}
+XS2, XS3
+For X0, XC1 exposure classes, crack width has no influence on durability and this limit is set to produce acceptable appearance. ^{a}
+In the absence of specific requirements for appearance this limit may be relaxed.
+For these exposure classes, in addition, decompression should be checked under the quasi-permanent combination of loads.^{b}
+w^{c}_max = 0,2 mm applies to parts of the member that do not have to be checked for decompression.
+In the absence of specific requirements (e.g. water-tightness), it may be assumed that limiting the 
+calculated crack widths to the values of w_{max} given in Table NA.4, under the quasi-permanent combination 
+of loads, will generally be satisfactory for reinforced concrete members in buildings with respect to 
+appearance and durability.
+The durability of prestressed members may be more critically affected by cracking. In the absence of more 
+detailed requirements, it may be assumed that limiting the calculated crack widths to the values of w_{max}
+given in BS EN 1992-1-1:2004, Table 7.1N, under the frequent combination of loads, will generally be 
+satisfactory for prestressed concrete members. The decompression limit requires that all parts of the 
+bonded tendons or duct lie at least 25 mm within concrete in compression.
+Table NA.5 — Basic ratios of span/effective depth for reinforced concrete members without 
+axial compression
+Concrete lightly stressed
+Structural systemKConcrete highly stressed
+Ô = 1,5 %
+Simply supported beam, one- or two-way ^{Ô}^{ = 0,5 %}
+1,01420
+spanning simply supported slab
+End span of continuous beam or one-way 
+1,31826
+continuous slab or two-way spanning slab 
+continuous over one long side
+Interior span of beam or one-way or two-way 
+1,52030
+spanning slab
+Slab supported on columns without beams 
+1,21724
+(flat slab) (based on longer span)
+Cantilever0,468
+NOTE 1  The values given have been chosen to be generally conservative and calculation may frequently show that thinner members 
+are possible.
+NOTE 2  For two-way spanning slabs, the check should be carried out on the basis of the shorter span. For flat slabs the longer span 
+should be taken.
+NOTE 3  The limits given for flat slabs correspond to a less severe limitation than a mid-span deflection of span/250 relative to the 
+columns. Experience has shown this to be satisfactory.
+NOTE 4  The values of k in the table may not be appropriate when the form-work is struck at an early age or when the construction 
+loads exceed the design load. In these cases, the deflections may need to be calculated using advice in specialist literature, e.g. the 
+Concrete Society’s report on deflections in concrete slabs and beams [3] and an article for the Magazine of Concrete Research 
+entitled Are existing span to depth rules conservative for flat slabs? [4].
+NOTE 5  The ratio of area of reinforcement provided to that required should be limited to 1,5 when the span/depth ratio is adjusted. 
+This limit also applies to any adjustments to span/depth ratio obtained from Expressions (7.16a) or (7.16b) from which this table has 
+been derived for concrete class C30/37.
+18© BSI 8 December 2005
+
+===== PDF p23 (printed p19) =====
+NA to BS EN 1992-1-1:2004
+Table NA.6a) — Minimum mandrel diameter to avoid damage to reinforcement for bars 
+and wire
+Bar diameter, Ì
+Minimum mandrel diameter, Ì_m,min for bends, hooks and loops 
+(see BS EN 1992-1-1:2004, Figure 8.1)
+mm
+k164Ì^{mm}
+>167Ì
+NOTE   Scheduling, dimensioning, bending and cutting of reinforcement should generally be in accordance with BS 8666.
+Table NA.6b) — Minimum mandrel diameter to avoid damage to reinforcement for welded 
+reinforcement and fabrics bent after welding
+Minimum mandrel diameter, Ì_m,min
+Location of transverse bar defined as a multiple of the bar diameter bar 
+diameter, Ì
+mm
+Transverse bar inside or outside a bend or centre of a transverse bar ^{mm}
+20Ì
+k4Ì from a bend
+Centre of transverse bars >4Ì from a bend4Ì for Ìk 16
+7Ì for Ìk 20
+NOTE Scheduling, dimensioning, bending and cutting of reinforcement should generally be in accordance with BS 8666.
+NA.3 Decisions on the status of informative annexes
+BS EN 1992-1-1:2004 informative Annexes A, B, D, F, G, H and I may be used in the UK.
+BS EN 1992-1-1:2004 informative Annexes E and J are not applicable in the UK. PD 6687 provides an 
+alternative informative Annex J that is acceptable for use in the UK.
+NA.4 References to non-contradictory complementary information
+NA.4.1 General references
+The following is a list of references that contain non-contradictory complementary information for use with 
+BS EN 1992-1-1.
+— PD 6687:2005, Background paper to the UK National Annexes to BS EN 1992-1-1 and BS EN 1992-1-2.
+— Guidance on the use of stainless steel reinforcement, Technical Report 51, Concrete Society, 1998 [1].
+— Post-tensioned concrete floors — Design handbook, Technical Report 43, The Concrete 
+Society, 2005 [2].
+— Deflections in concrete slabs and beams, Technical Report No. 58, Concrete Society, 2005 [3].
+— VOLLUM, R.L. and T.R. HOSSAIN, Are existing span to depth rules conservative for flat slabs?, 
+Magazine of Concrete Research, vol. 54, issue 6, 2002 [4].
+— Standard method of detailing structural concrete — A manual for best practice, The Institution of 
+Structural Engineers/Concrete Society, [5].
+NA.4.2 References for conforming to UK Building Regulations 2000
+The Building Regulations 2000 [6] requires that a building shall be constructed so that in the event of an 
+accident the building will not suffer collapse to an extent disproportionate to the cause. Approved 
+Document A to the Building Regulations 2000 [7] cites the details and design approaches in BS 8110 as 
+being one acceptable method of meeting this requirement. BS 8110 will be superseded by BS EN 1992-1-1, 
+however, not all the requirements of BS 8110 feature in BS EN 1992–1–1. Therefore, those requirements 
+of BS 8110 that are not covered by BS EN 1992-1-1 have been incorporated into PD 6687 as 
+non-contradictory complimentary information.
+19
+© BSI 8 December 2005
+
+===== PDF p24 (printed p20) =====
+NA to BS EN 1992-1-1:2004
+Bibliography
+Standards publications
+BS 8110 (all parts), Structural use of concrete.
+BS 8550-1:2002, Concrete — Complementary British Standard to BS EN 206-1 — Part 1: Method of 
+specifying and guidance for the specifier.
+BS 8550-2:2002, Concrete — Complementary British Standard to BS EN 206-1 — Part 2: Specification for 
+constituent materials and concrete.
+BS 8666, Scheduling, dimensioning, bending and cutting of steel reinforcement for concrete. Specification.
+BS EN 1990:2002, Eurocode — Basis of structural design.
+BS EN 206-1:2000, Concrete — Part 1: Specification, performance, production and conformity.
+PD 6687:2005, Background paper to the UK National Annexes to BS EN 1992–1–1 and BS EN 1992-1-2.
+Other publications
+[1] CONCRETE SOCIETY. Guidance on the use of stainless steel reinforcement, Technical Report 51, 
+Camberley: Concrete Society, 1998.
+[2] CONCRETE SOCIETY. Post-tensioned concrete floors — Design handbook, Technical Report 43, 
+Camberley: Concrete Society, 2005.
+[3] CONCRETE SOCIETY. Deflections in concrete slabs and beams, Technical Report No. 58, Camberley: 
+Concrete Society, 2005.
+[4] VOLLUM, R.L. and T.R. HOSSAIN. Are existing span to depth rules conservative for flat slabs?, 
+Magazine of Concrete Research, vol. 54, issue 6, 2002.
+[5] INSTITUTION OF STRUCTURAL ENGINEERS/CONCRETE SOCIETY. Standard method of 
+detailing structural concrete — A manual for best practice, London: The Institution of Structural 
+Engineers/Concrete Society, 2006.
+[6] UNITED KINGDOM. The Building Regulations 2000. London: The Stationery Office.
+[7] UNITED KINGDOM. The Building Regulations 2000 Approved Document A: Structure. London: The 
+Stationery Office, 2004.
+20© BSI 8 December 2005
+
+===== PDF p25 (printed p21) =====
+blank
+
+===== PDF p26 (printed p22) =====
+NA to BS EN 
+1992-1-1:2004
+BSI — British Standards Institution
+BSI is the independent national body responsible for preparing 
+British Standards. It presents the UK view on standards in Europe and at the 
+international level. It is incorporated by Royal Charter.
+Revisions
+British Standards are updated by amendment or revision. Users of 
+British Standards should make sure that they possess the latest amendments or 
+editions.
+It is the constant aim of BSI to improve the quality of our products and services. 
+We would be grateful if anyone finding an inaccuracy or ambiguity while using 
+this British Standard would inform the Secretary of the technical committee 
+responsible, the identity of which can be found on the inside front cover. 
+Tel: +44 (0)20 8996 9000. Fax: +44 (0)20 8996 7400.
+BSI offers members an individual updating service called PLUS which ensures 
+that subscribers automatically receive the latest editions of standards.
+Buying standards
+Orders for all BSI, international and foreign standards publications should be 
+addressed to Customer Services. Tel: +44 (0)20 8996 9001. 
+Fax: +44 (0)20 8996 7001. Email: orders@bsi-global.com. Standards are also 
+available from the BSI website at http://www.bsi-global.com.
+In response to orders for international standards, it is BSI policy to supply the 
+BSI implementation of those that have been published as British Standards, 
+unless otherwise requested.
+Information on standards
+BSI provides a wide range of information on national, European and 
+international standards through its Library and its Technical Help to Exporters 
+Service. Various BSI electronic information services are also available which give 
+details on all its products and services. Contact the Information Centre. 
+Tel: +44 (0)20 8996 7111. Fax: +44 (0)20 8996 7048. Email: info@bsi-global.com.
+Subscribing members of BSI are kept up to date with standards developments 
+and receive substantial discounts on the purchase price of standards. For details 
+of these and other benefits contact Membership Administration. 
+Tel: +44 (0)20 8996 7002. Fax: +44 (0)20 8996 7001. 
+Email: membership@bsi-global.com.
+Information regarding online access to British Standards via British Standards 
+Online can be found at http://www.bsi-global.com/bsonline.
+Further information about BSI is available on the BSI website at 
+http://www.bsi-global.com.
+Copyright
+Copyright subsists in all BSI publications. BSI also holds the copyright, in the 
+UK, of the publications of the international  standardization bodies. Except as 
+permitted under the Copyright, Designs and Patents Act 1988 no extract may be 
+reproduced, stored in a retrieval system or transmitted in any form or by any 
+means –  electronic, photocopying, recording or otherwise – without prior written 
+permission from BSI.
+This does not preclude the free use, in the course of implementing the standard, 
+of necessary details such as symbols, and size, type or grade designations. If these 
+details are to be used for any other purpose than implementation then the prior 
+written permission of BSI must be obtained.
+BSI
+389 Chiswick High Road
+Details and advice can be obtained from the Copyright & Licensing Manager. 
+Tel: +44 (0)20 8996 7070. Fax: +44 (0)20 8996 7553. 
+London
+Email: copyright@bsi-global.com.
+W4 4AL

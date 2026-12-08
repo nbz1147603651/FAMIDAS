@@ -1,0 +1,108 @@
+﻿
+########## 桩柱式桥台2-静力计算模型.json  (285,276 B)
+modelList = 1 个模型; modelRelations = 0
+  [0] name='桩柱式桥台2' calcMode='静力计算模型'
+  --- bridgeModel ---
+    bridgeModel: object(12) -> beamGJGroup, cableGroups, controlLines, founds, gualanGroup, gualanIsnGroup, mainCables2D, mainCables3D, rigidArmGroup, stiffeningRibTable, userCoordSystems, webRods
+  --- generalInfo ---
+    generalInfo: object(48) -> m_Crit_Disp, m_Crit_F, m_bAdjustCable, m_bAdjustTendon, m_bCheck, m_bCreep, m_bEarthQuakeCalc, m_bFx, m_bFy, m_bFz, m_bGeoNolinear, m_bGeoRigid, m_bInitPos, m_bLiveLoad
+  --- materialDefine ---
+    materialDefine: object(1) -> m_vecMaterialDefine
+  --- calcInfo ---
+    calcInfo: object(1) -> 自定义材料:钢筋
+  --- pierInfo ---
+    pierInfo: object(7) -> m_Temperature, m_bFirstCreep, m_bInvolveDistribution, m_vecArrange, m_vecLoad, m_vecSuperStructHorLoad, m_vecSupport
+  --- operation ---
+    operation: object(14) -> m_Bucking, m_General, m_Vibration, m_data_prevent_oveturns, m_pavent_axisLine, m_prevent_oveturn_method, m_vecConcurrentReaction, m_vecForcedDisplace, m_vecGradientTemperature, m_vecHxLiveLoad, m_vecInfluenceSurface, m_vecLinearLoad, m_vecPointLoad, m_vecZxLiveLoad
+  --- geologyInfo ---
+    geologyInfo: object(2) -> m_vecRock, m_vecSoil
+  --- drillHoleInfo ---
+    drillHoleInfo: object(1) -> m_vecDrillHole
+  --- knockList ---
+    knockList: object(1) -> pointLoads
+  --- reportdata ---
+    reportdata: object(1) -> dataVec
+  --- sectionList: 2 项 ---
+    [0] keys: baseData, mainSectionFactor, mainSectionValue, paramDataTable, regionsTable, strTemMode, strTitle, subSectionDefine, supportPositionTable, torsionResistanceCheck, waveWebInfo
+  --- tendons: 0 项 ---
+  --- steelbars: 1 项 ---
+    [0] keys: m_lengthwaysSteelBarList, m_lengthwaysSteelSideWayBarList, m_name, m_slopeSteelBarList, m_stirrupSteelList
+  --- constructionList: 3 项 ---
+    [0] keys: cable_adjust_iterations, createTendonMatrix, dayCount, hangBasket, m_data_adjust_chain, m_data_boundary_support, m_data_buckling, m_data_component_install_uninstall, m_data_concentrated_load, m_data_elastic_connection, m_data_forced_displacement, m_data_freedom_release, m_data_gradient_temperature, m_data_linear_load, m_data_master_slave_constraint, m_data_prevent_oveturns, m_data_tendon_install_uninstall, m_pavent_axisLine, m_prevent_oveturn_method, name, note, tempAverage, tempDown, tempUp
+  --- stiffeningribs: 0 项 ---
+  --- earthquakeList: 0 项 ---
+  >>> 叶子字段路径: 4401 处 / 去重 631 条
+  >>> 叶子字段按顶层块分布: modelList[]=4399, modelRelations[]=1, name=1
+
+########## 等高通用箱梁1.json  (1,103,374 B)
+modelList = 3 个模型; modelRelations = 2
+  [0] name='等高通用箱梁1' calcMode=''
+  [1] name='左幅_0' calcMode=''
+  [2] name='左幅_1' calcMode=''
+  --- bridgeModel ---
+    bridgeModel: object(12) -> beamGJGroup, cableGroups, controlLines, founds, gualanGroup, gualanIsnGroup, mainCables2D, mainCables3D, rigidArmGroup, stiffeningRibTable, userCoordSystems, webRods
+  --- generalInfo ---
+    generalInfo: object(48) -> m_Crit_Disp, m_Crit_F, m_bAdjustCable, m_bAdjustTendon, m_bCheck, m_bCreep, m_bEarthQuakeCalc, m_bFx, m_bFy, m_bFz, m_bGeoNolinear, m_bGeoRigid, m_bInitPos, m_bLiveLoad
+  --- materialDefine ---
+    materialDefine: object(1) -> m_vecMaterialDefine
+  --- calcInfo ---
+    calcInfo: object(3) -> 仅考虑有效截面内的普通钢筋, 自定义材料:钢束, 自定义材料:钢筋
+  --- pierInfo ---
+    pierInfo: object(7) -> m_Temperature, m_bFirstCreep, m_bInvolveDistribution, m_vecArrange, m_vecLoad, m_vecSuperStructHorLoad, m_vecSupport
+  --- operation ---
+    operation: object(14) -> m_Bucking, m_General, m_Vibration, m_data_prevent_oveturns, m_pavent_axisLine, m_prevent_oveturn_method, m_vecConcurrentReaction, m_vecForcedDisplace, m_vecGradientTemperature, m_vecHxLiveLoad, m_vecInfluenceSurface, m_vecLinearLoad, m_vecPointLoad, m_vecZxLiveLoad
+  --- geologyInfo ---
+    geologyInfo: object(2) -> m_vecRock, m_vecSoil
+  --- drillHoleInfo ---
+    drillHoleInfo: object(1) -> m_vecDrillHole
+  --- knockList ---
+    knockList: object(1) -> pointLoads
+  --- reportdata ---
+    reportdata: object(1) -> dataVec
+  --- sectionList: 1 项 ---
+    [0] keys: baseData, mainSectionFactor, mainSectionValue, paramDataTable, regionsTable, strTemMode, strTitle, subSectionDefine, supportPositionTable, tendonRelLineTable, torsionResistanceCheck, validCalWidthTable, waveWebInfo
+  --- tendons: 1 项 ---
+    [0] keys: m_name, m_pwList, m_tendonList, m_tendonMaterialList, m_verticalTendonList
+  --- steelbars: 1 项 ---
+    [0] keys: m_lengthwaysSteelBarList, m_lengthwaysSteelSideWayBarList, m_name, m_slopeSteelBarList, m_stirrupSteelList
+  --- constructionList: 3 项 ---
+    [0] keys: cable_adjust_iterations, createTendonMatrix, dayCount, hangBasket, m_data_adjust_chain, m_data_boundary_support, m_data_buckling, m_data_component_install_uninstall, m_data_concentrated_load, m_data_elastic_connection, m_data_forced_displacement, m_data_freedom_release, m_data_gradient_temperature, m_data_linear_load, m_data_master_slave_constraint, m_data_prevent_oveturns, m_data_tendon_install_uninstall, m_pavent_axisLine, m_prevent_oveturn_method, name, note, tempAverage, tempDown, tempUp
+  --- stiffeningribs: 0 项 ---
+  --- earthquakeList: 0 项 ---
+  >>> 叶子字段路径: 17036 处 / 去重 642 条
+  >>> 叶子字段按顶层块分布: modelList[]=16989, modelRelations[]=46, name=1
+
+########## 薄壁桥台1-静力计算模型.json  (383,153 B)
+modelList = 1 个模型; modelRelations = 0
+  [0] name='薄壁桥台1' calcMode='静力计算模型'
+  --- bridgeModel ---
+    bridgeModel: object(12) -> beamGJGroup, cableGroups, controlLines, founds, gualanGroup, gualanIsnGroup, mainCables2D, mainCables3D, rigidArmGroup, stiffeningRibTable, userCoordSystems, webRods
+  --- generalInfo ---
+    generalInfo: object(48) -> m_Crit_Disp, m_Crit_F, m_bAdjustCable, m_bAdjustTendon, m_bCheck, m_bCreep, m_bEarthQuakeCalc, m_bFx, m_bFy, m_bFz, m_bGeoNolinear, m_bGeoRigid, m_bInitPos, m_bLiveLoad
+  --- materialDefine ---
+    materialDefine: object(1) -> m_vecMaterialDefine
+  --- calcInfo ---
+    calcInfo: object(1) -> 自定义材料:钢筋
+  --- pierInfo ---
+    pierInfo: object(7) -> m_Temperature, m_bFirstCreep, m_bInvolveDistribution, m_vecArrange, m_vecLoad, m_vecSuperStructHorLoad, m_vecSupport
+  --- operation ---
+    operation: object(14) -> m_Bucking, m_General, m_Vibration, m_data_prevent_oveturns, m_pavent_axisLine, m_prevent_oveturn_method, m_vecConcurrentReaction, m_vecForcedDisplace, m_vecGradientTemperature, m_vecHxLiveLoad, m_vecInfluenceSurface, m_vecLinearLoad, m_vecPointLoad, m_vecZxLiveLoad
+  --- geologyInfo ---
+    geologyInfo: object(2) -> m_vecRock, m_vecSoil
+  --- drillHoleInfo ---
+    drillHoleInfo: object(1) -> m_vecDrillHole
+  --- knockList ---
+    knockList: object(1) -> pointLoads
+  --- reportdata ---
+    reportdata: object(1) -> dataVec
+  --- sectionList: 4 项 ---
+    [0] keys: baseData, mainSectionFactor, mainSectionValue, paramDataTable, regionsTable, strTemMode, strTitle, subSectionDefine, supportPositionTable, torsionResistanceCheck, waveWebInfo
+  --- tendons: 0 项 ---
+  --- steelbars: 2 项 ---
+    [0] keys: m_lengthwaysSteelBarList, m_lengthwaysSteelSideWayBarList, m_name, m_slopeSteelBarList, m_stirrupSteelList
+  --- constructionList: 3 项 ---
+    [0] keys: cable_adjust_iterations, createTendonMatrix, dayCount, hangBasket, m_data_adjust_chain, m_data_boundary_support, m_data_buckling, m_data_component_install_uninstall, m_data_concentrated_load, m_data_elastic_connection, m_data_forced_displacement, m_data_freedom_release, m_data_gradient_temperature, m_data_linear_load, m_data_master_slave_constraint, m_data_prevent_oveturns, m_data_tendon_install_uninstall, m_pavent_axisLine, m_prevent_oveturn_method, name, note, tempAverage, tempDown, tempUp
+  --- stiffeningribs: 0 项 ---
+  --- earthquakeList: 0 项 ---
+  >>> 叶子字段路径: 6260 处 / 去重 618 条
+  >>> 叶子字段按顶层块分布: modelList[]=6258, modelRelations[]=1, name=1

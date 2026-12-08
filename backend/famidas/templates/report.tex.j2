@@ -1,0 +1,183 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs,longtable,array,graphicx,xcolor,hyperref,caption,float,amsmath,enumitem}
+\usepackage{fancyhdr}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black}
+\definecolor{famgreen}{HTML}{146754}
+\definecolor{famlight}{HTML}{E7F0EB}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 方案迈大师 · 结构计算书}
+\fancyhead[R]{\small {{ name | tex }}}
+\fancyfoot[C]{\thepage}
+\setlength{\parskip}{4pt}
+\captionsetup{font=small,labelfont=bf}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+{\color{famgreen}\rule{\textwidth}{2pt}}\\[0.6cm]
+{\Huge\bfseries {{ name | tex }}}\\[0.4cm]
+{\LARGE 结构计算书}\\[0.8cm]
+{\large {{ standard | tex }}\quad|\quad {{ edition | tex }}}\\[1.5cm]
+{\color{famgreen}\rule{\textwidth}{1pt}}\\[1cm]
+\begin{tabular}{rl}
+\textbf{数据来源} & {{ source_format | tex }} \\
+\textbf{源文件} & {{ source_filename | tex }} \\
+\textbf{跨径布置} & {{ spans | tex }} m \\
+\textbf{节点 / 单元} & {{ node_count }} / {{ elem_count }} \\
+\textbf{工况 / 组合} & {{ case_count }} / {{ combo_count }} \\
+\textbf{生成时间} & {{ date | tex }} \\
+\end{tabular}
+\vfill
+{\small 方案迈大师（FAMIDAS）· 方案设计师 V4 $\rightarrow$ MIDAS Civil NX $\rightarrow$ Eurocode}\\[0.3cm]
+{\small 本计算书由程序自动编制，关键假定与待核项见第~\ref{sec:basis}~章及结论。}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{设计依据与工程概况}\label{sec:basis}
+{{ description | tex }}
+
+\subsection{输入资料追溯}
+\begin{longtable}{L{3.5cm}L{11cm}}
+\toprule
+字段 & 输入源 \\ \midrule
+\endhead
+{% for k, v in source_items %}{{ k | tex }} & {{ v | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+
+\subsection{本次成果范围与假定}
+\begin{itemize}[leftmargin=1.5em]
+{% for n in notes %}\item {{ n | tex }}
+{% endfor %}\end{itemize}
+
+\section{有限元模型、连接与构造}
+\subsection{材料}
+\begin{longtable}{L{1cm}L{3cm}L{2cm}L{2.6cm}L{2cm}L{2cm}}
+\toprule
+编号 & 名称 & 类别 & E (kN/m²) & fck/fyk (MPa) & 容重 (kN/m³) \\ \midrule
+\endhead
+{% for m in materials %}{{ m.id }} & {{ m.name | tex }} & {{ m.type | tex }} & {{ m.e }} & {{ m.strength }} & {{ m.weight }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+
+\subsection{截面}
+\begin{longtable}{L{1cm}L{4cm}L{2cm}L{2.5cm}L{2.5cm}L{2.5cm}}
+\toprule
+编号 & 名称 & 类别 & A (m²) & Iy (m⁴) & Iz (m⁴) \\ \midrule
+\endhead
+{% for s in sections %}{{ s.id }} & {{ s.name | tex }} & {{ s.type | tex }} & {{ s.area }} & {{ s.iy }} & {{ s.iz }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+{% for fig in section_figures %}\begin{figure}[H]\centering\includegraphics[width=0.85\textwidth]{ {{ fig.path }} }\caption{ {{ fig.caption | tex }} }\end{figure}
+{% endfor %}
+
+\subsection{支承与连接}
+约束位依次为 X、Y、Z 平动与绕 X、Y、Z 转动。
+\begin{longtable}{L{4cm}L{1.5cm}L{2cm}L{2cm}L{5cm}}
+\toprule
+支承 & 节点 & 里程 (m) & 约束位 & 取值依据 \\ \midrule
+\endhead
+{% for s in supports %}{{ s.name | tex }} & {{ s.node }} & {{ s.station }} & {{ s.restraint }} & {{ s.source | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+
+\subsection{配筋与预应力钢束}
+{% if tendons %}\begin{longtable}{L{5cm}L{1.5cm}L{2.5cm}L{2.5cm}L{3cm}}
+\toprule
+钢束 & 股数 & 张拉应力 (MPa) & 起讫里程 (m) & 摩阻/回缩 \\ \midrule
+\endhead
+{% for t in tendons %}{{ t.name | tex }} & {{ t.strands }} & {{ t.jacking }} & {{ t.range }} & {{ t.loss }} \\
+{% endfor %}\bottomrule
+\end{longtable}{% else %}本阶段未含预应力钢束。{% endif %}
+
+\section{作用、工况与荷载组合}
+\subsection{设计参数}
+\begin{longtable}{L{5cm}L{9cm}}
+\toprule
+参数 & 本次采用值 \\ \midrule
+\endhead
+{% for k, v in profile_items %}{{ k | tex }} & {{ v | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+
+\subsection{荷载工况}
+\begin{longtable}{L{3cm}L{4cm}L{2cm}L{1.5cm}L{4cm}}
+\toprule
+工况 & 说明 & 类型 & 分析 & 来源 \\ \midrule
+\endhead
+{% for c in load_cases %}{{ c.name | tex }} & {{ c.label | tex }} & {{ c.type | tex }} & {{ c.analysis }} & {{ c.source | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+
+\subsection{荷载组合（{{ combo_count }} 条）}
+\begin{longtable}{L{1.8cm}L{2.2cm}L{2cm}L{8.5cm}}
+\toprule
+组合 & 类别 & 主导 & 表达式 \\ \midrule
+\endhead
+{% for c in combinations %}{{ c.name }} & {{ c.family | tex }} & {{ c.leading | tex }} & {{ c.expr | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+
+\section{MIDAS 分析结果与图件}
+{% if has_results %}运行编号 \texttt{ {{ run_id | tex }} }，执行 {{ completed }} 步。
+{% for t in result_tables %}\subsection{ {{ t.title | tex }} }
+表内共 {{ t.rows }} 行，单位 {{ t.units | tex }}。
+{% if t.preview %}\begin{longtable}{ {{ t.colspec }} }
+\toprule
+{% for h in t.head %}{{ h | tex }}{% if not loop.last %} & {% endif %}{% endfor %} \\ \midrule
+\endhead
+{% for row in t.preview %}{% for cell in row %}{{ cell | tex }}{% if not loop.last %} & {% endif %}{% endfor %} \\
+{% endfor %}\bottomrule
+\end{longtable}{% endif %}
+{% endfor %}
+{% for fig in result_figures %}\begin{figure}[H]\centering\includegraphics[width=0.9\textwidth]{ {{ fig.path }} }\caption{ {{ fig.caption | tex }} }\end{figure}
+{% endfor %}
+{% for fig in envelope_figures %}\begin{figure}[H]\centering\includegraphics[width=0.9\textwidth]{ {{ fig.path }} }\caption{ {{ fig.caption | tex }} }\end{figure}
+{% endfor %}
+{% else %}\fcolorbox{famgreen}{famlight}{\parbox{0.95\textwidth}{尚无 MIDAS 求解回传。连接 Civil NX 并完成分析后，本章将列出内力、位移、反力及图件。}}{% endif %}
+
+\section{独立纵梁对算}
+{% if benchmark %}\textbf{ {{ benchmark.method | tex }} }。{{ benchmark.scope | tex }}
+{% if benchmark.figure %}\begin{figure}[H]\centering\includegraphics[width=0.9\textwidth]{ {{ benchmark.figure }} }\caption{独立对算弯矩控制点}\end{figure}{% endif %}
+{% if benchmark.checks %}\begin{longtable}{L{2cm}L{1.5cm}L{2cm}L{2.5cm}L{2.5cm}L{2cm}}
+\toprule
+组合 & 受拉缘 & 里程 (m) & MEd (kN·m) & MRd (kN·m) & 利用率 \\ \midrule
+\endhead
+{% for r in benchmark.checks %}{{ r.case | tex }} & {{ r.face | tex }} & {{ r.x }} & {{ r.m }} & {{ r.mr }} & {{ r.ratio }} \\
+{% endfor %}\bottomrule
+\end{longtable}{% endif %}
+{% else %}当前模型超出内置纵梁对算（等截面矩形 RC 连续梁）的适用范围。{% endif %}
+
+\section{关键部位验算}
+{% if checks %}\begin{longtable}{L{4cm}L{2cm}L{2cm}L{1.5cm}L{1.5cm}L{1.5cm}L{2cm}}
+\toprule
+截面/项目 & 效应 & 抗力/限值 & 单位 & 利用率 & 状态 & 控制组合 \\ \midrule
+\endhead
+{% for c in checks %}{{ c.item | tex }} & {{ c.demand }} & {{ c.resistance }} & {{ c.unit | tex }} & {{ c.ratio }} & {{ c.status | tex }} & {{ c.controlling | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+{% else %}本规则包或当前源模型尚无可计算的关键截面（箱形预应力截面须专项分析）。{% endif %}
+
+\section{验算覆盖与结论}\label{sec:conclusion}
+\begin{longtable}{L{4cm}L{2.5cm}L{8cm}}
+\toprule
+核查主题 & 进度 & 适用条件或下一步 \\ \midrule
+\endhead
+{% for c in coverage %}{{ c.item | tex }} & {{ c.status | tex }} & {{ c.detail | tex }} \\
+{% endfor %}\bottomrule
+\end{longtable}
+{% if status_summary %}本次关键验算状态分布：{{ status_summary | tex }}。{% endif %}
+
+工程总体结论待项目所在国参数、全部适用荷载、构件组合及专项验算完成后确定。
+
+\section{依据与参考算例}
+\begin{itemize}[leftmargin=1.5em]
+{% for s in sources %}\item {{ s.title | tex }}\quad\url{ {{ s.url }} }
+{% endfor %}\end{itemize}
+
+\end{document}

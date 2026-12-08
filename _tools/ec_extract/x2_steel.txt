@@ -1,0 +1,126 @@
+### EN1992-1-1 L816 :: ^3\.2\.3\s+Strength
+3.2.3  Strength ^{Note:}^{  For bend and rebend requirements see Annex C.}
+(1)P  The yield strength f_yk (or the 0,2% proof stress, f_0,2k) and the tensile strength f_tk are defined 
+respectively as the characteristic value of the yield load, and the characteristic maximum load in 
+direct axial tension, each divided by the nominal cross sectional area. 
+3.2.4  Ductility characteristics 
+(1)P  The reinforcement shall have adequate ductility as defined by the ratio of tensile strength 
+to the yield stress, (f_t/f_y)_k and the elongation at maximum force, _ukε .   
+(2)  Figure 3.7 shows stress-strain curves for typical hot rolled and cold worked steel. _{Note: }_{ Values of (}_{f}_{t}_{/f}_{y}_{)}_{k}_{  and }_{ε}_{uk}_{ for Class A, B and C are given in Annex C. }
+38 
+
+===== PDF p43 (printed p39) =====
+EN 1992-1-1:2004 (E) 
+σ
+σ
+f^{t} = kf^{0,2k}
+f^{t} = kf^{ykt}
+f
+0,2k
+f
+yk
+ε
+ε
+0,2%
+ε^{uk}
+ε
+uk
+a)  Hot rolled steel  b)  Cold worked steel 
+Figure 3.7: Stress-strain diagrams of typical reinforcing steel (absolute values are 
+shown for tensile stress and strain) 
+3.2.5  Welding 
+(1)P  Welding processes for reinforcing bars shall be in accordance with Table 3.4 and the 
+weldability shall be in accordance with EN10080. 
+Table 3.4:  Permitted welding processes and examples of application  _{Loading case }_{Welding method }_{Bars in tension}_{1}_{Bars in compression}_{1}
+flash-welding butt joint 
+manual metal arc welding 
+butt joint with φ≥ 20 mm, splice, lap, cruciform 
+and 
+Predominantly 
+joints^{3}, joint with other steel members 
+metal arc welding with filling 
+electrode 
+static  
+splice, lap, cruciform^{3} joints & joint with other 
+metal arc active welding^{2}
+(see 6.8.1 (2)) 
+steel members 
+- butt joint with φ≥ 20 mm 
+friction welding butt joint, joint with other steels 
+resistance spot welding  lap joint^{4}
+cruciform joint^{2, 4}
+flash-welding butt joint 
+Not predominantly 
+static (see 6.8.1 (2))
+manual metal arc welding - butt joint with φ≥ 14mm 
+metal arc active welding^{2}- butt joint with φ≥ 14mm 
+resistance spot welding lap joint^{4}
+cruciform joint^{2, 4}
+Notes: 
+1. Only bars with approximately the same nominal diameter may be welded together. 
+2.  Permitted ratio of mixed diameter bars ≥ 0,57 
+3. For bearing joints  φ≤ 16 mm 
+4. For bearing joints  φ≤ 28 mm 
+(2)P  All welding of reinforcing bars shall be carried out in accordance with EN ISO 17760. 
+39 
+
+===== PDF p44 (printed p40) =====
+EN 1992-1-1:2004 (E) 
+(3)P  The strength of the welded joints along the anchorage length of welded fabric shall be 
+sufficient to resist the design forces. 
+(4)  The strength of the welded joints of welded fabric may be assumed to be adequate if each 
+welded joint can withstand a shearing force not less than 25% of a force equivalent to the 
+specified characteristic yield stress times the nominal cross sectional area.  This force should 
+be based on the area of the thicker wire if the two are different.  
+3.2.6  Fatigue 
+(1)P  Where fatigue strength is required it shall be verified in accordance with EN 10080. 
+3.2.7 Design assumptions ^{Note :  }^{Information is given in Annex C.}
+(1)  Design should be based on the nominal cross-section area of the reinforcement and the 
+design values derived from the characteristic values given in 3.2.2.  
+(2)  For normal design, either of the following assumptions may be made (see Figure 3.8): 
+a) an inclined top branch with a strain limit of _udε and a maximum stress of kf_yk/_sγ at _ukε, 
+where k = (f_t/f_y)_k, 
+b) a horizontal top branch without the need to check the strain limit. _{Note 1:}_{ The value of }_{ε}_{ud}_{ for use in a Country may be found in its National Annex. The recommended value is }
+(_Note 2: ^{0,9}^{ε}^{uk }_The value of f_t/f_y)_k_is_given in Annex C. 
+ A 
+σ
+kf^{yk}
+kf^{yk}
+kf^{yk}/^{s}γ
+f
+yk
+ff/γ
+yd = yks
+k = (f_t /f_y)_k
+ B 
+ A      Idealised 
+ B      Design 
+ε_{uk}ε
+ε
+ ud
+f^{yd}/E^{s}
+Figure 3.8: Idealised and design stress-strain diagrams for reinforcing steel (for 
+tension and compression) 
+(3)  The mean value of density may be assumed to be 7850 kg/m^{3}. 
+40 
+
+===== PDF p45 (printed p41) =====
+EN 1992-1-1:2004 (E) 
+(4)  The design value of the modulus of elasticity, E_s may be assumed to be 200 GPa. 
+3.3 Prestressing steel 
+3.3.1 General 
+(1)P  This clause applies to wires, bars and strands used as prestressing tendons in concrete 
+structures. 
+(2)P  Prestressing tendons shall have an acceptably low level of susceptibility to stress 
+corrosion. 
+(3)  The level of susceptibility to stress corrosion may be assumed to be acceptably low if the 
+prestressing tendons comply with the criteria specified in EN 10138 or given in an appropriate 
+European Technical Approval. 
+(4)  The requirements for the properties of the prestressing tendons are for the materials as 
+placed in their final position in the structure.  Where the methods of production, testing and 
+attestation of conformity for prestressing tendons are in accordance with EN 10138 or given in 
+an appropriate European Technical Approval it may be assumed that the requirements of this 
+Eurocode are met. 
+(5)P  For steels complying with this Eurocode, tensile strength, 0,1% proof stress, and 
+elongation at maximum load are specified in terms of characteristic values; these values are 
+designated respectively _{level of production.  In contrast }_{Note:}_{only that prestressing steel required for the structure.  There is no direct relationship between the two sets of }_{   EN 10138 refers to the characteristic, minimum and maximum values based on the long-term quality }f_pk, f_p0,1k_{f}_{p0,1k}_{ and } and _{f}_{pk}ε_uk_{ are the characteristic proof stress and tensile strength based on }. 

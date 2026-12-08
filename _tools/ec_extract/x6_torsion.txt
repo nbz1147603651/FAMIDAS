@@ -1,0 +1,131 @@
+### EN1992-1-1 L2832 :: ^6\.3\.1\s+General
+6.3.1 General
+(1)P  Where the static equilibrium of a structure depends on the torsional resistance of 
+elements of the structure, a full torsional design covering both ultimate and serviceability limit 
+states shall be made. 
+(2)  Where, in statically indeterminate structures, torsion arises from consideration of 
+compatibility only, and the structure is not dependent on the torsional resistance for its stability, 
+then it will normally be unnecessary to consider torsion at the ultimate limit state. In such cases 
+a minimum reinforcement, given in Sections 7.3 and 9.2, in the form of stirrups and longitudinal 
+bars should be provided in order to prevent excessive cracking.  
+(3)  The torsional resistance of a section may be calculated on the basis of a thin-walled closed 
+section, in which equilibrium is satisfied by a closed shear flow. Solid sections may be modelled 
+by equivalent thin-walled sections. Complex shapes, such as T-sections, may be divided into a 
+series of sub-sections, each of which is modelled as an equivalent thin-walled section, and the 
+total torsional resistance taken as the sum of the capacities of the individual elements. 
+(4)  The distribution of the acting torsional moments over the sub-sections should be in 
+proportion to their uncracked torsional stiffnesses. For non-solid sections the equivalent wall 
+thickness should not exceed the actual wall thickness.  
+(5)  Each sub-section may be designed separately. 
+94 
+
+===== PDF p99 (printed p95) =====
+EN 1992-1-1:2004 (E)  
+6.3.2 Design procedure 
+(1)  The shear stress in a wall of a section subject to a pure torsional moment may be 
+calculated from: 
+T
+τt=Ed  (6.26) 
+t,ief,i2A
+k
+The shear force V_Ed,i in a wall i due to torsion is given by: 
+V=τtz  (6.27) 
+Ed,it,ief,ii
+where 
+T_Edis the applied design torsion (see Figure 6.11) 
+ A 
+z^{i}
+ A  - centre-line 
+ C 
+ B 
+T
+ B  - outer edge of effective cross-  
+Ed
+        section, circumference u, 
+t^{ef}/2
+ C  - cover 
+t
+ef
+Figure 6.11:  Notations and definitions used in Section 6.3  
+A_kis the area enclosed by the centre-lines of the connecting walls, including inner 
+hollow areas.  
+τ_ t,iis the torsional shear stress in wall i
+t_ef,i is the effective wall thickness. It may be taken as A/u, but should not be taken as 
+less than twice the distance between edge and centre of the longitudinal 
+reinforcement.  For hollow sections the real thickness is an upper limit 
+Ais the total area of the cross-section within the outer circumference, including inner 
+hollow areas 
+uis the outer circumference of the cross-section 
+z_i is the side length of wall i defined by the distance between the  
+intersection points with the adjacent walls 
+(2)  The effects of torsion and shear for both hollow and solid members may be superimposed, 
+assuming the same value for the strut inclination θ.  The limits for θ given in 6.2.3 (2) are also 
+fully applicable for the case of combined shear and torsion. 
+The maximum bearing capacity of a member loaded in shear and torsion follows from 6.3.2 (4). 
+(3)  The required cross-sectional area of the longitudinal reinforcement for torsion ΣA_sl may be 
+calculated from Expression (6.28): 
+95 
+
+===== PDF p100 (printed p96) =====
+EN 1992-1-1:2004 (E)
+∑Af
+T
+slyd
+cotθ
+=  (6.28) 
+Ed
+uA
+2_{k}
+k
+where  
+u_kis the perimeter of the area A_k
+f_ydis the design yield stress of the longitudinal reinforcement A_sl
+θis the angle of compression struts (see Figure 6.5). 
+In compressive chords, the longitudinal reinforcement may be reduced in proportion to the 
+available compressive force. In tensile chords the longitudinal reinforcement for torsion should 
+be added to the other reinforcement. The longitudinal reinforcement should generally be 
+distributed over the length of side, z_i, but for smaller sections it may be concentrated at the ends 
+of this length. 
+(4)  The maximum resistance of a member subjected to torsion and shear is limited by the 
+capacity of the concrete struts. In order not to exceed this resistance the following condition 
+should be satisfied: 
+T_Ed /T_Rd,max + V_Ed /V_Rd,max≤ 1,0   (6.29) 
+where: 
+T_Ed is the design torsional moment 
+V_Ed is the design transverse force  
+T_Rd,max is the design torsional resistance moment according to  
+T_{Rd,max}=2_{cw}ν αf_{cd}_{k}A t_{ef,i}sinθcosθ  (6.30) 
+whereν follows from 6.2.2 (6) and _c αfrom Expression (6.9) 
+V_Rd,max  is the maximum design shear resistance according to Expressions (6.9) or 
+(6.14).  In solid cross sections the full width of the web may be used to determine 
+V_Rd,max
+(5)  For approximately rectangular solid sections only minimum reinforcement is required (see 
+9.2.1.1) provided that the following condition is satisfied: 
+T_Ed /T_Rd,c + V_Ed /V_Rd,c≤ 1,0   (6.31) 
+where  
+T_Rd,c  is the torsional cracking moment, which may be determined by setting _ t,iτ = f_ctd
+V_Rd,_c   follows from Expression (6.2)
+6.3.3 Warping torsion 
+(1)  For closed thin-walled sections and solid sections, warping torsion may normally be 
+ignored. 
+(2)  In open thin walled members it may be necessary to consider warping torsion. For very 
+slender cross-sections the calculation should be carried out on the basis of a beam-grid model 
+and for other cases on the basis of a truss model.  In all cases the design should be carried out 
+according to the design rules for bending and longitudinal normal force, and for shear. 
+96 
+
+===== PDF p100 (printed p96) =====
+EN 1992-1-1:2004 (E)
+∑Af
+T
+slyd
+cotθ
+=  (6.28) 
+Ed
+uA
+2_{k}
+k
+where  
+u_kis the perimeter of the area A_k
+f_ydis the design yield stress of the longitudinal reinforcement A_sl
+θis the angle of compression struts (see Figure 6.5). 

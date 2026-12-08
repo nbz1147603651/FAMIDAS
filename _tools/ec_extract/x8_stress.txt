@@ -1,0 +1,131 @@
+### EN1992-1-1 L4094 :: ^7\.2\s+Stress limitation
+7.2 Stress limitation 
+(1)P  The compressive stress in the concrete shall be limited in order to avoid longitudinal 
+cracks, micro-cracks or high levels of creep, where they could result in unacceptable effects on 
+the function of the structure. 
+(2)  Longitudinal cracks may occur if the stress level under the characteristic combination of 
+loads exceeds a critical value.  Such cracking may lead to a reduction of durability.  In the 
+absence of other measures, such as an increase in the cover to reinforcement in the 
+compressive zone or confinement by transverse reinforcement, it may be appropriate to limit 
+the compressive stress to a value k_1f_ck in areas exposed to environments of exposure classes 
+XD, XF and XS (see Table 4.1). 
+(3)  If the stress in the concrete under the quasi-permanent loads is less than ^{Note:}^{ The value of }^{k}^{1}^{ for use in a Country may be found in its National Annex. The recommended value is 0,6. }k_2f_ck, linear creep 
+may be assumed.  If the stress in concrete exceeds k_2f_ck, non-linear creep should be 
+considered (see 3.1.4) _{Note:}_{ The value of }_{k}_{ for use in a Country may be found in its National Annex. The recommended value is }
+(4)P  Tensile stresses in the reinforcement  shall be limited in order to avoid inelastic strain, ^{0,45. }^{2}
+unacceptable cracking or deformation. 
+(5)  Unacceptable cracking or deformation may be assumed to be avoided if, under the 
+characteristic combination of loads, the tensile stress in the reinforcement does not exceed 
+k_3f_yk.  Where the stress is caused by an imposed deformation, the tensile stress should not 
+exceed k_4f_yk. The mean value of the stress in prestressing tendons should not exceed k_5f_pk
+k_Note:_{recommended values are 0,8, 1 and 0,75 respectively. }_  The values of _3, k_4_ andk_5_ for use in a Country may be found in its National Annex.  The 
+118 
+
+===== PDF p123 (printed p119) =====
+EN 1992-1-1:2004 (E) 
+7.3 Crack control 
+7.3.1 General considerations 
+(1)P  Cracking shall be limited to an extent that will not impair the proper functioning or 
+durability of the structure or cause its appearance to be unacceptable. 
+(2)  Cracking is normal in reinforced concrete structures subject to bending, shear, torsion or 
+tension resulting from either direct loading or restraint or imposed deformations. 
+(3)  Cracks may also arise from other causes such as plastic shrinkage or expansive chemical 
+reactions within the hardened concrete. Such cracks may be unacceptably large but their 
+avoidance and control lie outside the scope of this Section. 
+(4)  Cracks may be permitted to form without any attempt to control their width, provided they 
+do not impair the functioning of the structure. 
+(5)  A limiting calculated crack width, w_max, taking into account the proposed function and nature 
+of the structure and the costs of limiting cracking, should be established. _{Note:}_{for relevant exposure classes are given in Table 7.1N.  }_{Table 7.1N  Recommended values of }_{  The value of }_{w}_{max}_{ for use in a Country may be found in its National Annex.  The recommended values }_{w}_{max}_{ (mm)}
+Exposure 
+Reinforced members and prestressed 
+Prestressed members with 
+bonded tendons 
+Class 
+members with unbonded tendons 
+Quasi-permanent load combination Frequent load combination 
+X0, XC1 0,4^{1}0,2 
+XC2, XC3, XC4 0,2^{2}
+0,3 
+XD1, XD2, XS1, 
+Decompression 
+XS2, XS3 
+Note 1:  For X0, XC1 exposure classes, crack width has no influence on durability and this limit 
+is set to guarantee acceptable appearance. In the absence of appearance conditions 
+this limit may be relaxed.
+Note 2:  For these exposure classes, in addition, decompression should be checked under the 
+quasi-permanent combination of loads.
+In the absence of specific requirements (e.g. water-tightness), it may be assumed that limiting the calculated 
+crack widths to the values of w_max given in Table 7.1N, under the quasi-permanent combination of loads, will 
+generally be satisfactory for reinforced concrete members in buildings with respect to appearance and 
+durability. 
+The durability of prestressed members may be more critically affected by cracking. In the absence of more 
+detailed requirements, it may be assumed that limiting the calculated crack widths to the values of w_max given 
+in Table 7.1N, under the frequent combination of loads, will generally be satisfactory for prestressed concrete 
+members. The decompression limit requires that all parts of the bonded tendons or duct lie at least 25 mm 
+within concrete in compression. 
+(6)  For members with only unbonded tendons, the requirements for reinforced concrete 
+elements apply. For members with a combination of bonded and unbonded tendons 
+requirements for prestressed concrete members with bonded tendons apply.
+119 
+
+===== PDF p124 (printed p120) =====
+EN 1992-1-1:2004 (E) 
+(7)  Special measures may be necessary for members subjected to exposure class XD3. The 
+choice of appropriate measures will depend upon the nature of the aggressive agent involved.  
+(8)  When using strut-and-tie models with the struts oriented according to the compressive 
+stress trajectories in the uncracked state, it is possible to use the forces in the ties to obtain the 
+corresponding steel stresses to estimate the crack width (see 5.6.4 (2).  
+(9)  Crack widths may be calculated according to 7.3.4. A simplified alternative is to limit the bar 
+size or spacing according to 7.3.3. 
+7.3.2 Minimum reinforcement areas 
+(1)P  If crack control is required, a minimum amount of bonded reinforcement is required to 
+control cracking in areas where tension is expected. The amount may be estimated from 
+equilibrium between the tensile force in concrete just before cracking and the tensile force in 
+reinforcement at yielding or at a lower stress if necessary to limit the crack width.  
+(2)   Unless a more rigorous calculation shows lesser areas to be adequate, the required 
+minimum areas of reinforcement may be calculated as follows. In profiled cross sections like T-
+beams and box girders, minimum reinforcement should be determined for the individual parts of 
+the section (webs, flanges).    
+A_s,min_s σ= k_ckf_ct,effA_ct       (7.1) 
+where: 
+A_s,min is the minimum area of reinforcing steel within the  tensile zone 
+A_ctis the area of concrete within tensile zone. The tensile zone is that part of the 
+section which is calculated to be in tension just before formation of the first crack 
+σ_s is the absolute value of the maximum stress permitted in the reinforcement 
+immediately after formation of the crack. This may be taken as the yield strength 
+of the reinforcement, f_yk. A lower value may, however, be needed to satisfy the 
+crack width limits according to the maximum bar size or spacing (see 7.3.3 (2)) 
+f_ct,effis the mean value of the tensile strength of the concrete  effective at the time 
+when the cracks may first be expected to occur: 
+f_ct,eff = f_ctm    or lower, (f_ctm(t)), if cracking is expected earlier than 28 days 
+kis the coefficient which allows for the effect of non-uniform self-equilibrating 
+stresses, which lead to a reduction of restraint forces 
+= 1,0 for webs with h ≤ 300 mm or flanges with widths less than 300 mm 
+= 0,65 for webs with h≥ 800 mm or flanges with widths greater than 800 mm 
+intermediate values may be interpolated 
+k_cis a coefficient which takes account of the stress distribution within the section 
+immediately prior to cracking and of the change of the lever arm: 
+For pure tension k_c = 1,0 
+For bending or bending combined with axial forces: 
+- For rectangular sections and webs of box sections and T-sections: 
+⎤
+⎡−σ
+≤
+k=⋅^{c}       (7.2) 
+,0411
+⎢
+⎥
+(/)
+k^{c}hh^{∗}f
+⎣
+⎦
+1ct,eff
+- For flanges of box sections and T-sections: 
+120 
+
+===== PDF p125 (printed p121) =====
+EN 1992-1-1:2004 (E) 
+F
+k=^{cr}≥(7.3)
+9,05,0
+A^{c}f

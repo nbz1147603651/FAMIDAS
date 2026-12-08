@@ -1,0 +1,36 @@
+=== 1. 方案设计师 CHM 两份解包副本一致性 ===
+  A(方案设计师2026帮助_raw) 文件数 = 3901
+  B(midas-help 非帮助语料部分) 文件数 = 3901
+  相对路径集完全相同: True
+  MD5 不一致文件数 = 0  → 两份内容完全一致
+
+=== 2. 方案设计师索引 file 字段唯一性 ===
+  entries=525  有file=519  无file(目录节点)=6  唯一file=519
+  file 字段重复项: 无
+  path 字段重复 3 组（源 CHM 的同一 HTML 被 TOC 多次引用，md 文件名各不相同）:
+    6 次  path=''
+    3 次  path='桥梁设计/T梁小箱梁布置参数表.html'
+    2 次  path='基础/基础设计/基础设计方法总述.html'
+
+=== 3. CivilNX 源文档失效链接与失效图片（实测） ===
+  civilnx         链接 1724 条 / 失效 227 ；图片 6891 处 / 失效 10
+        失效链接例: ('New_Project0613.md', 'Save.md')
+        失效链接例: ('导入0613.md', '../04_模型/01_结构类型.md')
+        失效链接例: ('Activities0618.md', 'Create_Nodes.md')
+        失效链接例: ('Activities0618.md', 'Create_Elements.md')
+        失效图片例: ('Effective_Length_Factor_(K).md', 'image/effective lenghn factor(k).jpg')
+        失效图片例: ('Limiting_Slenderness_Ratio.md', 'image/05-LSR-Limiting Slenderness Ratio(d).jpg')
+        失效图片例: ('re_member_direction.md', 'image/Local Direction.jpg')
+  civildesigner   链接 377 条 / 失效 1 ；图片 888 处 / 失效 0
+        失效链接例: ('59.md', '06_分析/03_施工阶段分析控制.md')
+  gsd             链接 49 条 / 失效 1 ；图片 243 处 / 失效 0
+        失效链接例: ('Delete.md', '../03_View/Select.md')
+  pbim            链接 23 条 / 失效 0 ；图片 40 处 / 失效 0
+
+=== 4. 本层链接的 Markdown 敏感字符扫描 ===
+  含 Markdown 敏感字符 [ ] | < > ` 的链接: 0
+  非法百分号转义: 0
+
+=== 5. FAMIDAS 顶层散落文件（不在任何语料目录内） ===
+  MIDAS帮助文档-总览.md                             15582 bytes
+  _probe.txt                                      2 bytes

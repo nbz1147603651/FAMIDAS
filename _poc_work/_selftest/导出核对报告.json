@@ -1,0 +1,96 @@
+{
+ "calc_root": "D:\\WorkDocuments\\ZJIC\\B.PROJECTS\\17.柬埔寨湄公河大桥\\20260828校审记录单与图纸改动\\20260901金银岛中桥\\20260901\\构件计算",
+ "sides": {
+  "右幅": {
+   "expected": 3,
+   "subdirs": [
+    "2 静力计算"
+   ],
+   "found": [
+    {
+     "component": "等高通用箱梁2",
+     "file": "等高通用箱梁2.json",
+     "size": 1099330,
+     "models": 3,
+     "nodes": 151,
+     "top_name": "demo",
+     "has_bridge_model": true,
+     "err": null
+    },
+    {
+     "component": "薄壁桥台3",
+     "file": "薄壁桥台3-静力计算模型.json",
+     "size": 394143,
+     "models": 1,
+     "nodes": 149,
+     "top_name": "薄壁桥台3-静力计算模型",
+     "has_bridge_model": true,
+     "err": null
+    },
+    {
+     "component": "桩柱式桥台4",
+     "file": "桩柱式桥台4-静力计算模型.json",
+     "size": 287296,
+     "models": 1,
+     "nodes": 61,
+     "top_name": "桩柱式桥台4-静力计算模型",
+     "has_bridge_model": true,
+     "err": null
+    }
+   ],
+   "missing": [],
+   "bad": [],
+   "extra": []
+  },
+  "左幅": {
+   "expected": 3,
+   "subdirs": [
+    "2 静力计算"
+   ],
+   "found": [
+    {
+     "component": "等高通用箱梁1",
+     "file": "等高通用箱梁1.json",
+     "size": 1103374,
+     "models": 3,
+     "nodes": 153,
+     "top_name": "demo",
+     "has_bridge_model": true,
+     "err": null
+    },
+    {
+     "component": "薄壁桥台1",
+     "file": "薄壁桥台1-静力计算模型.json",
+     "size": 383153,
+     "models": 1,
+     "nodes": 143,
+     "top_name": "薄壁桥台1-静力计算模型",
+     "has_bridge_model": true,
+     "err": null
+    },
+    {
+     "component": "桩柱式桥台2",
+     "file": "桩柱式桥台2-静力计算模型.json",
+     "size": 285276,
+     "models": 1,
+     "nodes": 60,
+     "top_name": "桩柱式桥台2-静力计算模型",
+     "has_bridge_model": true,
+     "err": null
+    }
+   ],
+   "missing": [],
+   "bad": [],
+   "extra": []
+  }
+ },
+ "summary": {
+  "expected": 6,
+  "ok": 6,
+  "bad": 0,
+  "missing": 0,
+  "extra": 0,
+  "sides_missing": [],
+  "sides_extra": []
+ }
+}

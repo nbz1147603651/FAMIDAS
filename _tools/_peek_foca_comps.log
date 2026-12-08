@@ -1,0 +1,180 @@
+﻿bridges=11 sides=11 components=105
+audit: {"component_rule_checked": 218, "component_rule_mismatch": [], "components_total": 105, "components_in_sides": 105, "components_unattributed": [], "duplicate_component_names": [], "side_attribution_complete": true}
+
+--- sides ---
+  M2单幅       oid=25523    cls=CP1_BridgeFu           comps=13
+  M5单幅       oid=25531    cls=CP1_BridgeFu           comps=9
+  M6单幅       oid=25537    cls=CP1_BridgeFu           comps=9
+  M8单幅       oid=25543    cls=CP1_BridgeFu           comps=7
+  M9单幅       oid=25548    cls=CP1_BridgeFu           comps=11
+  M10单幅      oid=25555    cls=CP1_BridgeFu           comps=7
+  M11单幅      oid=25560    cls=CP1_BridgeFu           comps=5
+  M12单幅      oid=25564    cls=CP1_BridgeFu           comps=17
+  M13单幅      oid=25574    cls=CP1_BridgeFu           comps=7
+  M14单幅      oid=25579    cls=CP1_BridgeFu           comps=7
+  M4单幅       oid=25584    cls=CP1_BridgeFu           comps=13
+
+--- components: part/type/cls 分布 ---
+  上部结构           上部结构（预应力箱梁类）     CP1_YXXL                   47
+  桥墩             QSD 构件           CP1_QSD                    36
+  桥台             薄壁桥台             CP1_ThinWalledAbut         22
+
+--- 每桥幅：上部 / 下部 计数 ---
+  M2单幅       共 13  上部  6  下部  0  其他7
+      等高通用箱梁1                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁2                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁3                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁4                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁5                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁6                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩1                   桥墩         QSD 构件         CP1_QSD
+      墙式墩2                   桥墩         QSD 构件         CP1_QSD
+      墙式墩3                   桥墩         QSD 构件         CP1_QSD
+      墙式墩4                   桥墩         QSD 构件         CP1_QSD
+      墙式墩5                   桥墩         QSD 构件         CP1_QSD
+      薄壁桥台1                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台2                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩1/桥墩, 墙式墩2/桥墩, 墙式墩3/桥墩, 墙式墩4/桥墩, 墙式墩5/桥墩, 薄壁桥台1/桥台, 薄壁桥台2/桥台
+  M5单幅       共  9  上部  4  下部  0  其他5
+      等高通用箱梁7                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁8                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁9                上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁10               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩6                   桥墩         QSD 构件         CP1_QSD
+      墙式墩7                   桥墩         QSD 构件         CP1_QSD
+      墙式墩8                   桥墩         QSD 构件         CP1_QSD
+      薄壁桥台3                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台4                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩6/桥墩, 墙式墩7/桥墩, 墙式墩8/桥墩, 薄壁桥台3/桥台, 薄壁桥台4/桥台
+  M6单幅       共  9  上部  4  下部  0  其他5
+      等高通用箱梁11               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁12               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁13               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁14               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩9                   桥墩         QSD 构件         CP1_QSD
+      墙式墩10                  桥墩         QSD 构件         CP1_QSD
+      墙式墩11                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台5                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台6                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩9/桥墩, 墙式墩10/桥墩, 墙式墩11/桥墩, 薄壁桥台5/桥台, 薄壁桥台6/桥台
+  M8单幅       共  7  上部  3  下部  0  其他4
+      等高通用箱梁15               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁16               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁17               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩12                  桥墩         QSD 构件         CP1_QSD
+      墙式墩13                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台7                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台8                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩12/桥墩, 墙式墩13/桥墩, 薄壁桥台7/桥台, 薄壁桥台8/桥台
+  M9单幅       共 11  上部  5  下部  0  其他6
+      等高通用箱梁18               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁19               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁20               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁21               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁22               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩14                  桥墩         QSD 构件         CP1_QSD
+      墙式墩15                  桥墩         QSD 构件         CP1_QSD
+      墙式墩16                  桥墩         QSD 构件         CP1_QSD
+      墙式墩17                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台9                  桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台10                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩14/桥墩, 墙式墩15/桥墩, 墙式墩16/桥墩, 墙式墩17/桥墩, 薄壁桥台9/桥台, 薄壁桥台10/桥台
+  M10单幅      共  7  上部  3  下部  0  其他4
+      等高通用箱梁23               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁24               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁25               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩18                  桥墩         QSD 构件         CP1_QSD
+      墙式墩19                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台11                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台12                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩18/桥墩, 墙式墩19/桥墩, 薄壁桥台11/桥台, 薄壁桥台12/桥台
+  M11单幅      共  5  上部  2  下部  0  其他3
+      等高通用箱梁26               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁27               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩20                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台13                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台14                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩20/桥墩, 薄壁桥台13/桥台, 薄壁桥台14/桥台
+  M12单幅      共 17  上部  8  下部  0  其他9
+      等高通用箱梁28               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁29               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁30               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁31               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁32               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁33               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁34               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁35               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩21                  桥墩         QSD 构件         CP1_QSD
+      墙式墩22                  桥墩         QSD 构件         CP1_QSD
+      墙式墩23                  桥墩         QSD 构件         CP1_QSD
+      墙式墩24                  桥墩         QSD 构件         CP1_QSD
+      墙式墩25                  桥墩         QSD 构件         CP1_QSD
+      墙式墩26                  桥墩         QSD 构件         CP1_QSD
+      墙式墩27                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台15                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台16                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩21/桥墩, 墙式墩22/桥墩, 墙式墩23/桥墩, 墙式墩24/桥墩, 墙式墩25/桥墩, 墙式墩26/桥墩, 墙式墩27/桥墩, 薄壁桥台15/桥台, 薄壁桥台16/桥台
+  M13单幅      共  7  上部  3  下部  0  其他4
+      等高通用箱梁36               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁37               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁38               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩28                  桥墩         QSD 构件         CP1_QSD
+      墙式墩29                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台17                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台18                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩28/桥墩, 墙式墩29/桥墩, 薄壁桥台17/桥台, 薄壁桥台18/桥台
+  M14单幅      共  7  上部  3  下部  0  其他4
+      等高通用箱梁39               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁40               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁41               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩30                  桥墩         QSD 构件         CP1_QSD
+      墙式墩31                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台19                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台20                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩30/桥墩, 墙式墩31/桥墩, 薄壁桥台19/桥台, 薄壁桥台20/桥台
+  M4单幅       共 13  上部  6  下部  0  其他7
+      等高通用箱梁42               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁43               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁44               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁45               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁46               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      等高通用箱梁47               上部结构       上部结构（预应力箱梁类）   CP1_YXXL
+      墙式墩32                  桥墩         QSD 构件         CP1_QSD
+      墙式墩33                  桥墩         QSD 构件         CP1_QSD
+      墙式墩34                  桥墩         QSD 构件         CP1_QSD
+      墙式墩35                  桥墩         QSD 构件         CP1_QSD
+      墙式墩36                  桥墩         QSD 构件         CP1_QSD
+      薄壁桥台21                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      薄壁桥台22                 桥台         薄壁桥台           CP1_ThinWalledAbut
+      [其他] 墙式墩32/桥墩, 墙式墩33/桥墩, 墙式墩34/桥墩, 墙式墩35/桥墩, 墙式墩36/桥墩, 薄壁桥台21/桥台, 薄壁桥台22/桥台
+
+--- bridges: side_map / 一致性 ---
+  M2                           sides=单幅#  consistency=[{'side': 'M2单幅', 'cfg_upper': 6, 'act_upper': 6, 'cfg_lower': 7, 'act_lower': 7, 'unclassified': 0, 'ok': True}]
+  M4                           sides=单幅#  consistency=[{'side': 'M4单幅', 'cfg_upper': 6, 'act_upper': 6, 'cfg_lower': 7, 'act_lower': 7, 'unclassified': 0, 'ok': True}]
+  M5                           sides=单幅#  consistency=[{'side': 'M5单幅', 'cfg_upper': 4, 'act_upper': 4, 'cfg_lower': 5, 'act_lower': 5, 'unclassified': 0, 'ok': True}]
+  M6                           sides=单幅#  consistency=[{'side': 'M6单幅', 'cfg_upper': 4, 'act_upper': 4, 'cfg_lower': 5, 'act_lower': 5, 'unclassified': 0, 'ok': True}]
+  M8                           sides=单幅#  consistency=[{'side': 'M8单幅', 'cfg_upper': 3, 'act_upper': 3, 'cfg_lower': 4, 'act_lower': 4, 'unclassified': 0, 'ok': True}]
+  M9                           sides=单幅#  consistency=[{'side': 'M9单幅', 'cfg_upper': 5, 'act_upper': 5, 'cfg_lower': 6, 'act_lower': 6, 'unclassified': 0, 'ok': True}]
+  M10                          sides=单幅#  consistency=[{'side': 'M10单幅', 'cfg_upper': 3, 'act_upper': 3, 'cfg_lower': 4, 'act_lower': 4, 'unclassified': 0, 'ok': True}]
+  M11                          sides=单幅#  consistency=[{'side': 'M11单幅', 'cfg_upper': 2, 'act_upper': 2, 'cfg_lower': 3, 'act_lower': 3, 'unclassified': 0, 'ok': True}]
+  M12                          sides=单幅#  consistency=[{'side': 'M12单幅', 'cfg_upper': 8, 'act_upper': 8, 'cfg_lower': 9, 'act_lower': 9, 'unclassified': 0, 'ok': True}]
+  M13                          sides=单幅#  consistency=[{'side': 'M13单幅', 'cfg_upper': 3, 'act_upper': 3, 'cfg_lower': 4, 'act_lower': 4, 'unclassified': 0, 'ok': True}]
+  M14                          sides=单幅#  consistency=[{'side': 'M14单幅', 'cfg_upper': 3, 'act_upper': 3, 'cfg_lower': 4, 'act_lower': 4, 'unclassified': 0, 'ok': True}]
+
+--- 样例 component 全字段 ---
+{
+ "name": "等高通用箱梁1",
+ "oid": 25592,
+ "cls": "CP1_YXXL",
+ "cls_src": "类标记",
+ "type": "上部结构（预应力箱梁类）",
+ "part": "上部结构",
+ "kind": "等高通用箱梁",
+ "side": "M2单幅",
+ "side_hits": {
+  "M2单幅": 3
+ },
+ "design_method": "设计方法库\\上部结构\\等高通用箱梁\\20261001波黑福查项目\\PC通用箱梁（常规）",
+ "size": 73592,
+ "off": 2437578
+}

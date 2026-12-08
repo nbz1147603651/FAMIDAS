@@ -1,0 +1,37 @@
+### ANCHOR ^4\.6\.1 General  (recon line 561)
+EN 1991-2:2003 (E)
+4.6 Fatigue load models
+4.6.1 General
+(1) Traffic running on bridges produces a stress spectrum which may cause fatigue. The
+stress spectrum depends on the geometry of the vehicles, the axle loads, the vehicle
+spacing, the composition of the traffic and its dynamic effects.
+(2) In the following, five fatigue load models of vertical forces are defined and given in
+4.6.2 to 4.6.6.
+NOTE 1  Horizontal forces may have to be taken into account simultaneously with vertical forces for the
+individual project : for example, centrifugal forces may occasionally need to be considered together with
+the vertical loads.
+NOTE 2  The use of the various Fatigue Load Models is defined in EN 1992 to EN 1999 and further
+information is given as below :
+a)Fatigue Load Models 1, 2 and 3 are intended to be used to determine the maximum and minimum
+stresses resulting from the possible load arrangements on the bridge of any of these models ; in many
+cases, only the algebraic difference between these stresses is used in  EN1992 to EN1999.
+b)Fatigue Load Models 4 and 5 are intended to be used to determine stress range spectra resulting from
+the passage of lorries on the bridge.
+c)Fatigue Load Models 1 and 2 are intended to be used to check whether the fatigue life may be
+considered as unlimited when a constant stress amplitude fatigue limit is given. Therefore, they are
+appropriate for steel constructions and may be inappropriate for other materials. Fatigue Load Model 1 is
+generally conservative and covers multi-lane effects automatically. Fatigue Load Model 2 is more
+accurate than Fatigue Load Model 1 when the simultaneous presence of several lorries on the bridge can
+be neglected for fatigue verifications. If that is not the case, it should be used only if it is supplemented by
+additional data. The National Annex may give the conditions of use of fatigue load models 1 and 2.
+d)Fatigue Load Models 3, 4 and 5 are intended to be used for fatigue life assessment by reference to
+fatigue strength curves defined in EN1992 to EN1999. They should not be used to check whether fatigue
+life can be considered as unlimited. For this reason, they are not numerically comparable to Fatigue Load
+Models 1 and 2. Fatigue Load Model 3 may also be used for the direct verification of designs by
+simplified methods in which the influence of the annual traffic volume and of some bridge dimensions is
+taken into account by a material-dependent adjustment factor _{e}.
+e)Fatigue Load Model 4 is more accurate than Fatigue Load Model 3 for a variety of bridges and of the
+traffic when the simultaneous presence of several lorries on the bridge can be neglected. If that is not the
+case, it should be used only if it is supplemented by additional data, specified or as defined in the National
+Annex.
+f)Fatigue Load Model 5 is the most general model, using actual traffic data.

@@ -1,0 +1,292 @@
+/* Layout: the shell, the rail, the page frame and the grids inside it. */
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 1fr);
+}
+
+/* --- Navigation rail ---------------------------------------------------- */
+
+.rail {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  background: var(--nav);
+  color: var(--nav-ink);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6) var(--space-3) var(--space-4);
+  z-index: 8;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding-bottom: var(--space-6);
+  color: #4baeff;
+}
+
+.brand strong {
+  font-size: 22px;
+  letter-spacing: 0.06em;
+  color: #fff;
+  font-weight: 670;
+}
+
+.brand small {
+  font-size: 9px;
+  letter-spacing: 0.34em;
+  font-weight: 650;
+  color: #a0b3ce;
+}
+
+.rail nav {
+  display: grid;
+  gap: 2px;
+}
+
+/* A group label names the stage of the work, so the reader knows where in
+   the process they are without reading every item. */
+.rail-group {
+  padding: var(--space-4) var(--space-3) var(--space-1);
+  font-size: var(--text-xs);
+  letter-spacing: 0.12em;
+  color: #7f93b0;
+  font-weight: 650;
+}
+
+.rail nav button,
+.rail-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 10px var(--space-3);
+  border-radius: var(--radius-sm);
+  font-weight: 550;
+  text-align: left;
+  color: inherit;
+}
+
+.rail nav button:hover,
+.rail-link:hover {
+  background: var(--nav-raised);
+}
+
+.rail nav button[aria-current='page'],
+.rail-link[aria-current='page'] {
+  background: var(--nav-active);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px #3869dd;
+}
+
+.rail nav svg,
+.rail-link svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.7;
+}
+
+.rail nav .count {
+  margin-left: auto;
+  font: 600 var(--text-xs) / 1 var(--font-mono);
+  color: #8ea3c0;
+}
+
+.rail nav button[aria-current='page'] .count {
+  color: #dbe7ff;
+}
+
+.rail-link {
+  margin-top: auto;
+  border-top: 1px solid var(--nav-line);
+  border-radius: 0;
+  padding-top: var(--space-3);
+}
+
+/* --- Page frame --------------------------------------------------------- */
+
+main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: var(--topbar-height);
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-card);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0 var(--space-6);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  position: sticky;
+  top: 0;
+  z-index: 6;
+}
+
+.topbar b {
+  color: var(--ink-strong);
+}
+
+.topbar .trail {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.topbar .trail svg {
+  width: 14px;
+  height: 14px;
+}
+
+.top-status {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.top-status i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ink-faint);
+}
+
+.top-status i.live {
+  background: #27a673;
+}
+
+.content {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-6) var(--space-8);
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.page-head h1 {
+  font-size: var(--text-2xl);
+  letter-spacing: 0.02em;
+}
+
+.page-head p {
+  color: var(--ink-muted);
+  margin-top: var(--space-1);
+  max-width: 70ch;
+}
+
+.page-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+/* --- Grids -------------------------------------------------------------- */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.grid-main-aside {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-4);
+}
+
+/* --- Responsive --------------------------------------------------------- */
+
+.mobile-toggle,
+.scrim {
+  display: none;
+}
+
+@media (max-width: 1180px) {
+  .grid-main-aside,
+  .grid-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 980px) {
+  .app {
+    grid-template-columns: 160px minmax(0, 1fr);
+  }
+  .brand strong {
+    font-size: 19px;
+  }
+  .content {
+    padding: var(--space-4);
+  }
+  .grid-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rail {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 200px;
+    transform: translateX(-100%);
+    transition: transform 0.18s ease;
+  }
+  .rail.open {
+    transform: none;
+  }
+  .mobile-toggle,
+  .scrim {
+    display: block;
+  }
+  .scrim {
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 19, 37, 0.5);
+    z-index: 7;
+  }
+  .topbar {
+    padding: 0 var(--space-3);
+  }
+  .content {
+    padding: var(--space-3);
+  }
+  .page-head h1 {
+    font-size: var(--text-xl);
+  }
+}

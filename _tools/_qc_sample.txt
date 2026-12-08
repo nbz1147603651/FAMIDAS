@@ -1,0 +1,140 @@
+===== file 文件与项目管理 (91) =====
+  语料: civilnx:27, api:25, gsd:15, civildesigner:11, pbim:9, designer:4
+   - [pbim         ] 3.2 模型准备                                   |                                          | 
+   - [api          ] 项目Project                                  | 文件Documents                              | 文件|项目|文件|项目
+   - [pbim         ] 3.4 系统操作                                   |                                          | 
+   - [designer     ] 帮助文件版本                                     | 帮助文件版本.html                              | 文件|文件
+   - [api          ] 管理Management                               | 项目Project                                | 项目|项目
+   - [civilnx      ] 导出 MIDAS 截面文件 (*.sec)                      | 工具 > 生成器 > midas GSD > 模型 > 导出 MIDAS 截面文 | 导出|文件|导出|文件
+   - [civilnx      ] 恢复                                         | 工具 > 生成器 > midas GSD > 编辑 > 恢复           | 恢复
+   - [pbim         ] 3.4.1 筛选模型（项目管理）                           |                                          | 项目管理|项目|项目
+===== gui 界面与交互 (97) =====
+  语料: civilnx:35, designer:24, api:18, civildesigner:9, gsd:9, pbim:2
+   - [api          ] 视图View                                     | 视图View                                   | 视图|视图|view
+   - [designer     ] 零件库-制图标准                                   | 桥台 > 板凳台 > 绘图设置                          | 图标|图标
+   - [civilnx      ] 显示自由面                                      | 结构 > 检查结构 > 显示自由面                        | 显示|显示
+   - [civilnx      ] 渲染视图                                       | 视图 > 渲染视图 > 渲染视图                         | 视图|视图
+   - [designer     ] 菜单与工具栏                                     | 软件介绍 > 界面组成                              | 工具栏|界面组成|菜单|工具栏
+   - [civildesigner] 2.2 选项                                     | 02. 模型 > 2.2 选项                          | 选项
+   - [civilnx      ] UCS,GCS                                    | 视图 > 栅格/捕捉 > UCS,GCS                     | 捕捉|视图|栅格|视图
+   - [civilnx      ] 消隐                                         | 视图 > 渲染视图 > 消隐                           | 视图|视图
+===== model 建模：结构与构件 (725) =====
+  语料: designer:403, civilnx:215, api:78, civildesigner:25, gsd:3, pdf:1
+   - [designer     ] 纵向布置                                       | 桥台 > 薄壁台 > 构造-设计方法                       | 桥台|构造|布置
+   - [api          ] 组合梁-钢[SECT]Composite - Steel               | 特性Properties > 截面特性Section Properties >  | 截面|梁|组合|section
+   - [api          ] 结构Structure                                |                                          | 结构|structure|结构
+   - [civilnx      ] 定义轴网                                       | 结构 > UCS/Plan > 定义轴网                     | 结构|结构
+   - [designer     ] 布置信息                                       | 桥台 > 板凳台 > 钢筋-标准件 > 台帽钢筋                 | 台帽|桥台|标准件|布置
+   - [designer     ] 大样信息                                       | 桥墩 > L形盖梁柱式墩 > 钢筋-标准件 > 墩柱钢筋             | 盖梁|墩柱|桥墩|标准件
+   - [designer     ] 墙式墩                                        | 桥墩 > 墙式墩                                 | 桥墩
+   - [api          ] 定义区域[MADO]Define Domain                    | 节点/单元Node/Element > 网格Mesh               | 单元|节点|网格|mesh
+===== prop 特性与材料 (136) =====
+  语料: civilnx:52, api:41, designer:22, civildesigner:12, gsd:9
+   - [civilnx      ] 定义Pushover铰特性值                             | Pushover > 定义Pushover铰特性值                | 特性|特性
+   - [civilnx      ] 分配非弹性铰                                     | 特性 > 塑性特性 > 分配非弹性铰                       | 塑性|弹性|特性|特性
+   - [api          ] Tendon Property                            | 结果Results > 分析结果Analysis result > 结果表格Re | 预应力|property|tendon
+   - [civilnx      ] 截面特性                                       | 特性 > 截面 > 截面特性                           | 截面特性|特性|特性
+   - [civilnx      ] 为什么非弹性铰屈服强度自动计算的结果中P1>P2？                  | 特性 > 塑性特性 > 常见问题解答 > 为什么非弹性铰屈服强度自动计算的结果中 | 塑性|弹性|特性|强度
+   - [civilnx      ] 如何输入不同间距的箍筋                                | 特性 > 截面 > 常见问题解答 > 如何输入不同间距的箍筋？          | 特性|特性
+   - [civilnx      ] 材料                                         | 工具 > 生成器 > midas GSD > 模型 > 材料           | 材料
+   - [civildesigner] 2.2.20 柱的纵向钢筋用量估算                          | 02. 设计原理（设计模块） > 2.2 JTG 3362-2018规范公路桥梁 | 钢筋
+===== load 荷载与工况 (215) =====
+  语料: api:112, civilnx:93, civildesigner:7, pbim:2, gsd:1
+   - [api          ] [MVHL]Vehicles - AASHTO Standard           | 荷载Load > 移动荷载Moving Load > 车辆Vehicles    | 荷载|车辆|移动荷载|load
+   - [civilnx      ] 初拉力体外类型荷载工况                                | 荷载 > 温度/预应力荷载 > 初拉力体外类型荷载工况              | 荷载|荷载工况|温度|工况
+   - [api          ] 移动荷载优化                                     | 荷载Load > 移动荷载Moving Load > 车道线/车道面Traffi | 荷载|车道|移动荷载|车道线
+   - [api          ] 体外力类型荷载[EXLD]External Type Load Case for P | 荷载Load > 预应力Prestress                    | 荷载|load|荷载
+   - [civilnx      ] 编辑柱荷载增大系数                                  | 设计 > RC设计 > 钢筋混凝土设计参数 > 编辑柱荷载增大系数        | 荷载|荷载
+   - [api          ] 压力荷载Pressure Load                          | 荷载Load > 静力荷载Static Loads                | 荷载|load|荷载
+   - [api          ] 车辆-横向移动荷载[MVHLtr]Vehicles - Transverse     | 荷载Load > 移动荷载Moving Load > 车辆Vehicles    | 荷载|车辆|移动荷载|load
+   - [civilnx      ] 压力荷载                                       | 荷载 > 荷载表格 > 压力荷载                         | 荷载|荷载
+===== boundary 边界、支承与连接 (90) =====
+  语料: civilnx:50, api:32, civildesigner:4, designer:3, gsd:1
+   - [api          ] 边界组[BNGR]Boundary Group                    | 项目Project > 组Group                       | 边界|边界|boundary|边界
+   - [civilnx      ] 设定梁端部刚域后，为什么梁截面偏心自动恢复到中心位置                 | 边界 > 常见问题解答 > 设定梁端部刚域后，为什么梁截面偏心自动恢复到中心位置 | 边界|偏心|边界|偏心
+   - [api          ] 刚域效果[PZEF]Panel Zone Effects               | 边界Boundary > 高级Advanced                  | 边界|边界|boundary|边界
+   - [civilnx      ] 支座沉降组                                      | 荷载 > 沉降/Misc. > 支座沉降组                    | 支座|支座
+   - [api          ] 释放/偏心Release/Offset                        | 边界Boundary                               | 边界|释放|偏心|边界
+   - [civilnx      ] 建立偏心单元                                     | 节点/单元 > 单元 > 建立偏心单元                      | 偏心|偏心
+   - [api          ] [HECB]Convection/Element Convection Bounda | 荷载Load > 水化热Heat of Hydration            | boundary
+   - [civilnx      ] 释放梁端约束                                     | 边界 > 释放/偏心 > 释放梁端约束                      | 边界|释放|偏心|约束
+===== analysis 分析与求解 (247) =====
+  语料: api:147, civilnx:98, civildesigner:1, designer:1
+   - [api          ] 静力荷载Static Loads                           | 荷载Load > 静力荷载Static Loads                | 静力|static
+   - [api          ] [RESULTGRAPHIC]Vibration Mode Shapes       | 结果Results > 分析结果Analysis result > 模态振型Mo | 分析|模态|分析|analysis
+   - [civilnx      ] 纤维截面分析结果                                   | 结果 > 时程分析结果 > 纤维截面分析结果                   | 分析|时程|分析|分析
+   - [api          ] 动力荷载Dynamic Loads                          | 荷载Load                                   | 动力|dynamic
+   - [api          ] 节点质量[NMAS]Nodal Masses                     | 荷载Load > 静力荷载Static Loads > 质量Masses     | 静力|质量|static|质量
+   - [api          ] Distributed                                | 结果Results > 时程分析Time History Analysis >  | 分析|时程|分析|analysis
+   - [api          ] Wall                                       | 结果Results > 时程分析Time History Analysis >  | 分析|时程|分析|analysis
+   - [civilnx      ] 沉降分析                                       | 荷载 > 沉降/Misc. > 沉降分析                     | 分析|分析|分析
+===== result 结果与后处理 (317) =====
+  语料: civilnx:158, api:141, civildesigner:12, pbim:3, gsd:2, designer:1
+   - [civilnx      ] RC设计结果图形                                   | 设计 > 公路/铁路RC设计 > RC设计结果图形                | 结果|图形|结果|图形
+   - [civildesigner] 5.1 相关曲线                                   |                                          | 曲线|曲线
+   - [civilnx      ] 如何仅显示超过某个应力水平的单元的应力图                       | 结果 > 结果 > 常见问题解答 > 如何仅显示超过某个应力水平的单元的应力图？ | 应力|应力图|结果|结果
+   - [api          ] Plane Strain Stress(Global)                | 结果Results > 分析结果Analysis result > 结果表格Re | 结果表|应变|表格|结果
+   - [civilnx      ] RC柱-混凝土主拉应力验算                              | 设计 > 公路/铁路RC设计 > 铁路RC柱设计结果 > RC柱-混凝土主拉应力 | 应力|拉应力|结果|结果
+   - [civilnx      ] 反力                                         | 结果 > 结果 > 反力 > 反力                        | 反力|结果|结果|反力
+   - [civilnx      ] 进行动力弹塑性分析，选择“分布铰”时，怎样查看弯矩-曲率的关系曲线          | 结果 > 时程分析结果 > 常见问题解答 > 进行动力弹塑性分析，选择“分布铰” | 弯矩|结果|查看|曲线
+   - [api          ] Tendon Elongation                          | 结果Results > 分析结果Analysis result > 结果表格Re | 结果表|应力|表格|结果
+===== design 设计验算与规范 (413) =====
+  语料: civildesigner:286, civilnx:83, designer:35, api:6, pbim:2, gsd:1
+   - [designer     ] 基础设计                                       | 桥台 > 桩柱台 > 构造-设计方法                       | 设计|设计
+   - [civilnx      ] PSC梁-混凝土法向应力验算（传力锚固阶段）                     | PSC设计 > 铁路PSC梁设计结果表格 > PSC梁-混凝土法向应力验算（传力 | 验算|应力验算|设计|设计
+   - [civildesigner] 2.7.1 桥墩强度验算                               | 02. 设计原理（设计模块） > 2.7 JTG/T 2231-01-2020规 | 验算|规范|抗震设计|设计原理
+   - [civildesigner] 2.5.3 混凝土压应力验算（RC梁）                        | 02. 设计原理（设计模块） > 2.5 TB 10092-2017 铁路桥涵混 | 验算|规范|设计原理|设计规范
+   - [civildesigner] 2.6.8 支座厚度验算（板式橡胶支座）                       | 02. 设计原理（设计模块） > 2.6 JTG/T B02-01-2008规范 | 验算|规范|抗震设计|设计原理
+   - [civilnx      ] 使用阶段斜截面抗裂验算                                | PSC设计 > 公路PSC梁设计结果表格 > 使用阶段斜截面抗裂验算       | 验算|抗裂|设计|设计
+   - [civilnx      ] 设计弯距放大系数                                   | 设计 > 共同参数 > 设计弯距放大系数                     | 设计|设计
+   - [civildesigner] 3.4.1.6 JTG/T B02-01-2008、JTG/T 2231-01-20 | 03. 设计 > 3.4 设计变量 > 3.4.1 参数 > 3.4.1.6 J | 规范|设计|设计
+===== draw 出图、工程量与模型交换 (17) =====
+  语料: designer:15, civilnx:2
+   - [civilnx      ] 生成图元文件                                     | 文件 > 生成图元文件                              | 图元|图元
+   - [designer     ] 绘图设置-桥位图                                   | 总体图纸                                     | 图纸|图纸
+   - [designer     ] 三维基础资料说明                                   | 三维（BIM）                                  | bim|三维
+   - [designer     ] 图框                                         | 图册、图号、图框                                 | 图号|图框|图册|图号
+   - [designer     ] 桩位坐标表                                      | 总体图纸                                     | 图纸|图纸
+   - [designer     ] 图号                                         | 图册、图号、图框                                 | 图号|图框|图册|图号
+   - [designer     ] 图册出图                                       | 图册、图号、图框                                 | 出图|图号|图框|图册
+   - [designer     ] 出图方式                                       | 图册、图号、图框                                 | 出图|图号|图框|图册
+===== api Open API 与二次开发 (24) =====
+  语料: api:20, civilnx:1, civildesigner:1, pbim:1, designer:1
+   - [pbim         ] 3.4.3 设置控制参数（主控数据）                         |                                          | 参数
+   - [api          ] API                                        | API 补充知识                                 | api|api|api
+   - [api          ] WebSocket API                              | API 补充知识                                 | api|websocket|api|api
+   - [api          ] API 补充知识                                   |                                          | api|api|api
+   - [api          ] MIDAS API 总体概况与应用场景                        | 入门学习 - 必修课⭐⭐⭐                            | api|api|api
+   - [api          ] 第一次尝试MIDAS CIVIL API ⭐⭐⭐                   | 入门学习 - 必修课⭐⭐⭐                            | api|api|api
+   - [api          ] JSON手册-英文版（实时更新）⭐                          |                                          | json|json
+   - [api          ] MIDAS API运行原理                              | 入门学习 - 必修课⭐⭐⭐                            | api|api|api
+===== tools 工具、插件与自动化 (18) =====
+  语料: civilnx:9, api:5, civildesigner:4
+   - [civildesigner] 5.8 横向分布系数                                 | 05. 工具 > 5.8 横向分布系数                      | 工具|工具
+   - [civilnx      ] 批处理                                        | 分析 > 运行 > 批处理                            | 批处理
+   - [api          ] midas官方GH插件                                | 多样的编程语言                                  | 插件|插件
+   - [civildesigner] 1.2.3 工具条                                  | 01. 概要 > 1.2 主界面及主菜单介绍 > 1.2.3 工具条       | 工具|工具
+   - [civilnx      ] 用户自定义                                      | 工具 > 生成器 > 用户自定义                         | 用户自定义|工具|工具
+   - [civilnx      ] 全屏                                         | 工具 > 生成器 > 全屏                            | 工具|工具
+   - [civilnx      ] 单位体系                                       | 工具 > 设置 > 单位体系                           | 工具|工具
+   - [api          ] 工具Apps                                     |                                          | 工具|工具
+===== arch 程序架构与内部实现 (226) =====
+  语料: arch:225, civildesigner:1
+   - [arch         ] pe_模块清单                                    | PE 模块清单（机器可读）                            | 模块|pe|模块
+   - [arch         ] AWP2.dll                                   | 自研模块全量导出符号（合计 202,899 个符号）               | 导出符号|自研|模块|dll
+   - [arch         ] GWTendon.dll                               | 自研模块全量导出符号（合计 202,899 个符号）               | 导出符号|自研|模块|dll
+   - [arch         ] THXibu.dll                                 | 自研模块全量导出符号（合计 202,899 个符号）               | 导出符号|自研|模块|dll
+   - [arch         ] HCurveAlgor.dll                            | 自研模块全量导出符号（合计 202,899 个符号）               | 导出符号|自研|模块|dll
+   - [arch         ] BridgeCalculation.dll                      | 自研模块全量导出符号（合计 202,899 个符号）               | 导出符号|自研|模块|dll
+   - [arch         ] THGraphOutputLib.dll                       | 自研模块全量导出符号（合计 202,899 个符号）               | 导出符号|自研|模块|dll
+   - [arch         ] TH3DGraphLib.dll                           | 自研模块全量导出符号（合计 202,899 个符号）               | 导出符号|自研|模块|dll
+===== intro 概述、流程与入门 (31) =====
+  语料: designer:18, civilnx:4, pbim:4, civildesigner:3, gsd:1, pdf:1
+   - [civildesigner] 1.1 Civil Designer介绍                       | 01. 概要 > 1.1 Civil Designer介绍            | 概要|介绍
+   - [designer     ] 软件介绍                                       | 软件介绍                                     | 介绍
+   - [designer     ] 版本说明                                       | 软件介绍 > 系统概述                              | 概述|介绍|说明
+   - [designer     ] 2_软件介绍                                     | 章节合并                                     | 介绍
+   - [designer     ] 历来版本主要升级内容                                 | 历来版本主要升级内容简介.html                        | 简介
+   - [designer     ] 操作流程介绍                                     | 三维（BIM）                                  | 流程|介绍
+   - [civildesigner] Part 1 Civil Designer基本操作                  | Part 1 Civil Designer基本操作                | 基本操作
+   - [designer     ] V2026新版本更新介绍                               | V2026新版本更新介绍.html                        | 新版本|更新介绍|介绍

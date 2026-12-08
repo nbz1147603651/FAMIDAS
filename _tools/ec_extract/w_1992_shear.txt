@@ -1,0 +1,138 @@
+### ANCHOR ^6\.1 Bending with or without axial force  (recon line 2325)
+EN 1992-1-1:2004 (E)  
+SECTION 6   ULTIMATE LIMIT STATES (ULS) 
+6.1 Bending with or without axial force 
+(1)P  This section applies to undisturbed regions of beams, slabs and similar types of members 
+for which sections remain approximately plane before and after loading. The discontinuity 
+regions of beams and other members in which plane sections do not remain plane may be 
+designed and detailed according to 6.5. 
+(2)P  When determining the ultimate moment resistance of reinforced or prestressed concrete 
+cross-sections, the following assumptions are made: 
+-   plane sections remain plane. 
+-   the strain in bonded reinforcement or bonded prestressing tendons, whether in tension or   
+in compression, is the same as that in the surrounding concrete. 
+-   the tensile strength of the concrete is ignored. 
+-   the stresses in the concrete in compression are derived from the design stress/strain 
+relationship given in 3.1.7. 
+-   the stresses in the reinforcing or prestressing steel are derived from the design curves in 
+3.2 (Figure 3.8) and 3.3 (Figure 3.10). 
+-   the initial strain in prestressing tendons is taken into account when assessing the 
+stresses in the tendons.
+(3)P  The compressive strain in the concrete shall be limited to _cu2ε, or _cu3ε, depending on the 
+stress-strain diagram used, see 3.1.7 and Table 3.1. The strains in the reinforcing steel and the 
+prestressing steel shall be limited to _udε (where applicable); see 3.2.7 (2) and 3.3.6 (7) 
+respectively.  
+(4)   For cross-sections with symmetrical reinforcement loaded by the compression force it is 
+necessary to assume the minimum eccentricity, e_0 = h/30 but not less than 20 mm where h is 
+the depth of the section. 
+(5)   In parts of cross-sections which are subjected to approximately concentric loading (e/h < 
+0,1), such as compression flanges of box girders, the mean compressive strain in that part of 
+the section should be limited to _c2ε (or _c3ε if the bilinear relation of Figure 3.4 is used).  
+(6)  The possible range of strain distributions is shown in Figure 6.1. 
+(7)  For prestressed members with permanently unbonded tendons see 5.10.8. 
+(8)  For external prestressing tendons the strain in the prestressing steel between two 
+subsequent contact points (anchors or deviation saddles) is assumed to be constant. The strain 
+in the prestressing steel is then equal to the initial strain, realised just after completion of the 
+prestressing operation, increased by the strain resulting from the structural deformation 
+between the contact areas considered. See also 5.10.
+83 
+
+===== PDF p88 (printed p84) =====
+EN 1992-1-1:2004 (E)
+(1- ^{c2}ε/^{cu2}ε)h
+(1- ^{or}^{c3}ε/^{cu3}ε)h
+ B 
+A
+s2
+d
+ C 
+h
+∆ε^{p}
+ε
+p(0)
+A^{p}
+ A 
+A
+s1
+εεε
+ε^{y}
+ε^{s ,}^{p}ε^{c}
+ε
+0^{ud}^{c2}
+(ε    )  ^{cu2}_{cu3}
+(ε   )  _{c3}
+
+### ANCHOR NOT FOUND: ^6\.2\.2 Members not requiring design shear reinforcement
+### ANCHOR ^6\.2\.3 Members requiring design shear reinforcement  (recon line 2548)
+===== PDF p92 (printed p88) =====
+EN 1992-1-1:2004 (E)
+6.2.3 Members requiring design shear reinforcement 
+(1)  The design of members with shear reinforcement is based on a truss model (Figure 6.5). 
+Limiting values for the angle θ of the inclined struts in the web are given in 6.2.3 (2).  
+In Figure 6.5 the following notations are shown: 
+αis the angle between shear reinforcement and the beam axis perpendicular to the 
+shear force (measured positive as shown in Figure 6.5) 
+θis the angle between the concrete compression strut and the beam axis 
+perpendicular to the shear force 
+F_td is the design value of the tensile force in the longitudinal reinforcement 
+F_cd is the design value of the concrete compression force in the direction of the 
+longitudinal member axis. 
+b_w is the minimum width between tension and compression chords 
+zis the inner lever arm, for a member with constant depth, corresponding to the 
+bending moment in the element under consideration. In the shear analysis of 
+reinforced concrete without axial force, the approximate value z = 0,9d may normally 
+be used.  
+In elements with inclined prestressing tendons, longitudinal reinforcement at the tensile chord 
+should be provided to carry the longitudinal tensile force due to shear defined in (3). 
+ A 
+ B 
+V(cot θ - cotα)
+F
+cd
+M
+α½ zN
+θ
+d
+z = 0.9d
+V
+½ z
+V
+F
+td
+ C 
+s
+ D 
+ A  - compression chord,   B  - struts,   C  - tensile chord,   D  - shear reinforcement 
+b
+b^{w}_w
+Figure 6.5:  Truss model and notation for shear reinforced members 
+(2)  The angle θshould be limited. 
+Note:  The limiting values of cotθ  for use in a Country may be found in its National Annex.  The recommended 
+limits are given in Expression (6.7N). 
+1 ≤ cotθ≤ 2,5     (6.7N) 
+88 
+
+===== PDF p93 (printed p89) =====
+EN 1992-1-1:2004 (E)  
+ (3)  For members with vertical shear reinforcement, the shear resistance, V_Rd is the smaller 
+value of: 
+A
+V=^{sw}zfcotθ               (6.8) 
+s^{Rd,s}^{ywd}
+Note:  If Expression (6.10) is used the value of f_ywd should be reduced to 0,8 f_ywk in Expression (6.8) 
+and 
+V_Rd,max = _cw αb_w z _1ν f_cd/(cotθ + tanθ )      (6.9) 
+where: 
+A_swis the cross-sectional area of the shear reinforcement 
+sis the spacing of the stirrups 
+f_ywd is thedesign yield strength of the shear reinforcement 
+ν_1is a strength reduction factor for concrete cracked in shear 
+α_cwis a coefficient taking account of the state of the stress in the compression chord  
+Note 1:  The value of _1νand_cwαfor use in a Country may be found in its National Annex. The recommended 
+value of _1νis ν(see Expression (6.6N)).
+Note 2:  If the design stress of the shear reinforcement is below 80% of the characteristic yield stress f_yk, _1ν
+may be taken as:  
+ν_1 = 0,6                              for f_ck≤ 60 MPa             (6.10.aN) 
+ν_1= 0,9 – f_ck /200 > 0,5     for f_ck≥ 60 MPa             (6.10.bN) 
+Note 3:  The recommended value of _cwαis as follows: 
+1  for non-prestressed structures 

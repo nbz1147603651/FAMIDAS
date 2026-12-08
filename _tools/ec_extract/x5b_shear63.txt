@@ -1,0 +1,135 @@
+===== PDF p92 (printed p88) =====
+EN 1992-1-1:2004 (E)
+6.2.3 Members requiring design shear reinforcement 
+(1)  The design of members with shear reinforcement is based on a truss model (Figure 6.5). 
+Limiting values for the angle θ of the inclined struts in the web are given in 6.2.3 (2).  
+In Figure 6.5 the following notations are shown: 
+αis the angle between shear reinforcement and the beam axis perpendicular to the 
+shear force (measured positive as shown in Figure 6.5) 
+θis the angle between the concrete compression strut and the beam axis 
+perpendicular to the shear force 
+F_td is the design value of the tensile force in the longitudinal reinforcement 
+F_cd is the design value of the concrete compression force in the direction of the 
+longitudinal member axis. 
+b_w is the minimum width between tension and compression chords 
+zis the inner lever arm, for a member with constant depth, corresponding to the 
+bending moment in the element under consideration. In the shear analysis of 
+reinforced concrete without axial force, the approximate value z = 0,9d may normally 
+be used.  
+In elements with inclined prestressing tendons, longitudinal reinforcement at the tensile chord 
+should be provided to carry the longitudinal tensile force due to shear defined in (3). 
+ A 
+ B 
+V(cot θ - cotα)
+F
+cd
+M
+α½ zN
+θ
+d
+z = 0.9d
+V
+½ z
+V
+F
+td
+ C 
+s
+ D 
+ A  - compression chord,   B  - struts,   C  - tensile chord,   D  - shear reinforcement 
+b
+b^{w}_w
+Figure 6.5:  Truss model and notation for shear reinforced members 
+(2)  The angle θshould be limited. 
+Note:  The limiting values of cotθ  for use in a Country may be found in its National Annex.  The recommended 
+limits are given in Expression (6.7N). 
+1 ≤ cotθ≤ 2,5     (6.7N) 
+88 
+
+===== PDF p93 (printed p89) =====
+EN 1992-1-1:2004 (E)  
+ (3)  For members with vertical shear reinforcement, the shear resistance, V_Rd is the smaller 
+value of: 
+A
+V=^{sw}zfcotθ               (6.8) 
+s^{Rd,s}^{ywd}
+Note:  If Expression (6.10) is used the value of f_ywd should be reduced to 0,8 f_ywk in Expression (6.8) 
+and 
+V_Rd,max = _cw αb_w z _1ν f_cd/(cotθ + tanθ )      (6.9) 
+where: 
+A_swis the cross-sectional area of the shear reinforcement 
+sis the spacing of the stirrups 
+f_ywd is thedesign yield strength of the shear reinforcement 
+ν_1is a strength reduction factor for concrete cracked in shear 
+α_cwis a coefficient taking account of the state of the stress in the compression chord  
+Note 1:  The value of _1νand_cwαfor use in a Country may be found in its National Annex. The recommended 
+value of _1νis ν(see Expression (6.6N)).
+Note 2:  If the design stress of the shear reinforcement is below 80% of the characteristic yield stress f_yk, _1ν
+may be taken as:  
+ν_1 = 0,6                              for f_ck≤ 60 MPa             (6.10.aN) 
+ν_1= 0,9 – f_ck /200 > 0,5     for f_ck≥ 60 MPa             (6.10.bN) 
+Note 3:  The recommended value of _cwαis as follows: 
+1  for non-prestressed structures 
+(1 + _cpσ/f_cd) for 0 < _cpσ≤ 0,25 f_cd            (6.11.aN) 
+1,25 for 0,25 f_cd < _cpσ≤ 0,5 f_cd            (6.11.bN) 
+2,5 (1 - _cpσ/f_cd) for 0,5 f_cd < _cpσ < 1,0 f_cd            (6.11.cN) 
+where: 
+σ_cp  is the mean compressive stress, measured positive, in the concrete due to the design axial force.  
+This should be obtained by averaging it over the concrete section taking account of the reinforcement.  
+The value of _cpσ need not be calculated at a distance less than 0.5d cot θ  from the edge of the support. 
+Note 4:  The maximum effective cross-sectional area of the shear reinforcement, A_sw,max, for cotθ =1 is given 
+by: 
+Af
+≤αν
+sw,maxywd1
+f
+             (6.12)_{1}
+2cwcd
+bs
+w
+(4)   For members with inclined shear reinforcement, the shear resistance is the smaller value of 
+A
+V=^{sw}zf(cotθ+cotα)sinα  (6.13) 
+s^{Rd,s}^{ywd}
+and 
+V_{Rd,max}=_{cw}αb_{w}z_{1}νf_{cd}(cotθ+cotα)/(1+cot^{2}θ)  (6.14) 
+Note:  The maximum effective shear reinforcement, A_sw,max for cotθ =1 follows from:  
+αν
+Aff
+1
+≤
+sw,maxywd2cw1cd
+  (6.15) 
+sin_{w}α
+bs
+89 
+
+===== PDF p94 (printed p90) =====
+EN 1992-1-1:2004 (E)
+(5)  In regions where there is no discontinuity of V_Ed (e.g. for uniformly distributed loading) the 
+shear reinforcement in any length increment l =  z (cot θ + cot α) may be calculated using the 
+smallest value of V_Ed in the increment. 
+(6)  Where the web contains grouted ducts with a diameter φ > b_w/8 the shear resistance V_Rd,max
+should be calculated on the basis of a nominal web thickness given by: 
+b_w,nom = b_w - 0,5Σφ(6.16) 
+where φ is the outer diameter of the duct and Σφ  is determined for the most unfavourable 
+level. 
+For grouted metal ducts with φ≤b_w /8,  b_w,nom = b_w
+For non-grouted ducts, grouted plastic ducts and unbonded tendons the nominal web thickness 
+is: 
+b_w,nom = b_w - 1,2 Σφ  (6.17) 
+The value 1,2 in Expression (6.17) is introduced to take account of splitting of the concrete 
+struts due to transverse tension. If adequate transverse reinforcement is provided this value 
+may be reduced to 1,0. 
+(7)  The additional tensile force, ∆F_td, in the longitudinal reinforcement due to shear V_Ed may be 
+calculated from: 
+∆F_td= 0,5 V_Ed (cot θ  - cot α )    (6.18) 
+(M_Ed/z)+ ∆F_td should be taken not greater than M_Ed,max/z, where M_Ed,maxis the maximum 
+moment along the beam. 
+(8)  For members with loads applied on the upper side within a distance 0,5d≤a_v≤ 2,0d the 
+contribution of this load to the shear force V_Edmay be reduced by β = a_v/2d. 
+The shear force V_Ed, calculated in this way, should satisfy the condition 
+V_Ed≤A_sw⋅f_ywd sin α             (6.19) 
+where  A_sw⋅f_ywd is the resistance of the shear reinforcement crossing the inclined shear crack 
+between the loaded areas (see Figure 6.6). Only the shear reinforcement within the central 
+0,75 a_v should be taken into account. The reduction by β should only be applied for 

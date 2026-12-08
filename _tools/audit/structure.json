@@ -1,0 +1,1825 @@
+{
+  "backend": {
+    "module_count": 85,
+    "loc": 20121,
+    "third_party": [
+      "__future__",
+      "argparse",
+      "ast",
+      "base64",
+      "bisect",
+      "collections",
+      "common",
+      "contextlib",
+      "copy",
+      "csv",
+      "d8path",
+      "dataclasses",
+      "datetime",
+      "ezdxf",
+      "fitz",
+      "functools",
+      "hashlib",
+      "hec",
+      "html",
+      "http",
+      "io",
+      "itertools",
+      "jinja2",
+      "json",
+      "locale",
+      "logging",
+      "math",
+      "matplotlib",
+      "mimetypes",
+      "numpy",
+      "operator",
+      "os",
+      "osgeo",
+      "pathlib",
+      "processing",
+      "qgis",
+      "re",
+      "shapely",
+      "shutil",
+      "signal",
+      "sqlite3",
+      "subprocess",
+      "sys",
+      "tempfile",
+      "threading",
+      "time",
+      "traceback",
+      "typing",
+      "urllib",
+      "uuid",
+      "webbrowser",
+      "winreg",
+      "xml",
+      "zipfile"
+    ],
+    "per_module_third_party": {
+      "famidas.assembly.bridge": [
+        "__future__",
+        "math"
+      ],
+      "famidas.assembly.project": [
+        "__future__",
+        "json",
+        "pathlib"
+      ],
+      "famidas.benchmark": [
+        "__future__",
+        "itertools",
+        "math"
+      ],
+      "famidas.bridge_doctor": [
+        "bisect",
+        "itertools",
+        "math",
+        "pathlib"
+      ],
+      "famidas.codes": [
+        "__future__"
+      ],
+      "famidas.codes.aashto": [
+        "__future__"
+      ],
+      "famidas.codes.bearings": [
+        "__future__",
+        "math"
+      ],
+      "famidas.codes.china": [
+        "__future__"
+      ],
+      "famidas.codes.eurocode": [
+        "__future__"
+      ],
+      "famidas.codes.eurocode.g1": [
+        "__future__",
+        "math"
+      ],
+      "famidas.codes.eurocode.g2": [
+        "__future__",
+        "math"
+      ],
+      "famidas.core.formula": [
+        "__future__",
+        "dataclasses"
+      ],
+      "famidas.core.provenance": [
+        "__future__",
+        "dataclasses"
+      ],
+      "famidas.core.section_fibre": [
+        "__future__",
+        "dataclasses",
+        "math"
+      ],
+      "famidas.core.units": [
+        "__future__",
+        "math"
+      ],
+      "famidas.designer_directory": [
+        "collections",
+        "contextlib",
+        "hashlib",
+        "json",
+        "math",
+        "pathlib",
+        "re",
+        "sqlite3",
+        "xml",
+        "zipfile"
+      ],
+      "famidas.drawing_geometry": [
+        "collections",
+        "ezdxf",
+        "hashlib",
+        "math",
+        "pathlib",
+        "re",
+        "shapely"
+      ],
+      "famidas.euro": [
+        "__future__",
+        "itertools",
+        "math"
+      ],
+      "famidas.euro_convert": [
+        "__future__",
+        "copy"
+      ],
+      "famidas.geometry": [
+        "ast",
+        "math",
+        "operator"
+      ],
+      "famidas.hydro.api": [
+        "__future__",
+        "csv",
+        "io",
+        "json",
+        "mimetypes",
+        "os",
+        "pathlib"
+      ],
+      "famidas.hydro.contracts": [
+        "__future__",
+        "csv",
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "json",
+        "math",
+        "pathlib",
+        "re",
+        "typing"
+      ],
+      "famidas.hydro.envprobe": [
+        "__future__",
+        "dataclasses",
+        "json",
+        "locale",
+        "os",
+        "pathlib",
+        "re",
+        "shutil",
+        "subprocess",
+        "sys",
+        "time"
+      ],
+      "famidas.hydro.gis.runner": [
+        "__future__",
+        "dataclasses",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "subprocess",
+        "time"
+      ],
+      "famidas.hydro.gis.scripts.common": [
+        "__future__",
+        "hashlib",
+        "json",
+        "math",
+        "numpy",
+        "os",
+        "osgeo",
+        "pathlib",
+        "processing",
+        "qgis",
+        "sys"
+      ],
+      "famidas.hydro.gis.scripts.d8path": [
+        "__future__",
+        "math",
+        "numpy"
+      ],
+      "famidas.hydro.gis.scripts.drainage_probe": [
+        "__future__",
+        "common",
+        "numpy",
+        "os",
+        "pathlib",
+        "sys"
+      ],
+      "famidas.hydro.gis.scripts.make_dem": [
+        "__future__",
+        "common",
+        "numpy",
+        "os",
+        "osgeo",
+        "pathlib",
+        "sys"
+      ],
+      "famidas.hydro.gis.scripts.s01_terrain": [
+        "__future__",
+        "common",
+        "numpy",
+        "os",
+        "pathlib",
+        "sys"
+      ],
+      "famidas.hydro.gis.scripts.s02_drainage": [
+        "__future__",
+        "common",
+        "numpy",
+        "os",
+        "pathlib",
+        "sys",
+        "time"
+      ],
+      "famidas.hydro.gis.scripts.s03_outlets": [
+        "__future__",
+        "common",
+        "numpy",
+        "os",
+        "pathlib",
+        "sys"
+      ],
+      "famidas.hydro.gis.scripts.s04_basins": [
+        "__future__",
+        "common",
+        "numpy",
+        "os",
+        "pathlib",
+        "qgis",
+        "sys",
+        "time"
+      ],
+      "famidas.hydro.gis.scripts.s05_characteristics": [
+        "__future__",
+        "common",
+        "d8path",
+        "numpy",
+        "os",
+        "pathlib",
+        "qgis",
+        "sys"
+      ],
+      "famidas.hydro.gis.stages": [
+        "__future__",
+        "math",
+        "pathlib",
+        "re"
+      ],
+      "famidas.hydro.gis.synthetic": [
+        "__future__",
+        "csv",
+        "math",
+        "numpy",
+        "pathlib"
+      ],
+      "famidas.hydro.hms": [
+        "__future__"
+      ],
+      "famidas.hydro.hms.dss": [
+        "__future__",
+        "re"
+      ],
+      "famidas.hydro.hms.jython._common": [
+        "datetime",
+        "hec",
+        "json",
+        "os",
+        "sys"
+      ],
+      "famidas.hydro.hms.launcher": [
+        "__future__",
+        "datetime",
+        "json",
+        "os",
+        "pathlib",
+        "subprocess",
+        "tempfile",
+        "time"
+      ],
+      "famidas.hydro.hms.project_writer": [
+        "__future__",
+        "datetime",
+        "re"
+      ],
+      "famidas.hydro.hms.stages": [
+        "__future__",
+        "datetime",
+        "math",
+        "pathlib",
+        "re"
+      ],
+      "famidas.hydro.layout": [
+        "__future__",
+        "pathlib"
+      ],
+      "famidas.hydro.numerics": [
+        "__future__",
+        "datetime",
+        "math"
+      ],
+      "famidas.hydro.pipeline": [
+        "__future__",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib",
+        "shutil",
+        "sys",
+        "threading",
+        "traceback",
+        "uuid"
+      ],
+      "famidas.hydro.processes": [
+        "__future__",
+        "os",
+        "signal",
+        "subprocess",
+        "threading",
+        "time"
+      ],
+      "famidas.hydro.report": [
+        "__future__",
+        "hashlib",
+        "json",
+        "math",
+        "pathlib"
+      ],
+      "famidas.hydro.report.figures": [
+        "__future__",
+        "datetime",
+        "json",
+        "math",
+        "matplotlib",
+        "pathlib"
+      ],
+      "famidas.hydro.report.release": [
+        "__future__",
+        "datetime",
+        "hashlib",
+        "json"
+      ],
+      "famidas.hydro.report.render": [
+        "__future__",
+        "datetime",
+        "fitz",
+        "jinja2",
+        "pathlib",
+        "re",
+        "shutil",
+        "subprocess"
+      ],
+      "famidas.hydro.report.stages": [
+        "__future__"
+      ],
+      "famidas.hydro.report.summarise": [
+        "__future__",
+        "datetime",
+        "math"
+      ],
+      "famidas.hydro.report.validate": [
+        "__future__",
+        "dataclasses",
+        "datetime",
+        "math"
+      ],
+      "famidas.hydro.stage": [
+        "__future__",
+        "dataclasses",
+        "logging",
+        "pathlib",
+        "typing"
+      ],
+      "famidas.hydro.store": [
+        "__future__",
+        "contextlib",
+        "datetime",
+        "json",
+        "pathlib",
+        "sqlite3"
+      ],
+      "famidas.ingest.designer_actions": [
+        "__future__"
+      ],
+      "famidas.ingest.materials": [
+        "__future__",
+        "re"
+      ],
+      "famidas.ingest.workplane": [
+        "__future__",
+        "math"
+      ],
+      "famidas.latex_report": [
+        "__future__",
+        "collections",
+        "datetime",
+        "jinja2",
+        "matplotlib",
+        "pathlib",
+        "re",
+        "shutil",
+        "subprocess",
+        "tempfile"
+      ],
+      "famidas.midas": [
+        "collections"
+      ],
+      "famidas.midas_geometry": [
+        "json",
+        "math",
+        "re"
+      ],
+      "famidas.midas_io": [
+        "datetime",
+        "json",
+        "math",
+        "os",
+        "pathlib",
+        "re",
+        "threading",
+        "urllib",
+        "uuid",
+        "winreg"
+      ],
+      "famidas.midas_loads": [
+        "math"
+      ],
+      "famidas.model": [
+        "copy",
+        "itertools",
+        "math"
+      ],
+      "famidas.project_codes": [
+        "math"
+      ],
+      "famidas.report": [
+        "base64",
+        "collections",
+        "datetime",
+        "html",
+        "json",
+        "math",
+        "pathlib"
+      ],
+      "famidas.section_checks": [
+        "__future__",
+        "math"
+      ],
+      "famidas.server": [
+        "__future__",
+        "argparse",
+        "http",
+        "json",
+        "logging",
+        "os",
+        "pathlib",
+        "shutil",
+        "threading",
+        "urllib",
+        "webbrowser"
+      ],
+      "famidas.solver.bridge_loads": [
+        "__future__"
+      ],
+      "famidas.solver.bridge_run": [
+        "__future__"
+      ],
+      "famidas.solver.combinations": [
+        "__future__"
+      ],
+      "famidas.solver.midas_bridge": [
+        "__future__",
+        "collections",
+        "json",
+        "math"
+      ],
+      "famidas.source": [
+        "hashlib",
+        "json",
+        "math",
+        "pathlib"
+      ],
+      "famidas.survey": [
+        "csv",
+        "io",
+        "itertools"
+      ],
+      "famidas.verification": [
+        "bisect",
+        "collections",
+        "itertools",
+        "math",
+        "re"
+      ],
+      "famidas.workspace": [
+        "__future__",
+        "contextlib",
+        "datetime",
+        "functools",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "sqlite3",
+        "uuid"
+      ]
+    },
+    "orphans": [
+      {
+        "module": "famidas.benchmark",
+        "file": "backend/famidas/benchmark.py",
+        "size": 6428,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.bridge_doctor",
+        "file": "backend/famidas/bridge_doctor.py",
+        "size": 20345,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.codes.bearings",
+        "file": "backend/famidas/codes/bearings.py",
+        "size": 8614,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.core.formula",
+        "file": "backend/famidas/core/formula.py",
+        "size": 16307,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.designer_directory",
+        "file": "backend/famidas/designer_directory.py",
+        "size": 11794,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.drawing_geometry",
+        "file": "backend/famidas/drawing_geometry.py",
+        "size": 6030,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.euro_convert",
+        "file": "backend/famidas/euro_convert.py",
+        "size": 25752,
+        "textual_test_hit": true
+      },
+      {
+        "module": "famidas.geometry",
+        "file": "backend/famidas/geometry.py",
+        "size": 4089,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro",
+        "file": "backend/famidas/hydro/__init__.py",
+        "size": 502,
+        "textual_test_hit": true
+      },
+      {
+        "module": "famidas.hydro.api",
+        "file": "backend/famidas/hydro/api.py",
+        "size": 10867,
+        "textual_test_hit": true
+      },
+      {
+        "module": "famidas.hydro.envprobe",
+        "file": "backend/famidas/hydro/envprobe.py",
+        "size": 13591,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.runner",
+        "file": "backend/famidas/hydro/gis/runner.py",
+        "size": 8651,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts",
+        "file": "backend/famidas/hydro/gis/scripts/__init__.py",
+        "size": 291,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.common",
+        "file": "backend/famidas/hydro/gis/scripts/common.py",
+        "size": 12704,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.d8path",
+        "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+        "size": 6910,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.drainage_probe",
+        "file": "backend/famidas/hydro/gis/scripts/drainage_probe.py",
+        "size": 2570,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.make_dem",
+        "file": "backend/famidas/hydro/gis/scripts/make_dem.py",
+        "size": 1889,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s01_terrain",
+        "file": "backend/famidas/hydro/gis/scripts/s01_terrain.py",
+        "size": 7884,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s02_drainage",
+        "file": "backend/famidas/hydro/gis/scripts/s02_drainage.py",
+        "size": 7625,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s03_outlets",
+        "file": "backend/famidas/hydro/gis/scripts/s03_outlets.py",
+        "size": 4918,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s04_basins",
+        "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+        "size": 9442,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s05_characteristics",
+        "file": "backend/famidas/hydro/gis/scripts/s05_characteristics.py",
+        "size": 11563,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.stages",
+        "file": "backend/famidas/hydro/gis/stages.py",
+        "size": 43150,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.gis.synthetic",
+        "file": "backend/famidas/hydro/gis/synthetic.py",
+        "size": 21864,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.dss",
+        "file": "backend/famidas/hydro/hms/dss.py",
+        "size": 6159,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.jython",
+        "file": "backend/famidas/hydro/hms/jython/__init__.py",
+        "size": 257,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.jython._common",
+        "file": "backend/famidas/hydro/hms/jython/_common.py",
+        "size": 4789,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.jython.catalog",
+        "file": "backend/famidas/hydro/hms/jython/catalog.py",
+        "size": 3231,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.jython.compute",
+        "file": "backend/famidas/hydro/hms/jython/compute.py",
+        "size": 3052,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.jython.extract",
+        "file": "backend/famidas/hydro/hms/jython/extract.py",
+        "size": 3750,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.jython.write_rain",
+        "file": "backend/famidas/hydro/hms/jython/write_rain.py",
+        "size": 5944,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.launcher",
+        "file": "backend/famidas/hydro/hms/launcher.py",
+        "size": 6783,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.project_writer",
+        "file": "backend/famidas/hydro/hms/project_writer.py",
+        "size": 16948,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.hms.stages",
+        "file": "backend/famidas/hydro/hms/stages.py",
+        "size": 74747,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.layout",
+        "file": "backend/famidas/hydro/layout.py",
+        "size": 3663,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.numerics",
+        "file": "backend/famidas/hydro/numerics.py",
+        "size": 5892,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.pipeline",
+        "file": "backend/famidas/hydro/pipeline.py",
+        "size": 21539,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.processes",
+        "file": "backend/famidas/hydro/processes.py",
+        "size": 3576,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "size": 24909,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.report.release",
+        "file": "backend/famidas/hydro/report/release.py",
+        "size": 11981,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.report.render",
+        "file": "backend/famidas/hydro/report/render.py",
+        "size": 15325,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.report.stages",
+        "file": "backend/famidas/hydro/report/stages.py",
+        "size": 600,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "size": 36590,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.report.validate",
+        "file": "backend/famidas/hydro/report/validate.py",
+        "size": 42742,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.stage",
+        "file": "backend/famidas/hydro/stage.py",
+        "size": 3810,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.hydro.store",
+        "file": "backend/famidas/hydro/store.py",
+        "size": 4903,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.ingest.designer_actions",
+        "file": "backend/famidas/ingest/designer_actions.py",
+        "size": 11123,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.latex_report",
+        "file": "backend/famidas/latex_report.py",
+        "size": 12604,
+        "textual_test_hit": true
+      },
+      {
+        "module": "famidas.midas_io",
+        "file": "backend/famidas/midas_io.py",
+        "size": 12931,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.midas_loads",
+        "file": "backend/famidas/midas_loads.py",
+        "size": 10919,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.project_codes",
+        "file": "backend/famidas/project_codes.py",
+        "size": 3722,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.report",
+        "file": "backend/famidas/report.py",
+        "size": 20021,
+        "textual_test_hit": true
+      },
+      {
+        "module": "famidas.section_export",
+        "file": "backend/famidas/section_export.py",
+        "size": 2262,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.survey",
+        "file": "backend/famidas/survey.py",
+        "size": 3846,
+        "textual_test_hit": false
+      },
+      {
+        "module": "famidas.workspace",
+        "file": "backend/famidas/workspace.py",
+        "size": 6296,
+        "textual_test_hit": false
+      }
+    ],
+    "cycles": [],
+    "syntax_errors": {
+      "backend/famidas/hydro/hms/jython/catalog.py": "__SYNTAX_ERROR__:78",
+      "backend/famidas/hydro/hms/jython/compute.py": "__SYNTAX_ERROR__:52",
+      "backend/famidas/hydro/hms/jython/extract.py": "__SYNTAX_ERROR__:86",
+      "backend/famidas/hydro/hms/jython/write_rain.py": "__SYNTAX_ERROR__:140"
+    },
+    "dead_candidates": [
+      {
+        "module": "famidas.assembly.bridge",
+        "file": "backend/famidas/assembly/bridge.py",
+        "symbol": "assign_bearing_stiffness"
+      },
+      {
+        "module": "famidas.benchmark",
+        "file": "backend/famidas/benchmark.py",
+        "symbol": "solve_spans"
+      },
+      {
+        "module": "famidas.codes.aashto",
+        "file": "backend/famidas/codes/aashto/__init__.py",
+        "symbol": "dynamic_load_allowance"
+      },
+      {
+        "module": "famidas.codes.aashto",
+        "file": "backend/famidas/codes/aashto/__init__.py",
+        "symbol": "multiple_presence"
+      },
+      {
+        "module": "famidas.codes.bearings",
+        "file": "backend/famidas/codes/bearings.py",
+        "symbol": "elastomeric_stiffness"
+      },
+      {
+        "module": "famidas.codes.bearings",
+        "file": "backend/famidas/codes/bearings.py",
+        "symbol": "shear_strain"
+      },
+      {
+        "module": "famidas.codes.bearings",
+        "file": "backend/famidas/codes/bearings.py",
+        "symbol": "rotation_limit"
+      },
+      {
+        "module": "famidas.codes.bearings",
+        "file": "backend/famidas/codes/bearings.py",
+        "symbol": "horizontal_displacement_limit"
+      },
+      {
+        "module": "famidas.codes.bearings",
+        "file": "backend/famidas/codes/bearings.py",
+        "symbol": "bearing_reactions"
+      },
+      {
+        "module": "famidas.codes.china",
+        "file": "backend/famidas/codes/china/__init__.py",
+        "symbol": "design_yield_strength"
+      },
+      {
+        "module": "famidas.codes.eurocode.g1",
+        "file": "backend/famidas/codes/eurocode/g1.py",
+        "symbol": "stress_block"
+      },
+      {
+        "module": "famidas.codes.eurocode.g2",
+        "file": "backend/famidas/codes/eurocode/g2.py",
+        "symbol": "tensile_strength"
+      },
+      {
+        "module": "famidas.codes.eurocode.g2",
+        "file": "backend/famidas/codes/eurocode/g2.py",
+        "symbol": "aggregate_size_parameter"
+      },
+      {
+        "module": "famidas.codes.eurocode.g2",
+        "file": "backend/famidas/codes/eurocode/g2.py",
+        "symbol": "torsion_resistance"
+      },
+      {
+        "module": "famidas.codes.eurocode.g2",
+        "file": "backend/famidas/codes/eurocode/g2.py",
+        "symbol": "bx_gyr"
+      },
+      {
+        "module": "famidas.codes.eurocode.g2",
+        "file": "backend/famidas/codes/eurocode/g2.py",
+        "symbol": "punching_eccentricity_factor"
+      },
+      {
+        "module": "famidas.core.formula",
+        "file": "backend/famidas/core/formula.py",
+        "symbol": "Formula"
+      },
+      {
+        "module": "famidas.core.formula",
+        "file": "backend/famidas/core/formula.py",
+        "symbol": "by_standard"
+      },
+      {
+        "module": "famidas.core.section_fibre",
+        "file": "backend/famidas/core/section_fibre.py",
+        "symbol": "TendonLayer"
+      },
+      {
+        "module": "famidas.core.section_fibre",
+        "file": "backend/famidas/core/section_fibre.py",
+        "symbol": "steel_stress"
+      },
+      {
+        "module": "famidas.core.section_fibre",
+        "file": "backend/famidas/core/section_fibre.py",
+        "symbol": "InteractionPoint"
+      },
+      {
+        "module": "famidas.core.units",
+        "file": "backend/famidas/core/units.py",
+        "symbol": "UnitError"
+      },
+      {
+        "module": "famidas.core.units",
+        "file": "backend/famidas/core/units.py",
+        "symbol": "millimetres_to_m"
+      },
+      {
+        "module": "famidas.core.units",
+        "file": "backend/famidas/core/units.py",
+        "symbol": "to_length"
+      },
+      {
+        "module": "famidas.core.units",
+        "file": "backend/famidas/core/units.py",
+        "symbol": "to_force"
+      },
+      {
+        "module": "famidas.euro_convert",
+        "file": "backend/famidas/euro_convert.py",
+        "symbol": "traffic_case"
+      },
+      {
+        "module": "famidas.euro_convert",
+        "file": "backend/famidas/euro_convert.py",
+        "symbol": "tendon_records"
+      },
+      {
+        "module": "famidas.hydro.api",
+        "file": "backend/famidas/hydro/api.py",
+        "symbol": "default_root"
+      },
+      {
+        "module": "famidas.hydro.contracts",
+        "file": "backend/famidas/hydro/contracts.py",
+        "symbol": "normalise_scenarios"
+      },
+      {
+        "module": "famidas.hydro.contracts",
+        "file": "backend/famidas/hydro/contracts.py",
+        "symbol": "checks_from_dicts"
+      },
+      {
+        "module": "famidas.hydro.envprobe",
+        "file": "backend/famidas/hydro/envprobe.py",
+        "symbol": "find_qgis_root"
+      },
+      {
+        "module": "famidas.hydro.gis.runner",
+        "file": "backend/famidas/hydro/gis/runner.py",
+        "symbol": "StepResult"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.common",
+        "file": "backend/famidas/hydro/gis/scripts/common.py",
+        "symbol": "write_result"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.common",
+        "file": "backend/famidas/hydro/gis/scripts/common.py",
+        "symbol": "enum_options"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.common",
+        "file": "backend/famidas/hydro/gis/scripts/common.py",
+        "symbol": "wkb_type"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.common",
+        "file": "backend/famidas/hydro/gis/scripts/common.py",
+        "symbol": "read_back_crs"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.d8path",
+        "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+        "symbol": "direction_codes"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.d8path",
+        "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+        "symbol": "upstream_lists"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.d8path",
+        "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+        "symbol": "step_lengths"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s01_terrain",
+        "file": "backend/famidas/hydro/gis/scripts/s01_terrain.py",
+        "symbol": "raster_statistics"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s02_drainage",
+        "file": "backend/famidas/hydro/gis/scripts/s02_drainage.py",
+        "symbol": "value_histogram"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s04_basins",
+        "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+        "symbol": "planar_area"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s04_basins",
+        "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+        "symbol": "ellipsoid_area"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s04_basins",
+        "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+        "symbol": "overlap_pairs"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s05_characteristics",
+        "file": "backend/famidas/hydro/gis/scripts/s05_characteristics.py",
+        "symbol": "path_profile"
+      },
+      {
+        "module": "famidas.hydro.gis.scripts.s05_characteristics",
+        "file": "backend/famidas/hydro/gis/scripts/s05_characteristics.py",
+        "symbol": "slope_between"
+      },
+      {
+        "module": "famidas.hydro.gis.stages",
+        "file": "backend/famidas/hydro/gis/stages.py",
+        "symbol": "InventoryStage"
+      },
+      {
+        "module": "famidas.hydro.gis.stages",
+        "file": "backend/famidas/hydro/gis/stages.py",
+        "symbol": "TerrainStage"
+      },
+      {
+        "module": "famidas.hydro.gis.stages",
+        "file": "backend/famidas/hydro/gis/stages.py",
+        "symbol": "DrainageStage"
+      },
+      {
+        "module": "famidas.hydro.gis.stages",
+        "file": "backend/famidas/hydro/gis/stages.py",
+        "symbol": "outputs_path"
+      },
+      {
+        "module": "famidas.hydro.gis.stages",
+        "file": "backend/famidas/hydro/gis/stages.py",
+        "symbol": "OutletsStage"
+      },
+      {
+        "module": "famidas.hydro.gis.stages",
+        "file": "backend/famidas/hydro/gis/stages.py",
+        "symbol": "CharacteristicsStage"
+      },
+      {
+        "module": "famidas.hydro.gis.synthetic",
+        "file": "backend/famidas/hydro/gis/synthetic.py",
+        "symbol": "d8_flow_direction"
+      },
+      {
+        "module": "famidas.hydro.gis.synthetic",
+        "file": "backend/famidas/hydro/gis/synthetic.py",
+        "symbol": "write_bridges_csv"
+      },
+      {
+        "module": "famidas.hydro.hms.dss",
+        "file": "backend/famidas/hydro/hms/dss.py",
+        "symbol": "format_pathname"
+      },
+      {
+        "module": "famidas.hydro.hms.dss",
+        "file": "backend/famidas/hydro/hms/dss.py",
+        "symbol": "distinct_values"
+      },
+      {
+        "module": "famidas.hydro.hms.jython._common",
+        "file": "backend/famidas/hydro/hms/jython/_common.py",
+        "symbol": "iso_to_hec_minutes"
+      },
+      {
+        "module": "famidas.hydro.hms.jython._common",
+        "file": "backend/famidas/hydro/hms/jython/_common.py",
+        "symbol": "open_dss"
+      },
+      {
+        "module": "famidas.hydro.hms.launcher",
+        "file": "backend/famidas/hydro/hms/launcher.py",
+        "symbol": "jython_dir"
+      },
+      {
+        "module": "famidas.hydro.hms.launcher",
+        "file": "backend/famidas/hydro/hms/launcher.py",
+        "symbol": "write_params"
+      },
+      {
+        "module": "famidas.hydro.hms.project_writer",
+        "file": "backend/famidas/hydro/hms/project_writer.py",
+        "symbol": "hms_date"
+      },
+      {
+        "module": "famidas.hydro.hms.project_writer",
+        "file": "backend/famidas/hydro/hms/project_writer.py",
+        "symbol": "hms_time"
+      },
+      {
+        "module": "famidas.hydro.hms.project_writer",
+        "file": "backend/famidas/hydro/hms/project_writer.py",
+        "symbol": "control_time"
+      },
+      {
+        "module": "famidas.hydro.hms.project_writer",
+        "file": "backend/famidas/hydro/hms/project_writer.py",
+        "symbol": "junction_name"
+      },
+      {
+        "module": "famidas.hydro.hms.stages",
+        "file": "backend/famidas/hydro/hms/stages.py",
+        "symbol": "S07RainfallStage"
+      },
+      {
+        "module": "famidas.hydro.hms.stages",
+        "file": "backend/famidas/hydro/hms/stages.py",
+        "symbol": "S08HmsProjectStage"
+      },
+      {
+        "module": "famidas.hydro.hms.stages",
+        "file": "backend/famidas/hydro/hms/stages.py",
+        "symbol": "S09HmsRunStage"
+      },
+      {
+        "module": "famidas.hydro.hms.stages",
+        "file": "backend/famidas/hydro/hms/stages.py",
+        "symbol": "S10DssExtractStage"
+      },
+      {
+        "module": "famidas.hydro.layout",
+        "file": "backend/famidas/hydro/layout.py",
+        "symbol": "upstream_of"
+      },
+      {
+        "module": "famidas.hydro.numerics",
+        "file": "backend/famidas/hydro/numerics.py",
+        "symbol": "incremental_from_cumulative"
+      },
+      {
+        "module": "famidas.hydro.numerics",
+        "file": "backend/famidas/hydro/numerics.py",
+        "symbol": "time_of_peak_min"
+      },
+      {
+        "module": "famidas.hydro.processes",
+        "file": "backend/famidas/hydro/processes.py",
+        "symbol": "live_count"
+      },
+      {
+        "module": "famidas.hydro.report",
+        "file": "backend/famidas/hydro/report/__init__.py",
+        "symbol": "sha256_bytes"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "load_rains"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "load_series"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "load_geojson"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "geometry_parts"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "load_outlets"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "figure_rain"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "figure_loss_excess"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "figure_hydrographs"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "figure_peak_duration"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "figure_envelope"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "figure_basin_map"
+      },
+      {
+        "module": "famidas.hydro.report.figures",
+        "file": "backend/famidas/hydro/report/figures.py",
+        "symbol": "figure_checks"
+      },
+      {
+        "module": "famidas.hydro.report.release",
+        "file": "backend/famidas/hydro/report/release.py",
+        "symbol": "collect_manifest"
+      },
+      {
+        "module": "famidas.hydro.report.release",
+        "file": "backend/famidas/hydro/report/release.py",
+        "symbol": "collect_qa"
+      },
+      {
+        "module": "famidas.hydro.report.render",
+        "file": "backend/famidas/hydro/report/render.py",
+        "symbol": "build_context"
+      },
+      {
+        "module": "famidas.hydro.report.render",
+        "file": "backend/famidas/hydro/report/render.py",
+        "symbol": "scan_log"
+      },
+      {
+        "module": "famidas.hydro.report.render",
+        "file": "backend/famidas/hydro/report/render.py",
+        "symbol": "pdf_page_count"
+      },
+      {
+        "module": "famidas.hydro.report.render",
+        "file": "backend/famidas/hydro/report/render.py",
+        "symbol": "report_checks"
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "symbol": "build_area_audit"
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "symbol": "build_payload"
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "symbol": "build_auto_values"
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "symbol": "build_tables"
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "symbol": "report_language"
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "symbol": "figure_plan"
+      },
+      {
+        "module": "famidas.hydro.report.summarise",
+        "file": "backend/famidas/hydro/report/summarise.py",
+        "symbol": "report_notes"
+      },
+      {
+        "module": "famidas.hydro.report.validate",
+        "file": "backend/famidas/hydro/report/validate.py",
+        "symbol": "CheckLog"
+      },
+      {
+        "module": "famidas.hydro.report.validate",
+        "file": "backend/famidas/hydro/report/validate.py",
+        "symbol": "parameter_set_identifier"
+      },
+      {
+        "module": "famidas.ingest.materials",
+        "file": "backend/famidas/ingest/materials.py",
+        "symbol": "resolve_all"
+      },
+      {
+        "module": "famidas.ingest.workplane",
+        "file": "backend/famidas/ingest/workplane.py",
+        "symbol": "plane_basis"
+      },
+      {
+        "module": "famidas.ingest.workplane",
+        "file": "backend/famidas/ingest/workplane.py",
+        "symbol": "to_global"
+      },
+      {
+        "module": "famidas.ingest.workplane",
+        "file": "backend/famidas/ingest/workplane.py",
+        "symbol": "rebuild_axis"
+      },
+      {
+        "module": "famidas.report",
+        "file": "backend/famidas/report.py",
+        "symbol": "bullets"
+      },
+      {
+        "module": "famidas.section_checks",
+        "file": "backend/famidas/section_checks.py",
+        "symbol": "punching_check"
+      },
+      {
+        "module": "famidas.server",
+        "file": "backend/famidas/server.py",
+        "symbol": "response_view"
+      },
+      {
+        "module": "famidas.solver.bridge_run",
+        "file": "backend/famidas/solver/bridge_run.py",
+        "symbol": "self_weight_case"
+      },
+      {
+        "module": "famidas.solver.bridge_run",
+        "file": "backend/famidas/solver/bridge_run.py",
+        "symbol": "uniform_beam_load"
+      },
+      {
+        "module": "famidas.solver.midas_bridge",
+        "file": "backend/famidas/solver/midas_bridge.py",
+        "symbol": "publish_tables"
+      },
+      {
+        "module": "famidas.solver.midas_bridge",
+        "file": "backend/famidas/solver/midas_bridge.py",
+        "symbol": "pm_request"
+      }
+    ],
+    "modules_without_init": [
+      "backend/famidas/assembly",
+      "backend/famidas/assembly",
+      "backend/famidas/core",
+      "backend/famidas/core",
+      "backend/famidas/core",
+      "backend/famidas/core",
+      "backend/famidas/ingest",
+      "backend/famidas/ingest",
+      "backend/famidas/ingest",
+      "backend/famidas/solver",
+      "backend/famidas/solver",
+      "backend/famidas/solver",
+      "backend/famidas/solver"
+    ],
+    "graph": {
+      "famidas": [],
+      "famidas.assembly.bridge": [],
+      "famidas.assembly.project": [],
+      "famidas.benchmark": [],
+      "famidas.bridge_doctor": [],
+      "famidas.codes": [
+        "famidas.codes.aashto",
+        "famidas.codes.china",
+        "famidas.codes.eurocode",
+        "famidas.codes.eurocode.g1",
+        "famidas.codes.eurocode.g2"
+      ],
+      "famidas.codes.aashto": [
+        "famidas.core.provenance",
+        "famidas.core.units"
+      ],
+      "famidas.codes.bearings": [],
+      "famidas.codes.china": [
+        "famidas.core.provenance",
+        "famidas.core.units"
+      ],
+      "famidas.codes.eurocode": [
+        "famidas.codes.eurocode.g1",
+        "famidas.codes.eurocode.g2"
+      ],
+      "famidas.codes.eurocode.g1": [],
+      "famidas.codes.eurocode.g2": [],
+      "famidas.core.formula": [],
+      "famidas.core.provenance": [],
+      "famidas.core.section_fibre": [],
+      "famidas.core.units": [],
+      "famidas.designer_directory": [],
+      "famidas.drawing_geometry": [],
+      "famidas.euro": [],
+      "famidas.euro_convert": [],
+      "famidas.geometry": [],
+      "famidas.hydro": [],
+      "famidas.hydro.api": [],
+      "famidas.hydro.contracts": [],
+      "famidas.hydro.envprobe": [],
+      "famidas.hydro.gis": [],
+      "famidas.hydro.gis.runner": [
+        "famidas.hydro.gis"
+      ],
+      "famidas.hydro.gis.scripts": [],
+      "famidas.hydro.gis.scripts.common": [],
+      "famidas.hydro.gis.scripts.d8path": [],
+      "famidas.hydro.gis.scripts.drainage_probe": [],
+      "famidas.hydro.gis.scripts.make_dem": [],
+      "famidas.hydro.gis.scripts.s01_terrain": [],
+      "famidas.hydro.gis.scripts.s02_drainage": [],
+      "famidas.hydro.gis.scripts.s03_outlets": [],
+      "famidas.hydro.gis.scripts.s04_basins": [],
+      "famidas.hydro.gis.scripts.s05_characteristics": [],
+      "famidas.hydro.gis.stages": [
+        "famidas.hydro.gis"
+      ],
+      "famidas.hydro.gis.synthetic": [],
+      "famidas.hydro.hms": [],
+      "famidas.hydro.hms.dss": [
+        "famidas.hydro.hms"
+      ],
+      "famidas.hydro.hms.jython": [],
+      "famidas.hydro.hms.jython._common": [],
+      "famidas.hydro.hms.jython.catalog": [],
+      "famidas.hydro.hms.jython.compute": [],
+      "famidas.hydro.hms.jython.extract": [],
+      "famidas.hydro.hms.jython.write_rain": [],
+      "famidas.hydro.hms.launcher": [
+        "famidas.hydro.hms"
+      ],
+      "famidas.hydro.hms.project_writer": [
+        "famidas.hydro.hms"
+      ],
+      "famidas.hydro.hms.stages": [
+        "famidas.hydro.hms"
+      ],
+      "famidas.hydro.layout": [],
+      "famidas.hydro.numerics": [],
+      "famidas.hydro.pipeline": [],
+      "famidas.hydro.processes": [],
+      "famidas.hydro.report": [
+        "famidas.hydro.contracts"
+      ],
+      "famidas.hydro.report.figures": [
+        "famidas.hydro.report"
+      ],
+      "famidas.hydro.report.release": [
+        "famidas.hydro.report"
+      ],
+      "famidas.hydro.report.render": [
+        "famidas.hydro.report"
+      ],
+      "famidas.hydro.report.stages": [],
+      "famidas.hydro.report.summarise": [
+        "famidas.hydro.report"
+      ],
+      "famidas.hydro.report.validate": [
+        "famidas.hydro.report"
+      ],
+      "famidas.hydro.stage": [],
+      "famidas.hydro.store": [],
+      "famidas.ingest.designer_actions": [],
+      "famidas.ingest.materials": [],
+      "famidas.ingest.workplane": [],
+      "famidas.latex_report": [],
+      "famidas.midas": [],
+      "famidas.midas_geometry": [],
+      "famidas.midas_io": [],
+      "famidas.midas_loads": [],
+      "famidas.model": [],
+      "famidas.project_codes": [],
+      "famidas.report": [],
+      "famidas.section_checks": [],
+      "famidas.section_export": [],
+      "famidas.server": [],
+      "famidas.solver.bridge_loads": [],
+      "famidas.solver.bridge_run": [],
+      "famidas.solver.combinations": [],
+      "famidas.solver.midas_bridge": [],
+      "famidas.source": [],
+      "famidas.survey": [],
+      "famidas.verification": [],
+      "famidas.workspace": []
+    },
+    "importers": {
+      "famidas.codes.aashto": [
+        "famidas.codes"
+      ],
+      "famidas.codes.china": [
+        "famidas.codes"
+      ],
+      "famidas.codes.eurocode": [
+        "famidas.codes"
+      ],
+      "famidas.codes.eurocode.g1": [
+        "famidas.codes",
+        "famidas.codes.eurocode"
+      ],
+      "famidas.codes.eurocode.g2": [
+        "famidas.codes",
+        "famidas.codes.eurocode"
+      ],
+      "famidas.core.provenance": [
+        "famidas.codes.aashto",
+        "famidas.codes.china"
+      ],
+      "famidas.core.units": [
+        "famidas.codes.aashto",
+        "famidas.codes.china"
+      ],
+      "famidas.hydro.contracts": [
+        "famidas.hydro.report"
+      ],
+      "famidas.hydro.gis": [
+        "famidas.hydro.gis.runner",
+        "famidas.hydro.gis.stages"
+      ],
+      "famidas.hydro.hms": [
+        "famidas.hydro.hms.dss",
+        "famidas.hydro.hms.launcher",
+        "famidas.hydro.hms.project_writer",
+        "famidas.hydro.hms.stages"
+      ],
+      "famidas.hydro.report": [
+        "famidas.hydro.report.figures",
+        "famidas.hydro.report.release",
+        "famidas.hydro.report.render",
+        "famidas.hydro.report.summarise",
+        "famidas.hydro.report.validate"
+      ]
+    }
+  },
+  "frontend": {
+    "file_count": 9,
+    "unused_exports": [
+      {
+        "file": "frontend/src/domain.ts",
+        "symbol": "Ring"
+      },
+      {
+        "file": "frontend/src/domain.ts",
+        "symbol": "Support"
+      },
+      {
+        "file": "frontend/src/domain.ts",
+        "symbol": "Rules"
+      },
+      {
+        "file": "frontend/src/domain.ts",
+        "symbol": "Plan"
+      },
+      {
+        "file": "frontend/src/components/BridgePage.tsx",
+        "symbol": "BridgeMember"
+      },
+      {
+        "file": "frontend/src/components/BridgePage.tsx",
+        "symbol": "BearingLink"
+      },
+      {
+        "file": "frontend/src/components/BridgePage.tsx",
+        "symbol": "BridgeView"
+      },
+      {
+        "file": "frontend/src/components/BridgePage.tsx",
+        "symbol": "{Row}"
+      },
+      {
+        "file": "frontend/src/components/Shell.tsx",
+        "symbol": "NavItem"
+      },
+      {
+        "file": "frontend/src/components/Shell.tsx",
+        "symbol": "Brand"
+      },
+      {
+        "file": "frontend/src/components/ui.tsx",
+        "symbol": "Verdict"
+      },
+      {
+        "file": "frontend/src/components/ui.tsx",
+        "symbol": "Column<T>"
+      },
+      {
+        "file": "frontend/src/components/ui.tsx",
+        "symbol": "DataTable<T>"
+      },
+      {
+        "file": "frontend/src/components/ui.tsx",
+        "symbol": "Tabs<T"
+      },
+      {
+        "file": "frontend/src/components/ui.tsx",
+        "symbol": "TraceStep"
+      },
+      {
+        "file": "frontend/src/components/ui.tsx",
+        "symbol": "Trace"
+      },
+      {
+        "file": "frontend/src/hydro/hydroDomain.ts",
+        "symbol": "CheckStatus"
+      },
+      {
+        "file": "frontend/src/hydro/hydroDomain.ts",
+        "symbol": "HydroCheck"
+      },
+      {
+        "file": "frontend/src/hydro/hydroDomain.ts",
+        "symbol": "HydroStageState"
+      },
+      {
+        "file": "frontend/src/hydro/hydroDomain.ts",
+        "symbol": "HydroRunRow"
+      },
+      {
+        "file": "frontend/src/hydro/hydroDomain.ts",
+        "symbol": "HydroTool"
+      },
+      {
+        "file": "frontend/src/hydro/hydroDomain.ts",
+        "symbol": "hydroUrl"
+      }
+    ],
+    "exports": {
+      "frontend/src/domain.ts": [
+        "Row",
+        "Page",
+        "titles",
+        "hints",
+        "labels",
+        "Node",
+        "Element",
+        "Ring",
+        "Section",
+        "Support",
+        "Model",
+        "Connection",
+        "Catalog",
+        "Project",
+        "Combo",
+        "Rules",
+        "Plan",
+        "Run",
+        "Benchmark",
+        "Bundle",
+        "projectUrl",
+        "post<T>",
+        "del<T>",
+        "display",
+        "quantity"
+      ],
+      "frontend/src/main.tsx": [],
+      "frontend/src/ModelView.tsx": [
+        "ModelView"
+      ],
+      "frontend/src/WorkbenchPages.tsx": [
+        "Overview",
+        "ImportPage",
+        "ModelPage",
+        "LoadPage",
+        "ConnectionPage",
+        "ReportPage"
+      ],
+      "frontend/src/components/BridgePage.tsx": [
+        "BridgeMember",
+        "BearingLink",
+        "BridgeView",
+        "BridgePage",
+        "{Row}"
+      ],
+      "frontend/src/components/Shell.tsx": [
+        "NavItem",
+        "NavGroup",
+        "Brand",
+        "Shell",
+        "PageHead"
+      ],
+      "frontend/src/components/ui.tsx": [
+        "Card",
+        "Verdict",
+        "Chip",
+        "verdictOf",
+        "Metrics",
+        "Facts",
+        "Notice",
+        "Empty",
+        "Column<T>",
+        "DataTable<T>",
+        "Tabs<T",
+        "TraceStep",
+        "Trace"
+      ],
+      "frontend/src/hydro/hydroDomain.ts": [
+        "CheckStatus",
+        "HydroCheck",
+        "HydroStageState",
+        "HydroRun",
+        "HydroRunRow",
+        "HydroTool",
+        "HydroEnv",
+        "HydroProjectRow",
+        "HydroProject",
+        "HydroDraft",
+        "STAGE_TITLES",
+        "STATUS_LABELS",
+        "CHECK_LABELS",
+        "EVIDENCE_LABELS",
+        "PARAMETER_SOURCE_LABELS",
+        "REVIEW_STATUS_LABELS",
+        "PATH_STATUS_LABELS",
+        "BASEFLOW_LABELS",
+        "HydroRow",
+        "HydroResults",
+        "hydroUrl",
+        "hydroGet",
+        "hydroPost",
+        "hydroDelete",
+        "initialDraft",
+        "buildConfig"
+      ],
+      "frontend/src/hydro/HydroPages.tsx": [
+        "HydroPage"
+      ]
+    }
+  }
+}

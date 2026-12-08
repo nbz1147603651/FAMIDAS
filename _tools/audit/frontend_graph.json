@@ -1,0 +1,201 @@
+{
+  "files": {
+    "frontend/src/components/BridgePage.tsx": {
+      "imports": [
+        "../domain",
+        "./ui",
+        "external:lucide-react",
+        "external:react"
+      ],
+      "exports": [
+        "BearingLink",
+        "BridgeMember",
+        "BridgePage",
+        "BridgeView"
+      ]
+    },
+    "frontend/src/components/Shell.tsx": {
+      "imports": [
+        "../domain",
+        "external:lucide-react",
+        "external:react"
+      ],
+      "exports": [
+        "Brand",
+        "NavGroup",
+        "NavItem",
+        "PageHead",
+        "Shell"
+      ]
+    },
+    "frontend/src/components/ui.tsx": {
+      "imports": [
+        "external:lucide-react",
+        "external:react"
+      ],
+      "exports": [
+        "Card",
+        "Chip",
+        "Column",
+        "DataTable",
+        "Empty",
+        "Facts",
+        "Metrics",
+        "Notice",
+        "Tabs",
+        "Trace",
+        "TraceStep",
+        "Verdict",
+        "verdictOf"
+      ]
+    },
+    "frontend/src/domain.ts": {
+      "imports": [],
+      "exports": [
+        "Benchmark",
+        "Bundle",
+        "Catalog",
+        "Combo",
+        "Connection",
+        "Element",
+        "Model",
+        "Node",
+        "Page",
+        "Plan",
+        "Project",
+        "Ring",
+        "Row",
+        "Rules",
+        "Run",
+        "Section",
+        "Support",
+        "api",
+        "del",
+        "display",
+        "hints",
+        "labels",
+        "post",
+        "projectUrl",
+        "quantity",
+        "titles"
+      ]
+    },
+    "frontend/src/hydro/hydroDomain.ts": {
+      "imports": [
+        "../domain"
+      ],
+      "exports": [
+        "BASEFLOW_LABELS",
+        "CHECK_LABELS",
+        "CheckStatus",
+        "EVIDENCE_LABELS",
+        "HydroCheck",
+        "HydroDraft",
+        "HydroEnv",
+        "HydroProject",
+        "HydroProjectRow",
+        "HydroResults",
+        "HydroRow",
+        "HydroRun",
+        "HydroRunRow",
+        "HydroStageState",
+        "HydroTool",
+        "PARAMETER_SOURCE_LABELS",
+        "PATH_STATUS_LABELS",
+        "REVIEW_STATUS_LABELS",
+        "STAGE_TITLES",
+        "STATUS_LABELS",
+        "buildConfig",
+        "hydroDelete",
+        "hydroGet",
+        "hydroPost",
+        "hydroUrl",
+        "initialDraft"
+      ]
+    },
+    "frontend/src/hydro/HydroPages.tsx": {
+      "imports": [
+        "../components/ui",
+        "../domain",
+        "./hydroDomain",
+        "external:lucide-react",
+        "external:react"
+      ],
+      "exports": [
+        "HydroPage"
+      ]
+    },
+    "frontend/src/main.tsx": {
+      "imports": [
+        "./WorkbenchPages",
+        "./components/BridgePage",
+        "./components/Shell",
+        "./components/ui",
+        "./domain",
+        "./hydro/HydroPages",
+        "./styles/base.css",
+        "./styles/components.css",
+        "./styles/hydro.css",
+        "./styles/layout.css",
+        "./styles/tokens.css",
+        "./styles/workbench.css",
+        "external:lucide-react",
+        "external:react",
+        "external:react-dom/client"
+      ],
+      "exports": []
+    },
+    "frontend/src/ModelView.tsx": {
+      "imports": [
+        "./domain",
+        "external:lucide-react",
+        "external:react"
+      ],
+      "exports": [
+        "ModelView"
+      ]
+    },
+    "frontend/src/WorkbenchPages.tsx": {
+      "imports": [
+        "./ModelView",
+        "./components/ui",
+        "./domain",
+        "external:lucide-react",
+        "external:react"
+      ],
+      "exports": [
+        "ConnectionPage",
+        "ImportPage",
+        "LoadPage",
+        "ModelPage",
+        "Overview",
+        "ReportPage"
+      ]
+    }
+  },
+  "unused_exports": [
+    {
+      "file": "frontend/src/components/ui.tsx",
+      "symbol": "Trace"
+    }
+  ],
+  "orphan_files": [
+    "frontend/src/components/BridgePage.tsx",
+    "frontend/src/components/Shell.tsx",
+    "frontend/src/components/ui.tsx",
+    "frontend/src/domain.ts",
+    "frontend/src/hydro/hydroDomain.ts",
+    "frontend/src/hydro/HydroPages.tsx",
+    "frontend/src/ModelView.tsx",
+    "frontend/src/WorkbenchPages.tsx"
+  ],
+  "external_deps": [
+    "lucide-react",
+    "react",
+    "react-dom/client"
+  ],
+  "entry": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  }
+}

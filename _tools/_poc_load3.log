@@ -1,0 +1,19 @@
+[mode] acc+nowindow target=GWP1Manager.dll pid=5736 tid=35900
+[patch] user32.dll!CreateWindowExW @0x7ffe9944c6b0 -> 33c0c3
+[patch] user32.dll!CreateWindowExA @0x7ffe9944c0a0 -> 33c0c3
+[patch] user32.dll!CreateWindowW 不存在
+[patch] user32.dll!CreateWindowA 不存在
+[patch] oleacc.dll!AccessibleObjectFromWindow @0x7ffe6fbdf830 -> b805400080c3
+[patch] oleacc.dll!CreateStdAccessibleObject @0x7ffe6fbe7570 -> b805400080c3
+[patch] oleacc.dll!LresultFromObject @0x7ffe6fbe2cb0 -> b805400080c3
+[patch] oleacc.dll!WindowFromAccessibleObject @0x7ffe6fbe9300 -> b805400080c3
+[patch] oleacc.dll!AccessibleChildren @0x7ffe6fbe45e0 -> b805400080c3
+[patch] oleacc.dll!AccessibleChildren @0x7ffe6fbe45e0 -> b805400080c3
+[patch] UIAutomationCore.dll!UiaRegisterProviderCallback @0x7ffe54d1fd30 -> 33c0c3
+[patch] UIAutomationCore.dll!UiaHostProviderFromHwnd @0x7ffe54baace0 -> 33c0c3
+[patch] UIAutomationCore.dll!UiaReturnRawElementProvider @0x7ffe54ba9700 -> 33c0c3
+[patch] UIAutomationCore.dll!UiaDisconnectProvider @0x7ffe54c9af20 -> 33c0c3
+[patch] UIAutomationCore.dll!UiaLookupId @0x7ffe54baaa10 -> 33c0c3
+[patch] UIAutomationCore.dll!UiaRaiseAutomationEvent @0x7ffe54bb4fa0 -> 33c0c3
+[patch] UIAutomationCore.dll!UiaRaiseAutomationPropertyChangedEvent @0x7ffe54c71ac0 -> 33c0c3
+[load] begin GWP1Manager.dll

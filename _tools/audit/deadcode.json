@@ -1,0 +1,2218 @@
+{
+  "dead_or_unused": [
+    {
+      "file": "backend/famidas/benchmark.py",
+      "symbol": "solve_spans",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/bridge_doctor.py",
+      "symbol": "read_v4",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/designer_directory.py",
+      "symbol": "capture_directory",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/drawing_geometry.py",
+      "symbol": "collect_drawings",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/euro_convert.py",
+      "symbol": "traffic_case",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/euro_convert.py",
+      "symbol": "tendon_records",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/geometry.py",
+      "symbol": "polygon_properties",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/geometry.py",
+      "symbol": "rectangle_properties",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/geometry.py",
+      "symbol": "section_expression",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/latex_report.py",
+      "symbol": "render_pdf",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas.py",
+      "symbol": "geometry_plan",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas.py",
+      "symbol": "write_geometry",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas.py",
+      "symbol": "isolated_section_plan",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas.py",
+      "symbol": "build_plan",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_geometry.py",
+      "symbol": "member_selection",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_geometry.py",
+      "symbol": "native_strip_sections",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_geometry.py",
+      "symbol": "independent_measurements",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_geometry.py",
+      "symbol": "geometry_sections",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_geometry.py",
+      "symbol": "compare_section_props",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_io.py",
+      "symbol": "probe_connection",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_io.py",
+      "symbol": "run_plan",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/midas_loads.py",
+      "symbol": "load_tables",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/model.py",
+      "symbol": "build_model",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/project_codes.py",
+      "symbol": "use_project_package",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/report.py",
+      "symbol": "bullets",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/report.py",
+      "symbol": "render_report",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/section_checks.py",
+      "symbol": "section_from_project",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/section_checks.py",
+      "symbol": "axial_bending_check",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/section_checks.py",
+      "symbol": "shear_check",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/section_checks.py",
+      "symbol": "punching_check",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/section_export.py",
+      "symbol": "section_dxf",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/server.py",
+      "symbol": "response_view",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/server.py",
+      "symbol": "Application",
+      "kind": "class",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/server.py",
+      "symbol": "Handler",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/source.py",
+      "symbol": "import_project",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/survey.py",
+      "symbol": "survey_tracks",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/survey.py",
+      "symbol": "survey_csv",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/survey.py",
+      "symbol": "survey_dxf",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/verification.py",
+      "symbol": "check_model",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/workspace.py",
+      "symbol": "Workspace",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/assembly/bridge.py",
+      "symbol": "assign_bearing_stiffness",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/assembly/bridge.py",
+      "symbol": "build_bridge",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/assembly/project.py",
+      "symbol": "discover",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/assembly/project.py",
+      "symbol": "summarise",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/bearings.py",
+      "symbol": "elastomeric_stiffness",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/bearings.py",
+      "symbol": "shear_strain",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/bearings.py",
+      "symbol": "horizontal_stiffness_profile",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/bearings.py",
+      "symbol": "rotation_limit",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/bearings.py",
+      "symbol": "horizontal_displacement_limit",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/bearings.py",
+      "symbol": "bearing_reactions",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/__init__.py",
+      "symbol": "describe",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/formula.py",
+      "symbol": "Formula",
+      "kind": "class",
+      "own_occurrences": 31,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/formula.py",
+      "symbol": "Step",
+      "kind": "class",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/formula.py",
+      "symbol": "Trace",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/formula.py",
+      "symbol": "by_standard",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/provenance.py",
+      "symbol": "Evidence",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "symbol": "SteelLayer",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "symbol": "TendonLayer",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "symbol": "Section",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "symbol": "steel_stress",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "symbol": "InteractionPoint",
+      "kind": "class",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "symbol": "interaction_curve",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "symbol": "utilisation",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/units.py",
+      "symbol": "UnitError",
+      "kind": "class",
+      "own_occurrences": 11,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/units.py",
+      "symbol": "positive",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/core/units.py",
+      "symbol": "millimetres_to_m",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/units.py",
+      "symbol": "to_length",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/core/units.py",
+      "symbol": "to_force",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/api.py",
+      "symbol": "default_root",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/api.py",
+      "symbol": "HydroService",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/api.py",
+      "symbol": "handle",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "load_json",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "dump_json",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "read_csv_rows",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "write_csv_rows",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "file_record",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "default_project",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "validate_project",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "normalise_bridges",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "validate_bridges",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "validate_parameters",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "normalise_scenarios",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "validate_scenarios",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "validate_series",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "validate_statistics",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "require_valid",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "worst_status",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "symbol": "checks_from_dicts",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/envprobe.py",
+      "symbol": "find_qgis_root",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/envprobe.py",
+      "symbol": "probe_cached",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/layout.py",
+      "symbol": "downstream_of",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/layout.py",
+      "symbol": "upstream_of",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/layout.py",
+      "symbol": "HydroPaths",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "design_depth_mm",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "uniform_increments",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "interval_end_times",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "peak_and_volume",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "scs_cumulative_excess_mm",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "incremental_from_cumulative",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "cumulative_from_incremental",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "expected_direct_volume_m3",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "relative_deviation_pct",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "tail_ratio",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "symbol": "time_of_peak_min",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/pipeline.py",
+      "symbol": "Pipeline",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/pipeline.py",
+      "symbol": "load_default_stages",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/processes.py",
+      "symbol": "live_count",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/processes.py",
+      "symbol": "terminate_all",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/processes.py",
+      "symbol": "run_managed",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/store.py",
+      "symbol": "HydroStore",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/ingest/designer_actions.py",
+      "symbol": "read_operation",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/ingest/designer_actions.py",
+      "symbol": "read_stage_actions",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/ingest/designer_actions.py",
+      "symbol": "deduplicate",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/ingest/materials.py",
+      "symbol": "resolve_all",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/ingest/workplane.py",
+      "symbol": "plane_basis",
+      "kind": "func",
+      "own_occurrences": 4,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/ingest/workplane.py",
+      "symbol": "to_global",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/ingest/workplane.py",
+      "symbol": "rebuild_axis",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/ingest/workplane.py",
+      "symbol": "interpolate",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/solver/bridge_loads.py",
+      "symbol": "load_tables",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/solver/bridge_run.py",
+      "symbol": "self_weight_case",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/solver/bridge_run.py",
+      "symbol": "uniform_beam_load",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/solver/bridge_run.py",
+      "symbol": "build_full_plan",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/solver/combinations.py",
+      "symbol": "build_combinations",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/solver/combinations.py",
+      "symbol": "describe_generation",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "symbol": "section_stiffness_table",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "symbol": "build_bridge_plan",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "symbol": "publish_tables",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "symbol": "pm_request",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "symbol": "parse_pm",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/runner.py",
+      "symbol": "StepResult",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/runner.py",
+      "symbol": "QgisRunner",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "symbol": "InventoryStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "symbol": "TerrainStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "symbol": "DrainageStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "symbol": "outputs_path",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "symbol": "OutletsStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "symbol": "CharacteristicsStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/synthetic.py",
+      "symbol": "d8_flow_direction",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/synthetic.py",
+      "symbol": "write_bridges_csv",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/synthetic.py",
+      "symbol": "create_synthetic_dem",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/dss.py",
+      "symbol": "format_pathname",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/dss.py",
+      "symbol": "block_date",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/dss.py",
+      "symbol": "select_records",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/dss.py",
+      "symbol": "distinct_values",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/dss.py",
+      "symbol": "flow_output_pathname",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/dss.py",
+      "symbol": "precipitation_input_pathname",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/launcher.py",
+      "symbol": "jython_dir",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/launcher.py",
+      "symbol": "script_path",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/launcher.py",
+      "symbol": "run_script",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/launcher.py",
+      "symbol": "log_has_failure",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/launcher.py",
+      "symbol": "write_params",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/launcher.py",
+      "symbol": "read_result",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "hms_date",
+      "kind": "func",
+      "own_occurrences": 7,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "hms_time",
+      "kind": "func",
+      "own_occurrences": 7,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "control_time",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "junction_name",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "hms_project_file",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "gage_file",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "run_file",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "parse_basin",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "parse_met",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "parse_gages",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "parse_control",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "parse_runs",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "symbol": "parse_project",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/stages.py",
+      "symbol": "S07RainfallStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/stages.py",
+      "symbol": "S08HmsProjectStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/stages.py",
+      "symbol": "S09HmsRunStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/hms/stages.py",
+      "symbol": "S10DssExtractStage",
+      "kind": "class",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "load_rains",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "load_series",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "load_geojson",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "geometry_parts",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "load_outlets",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "figure_rain",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "figure_loss_excess",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "figure_hydrographs",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "figure_peak_duration",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "figure_envelope",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "figure_basin_map",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "FiguresStage",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "symbol": "figure_checks",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/release.py",
+      "symbol": "collect_manifest",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/release.py",
+      "symbol": "collect_qa",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/release.py",
+      "symbol": "ReleaseStage",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/render.py",
+      "symbol": "build_context",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/render.py",
+      "symbol": "scan_log",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/render.py",
+      "symbol": "pdf_page_count",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/render.py",
+      "symbol": "ReportStage",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/render.py",
+      "symbol": "report_checks",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "build_area_audit",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "build_payload",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "build_auto_values",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "build_tables",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "SummariseStage",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "report_language",
+      "kind": "func",
+      "own_occurrences": 7,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "figure_plan",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "symbol": "report_notes",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/validate.py",
+      "symbol": "CheckLog",
+      "kind": "class",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/validate.py",
+      "symbol": "ValidateStage",
+      "kind": "class",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/validate.py",
+      "symbol": "parameter_set_identifier",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/__init__.py",
+      "symbol": "require_upstream",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/__init__.py",
+      "symbol": "sha256_bytes",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/__init__.py",
+      "symbol": "sha256_path",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/__init__.py",
+      "symbol": "fmt_full",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/__init__.py",
+      "symbol": "macro_name",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/report/__init__.py",
+      "symbol": "relative_percent",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "start_qgis",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "load_params",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "write_result",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "finish",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "write_json",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "run_algorithm",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "enum_options",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "enum_value",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "tool_versions",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "raster_meta",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "band_array",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "nodata_mask",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "nodata_value",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "pixel_center",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "cell_index",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "sha256_of",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "wkb_type",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "write_vector",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "symbol": "read_back_crs",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+      "symbol": "direction_codes",
+      "kind": "func",
+      "own_occurrences": 3,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+      "symbol": "downstream_index",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+      "symbol": "upstream_lists",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+      "symbol": "step_lengths",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+      "symbol": "longest_path",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+      "symbol": "path_directions",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s01_terrain.py",
+      "symbol": "raster_statistics",
+      "kind": "func",
+      "own_occurrences": 4,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s02_drainage.py",
+      "symbol": "value_histogram",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+      "symbol": "planar_area",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+      "symbol": "ellipsoid_area",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+      "symbol": "overlap_pairs",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s05_characteristics.py",
+      "symbol": "path_profile",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s05_characteristics.py",
+      "symbol": "slope_between",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/aashto/__init__.py",
+      "symbol": "dynamic_load_allowance",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/aashto/__init__.py",
+      "symbol": "multiple_presence",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/china/__init__.py",
+      "symbol": "design_compressive_strength",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/china/__init__.py",
+      "symbol": "design_yield_strength",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g1.py",
+      "symbol": "elastic_modulus",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g1.py",
+      "symbol": "stress_block",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g1.py",
+      "symbol": "shear_without_reinforcement",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g1.py",
+      "symbol": "shear_with_reinforcement",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g1.py",
+      "symbol": "punching_perimeter",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g1.py",
+      "symbol": "punching_resistance",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "elastic_modulus",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "tensile_strength",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "aggregate_size_parameter",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "shear_without_reinforcement",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "shear_with_reinforcement",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "maximum_cot_theta",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "torsion_resistance",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "punching_perimeter",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "punching_resistance",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "bx_gyr",
+      "kind": "func",
+      "own_occurrences": 2,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "symbol": "punching_eccentricity_factor",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "DEAD (no external reference)"
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/__init__.py",
+      "symbol": "resolve",
+      "kind": "func",
+      "own_occurrences": 1,
+      "verdict": "UNUSED? (only defined, never called)"
+    }
+  ],
+  "private_never_referenced": [
+    {
+      "file": "backend/famidas/assembly/bridge.py",
+      "symbol": "_node_key"
+    },
+    {
+      "file": "backend/famidas/assembly/project.py",
+      "symbol": "_is_superstructure"
+    }
+  ],
+  "unused_imports": [
+    {
+      "file": "backend/famidas/benchmark.py",
+      "name": "annotations",
+      "line": 7
+    },
+    {
+      "file": "backend/famidas/bridge_doctor.py",
+      "name": "math",
+      "line": 6
+    },
+    {
+      "file": "backend/famidas/euro.py",
+      "name": "annotations",
+      "line": 2
+    },
+    {
+      "file": "backend/famidas/euro_convert.py",
+      "name": "annotations",
+      "line": 13
+    },
+    {
+      "file": "backend/famidas/latex_report.py",
+      "name": "annotations",
+      "line": 7
+    },
+    {
+      "file": "backend/famidas/latex_report.py",
+      "name": "re",
+      "line": 9
+    },
+    {
+      "file": "backend/famidas/latex_report.py",
+      "name": "_combination",
+      "line": 77
+    },
+    {
+      "file": "backend/famidas/midas.py",
+      "name": "MidasClient",
+      "line": 9
+    },
+    {
+      "file": "backend/famidas/midas.py",
+      "name": "probe_connection",
+      "line": 9
+    },
+    {
+      "file": "backend/famidas/section_checks.py",
+      "name": "annotations",
+      "line": 13
+    },
+    {
+      "file": "backend/famidas/section_checks.py",
+      "name": "Trace",
+      "line": 18
+    },
+    {
+      "file": "backend/famidas/server.py",
+      "name": "annotations",
+      "line": 2
+    },
+    {
+      "file": "backend/famidas/server.py",
+      "name": "HTTPStatus",
+      "line": 11
+    },
+    {
+      "file": "backend/famidas/workspace.py",
+      "name": "annotations",
+      "line": 2
+    },
+    {
+      "file": "backend/famidas/assembly/bridge.py",
+      "name": "annotations",
+      "line": 21
+    },
+    {
+      "file": "backend/famidas/assembly/bridge.py",
+      "name": "finite",
+      "line": 25
+    },
+    {
+      "file": "backend/famidas/assembly/bridge.py",
+      "name": "positive",
+      "line": 25
+    },
+    {
+      "file": "backend/famidas/assembly/project.py",
+      "name": "annotations",
+      "line": 12
+    },
+    {
+      "file": "backend/famidas/codes/bearings.py",
+      "name": "annotations",
+      "line": 21
+    },
+    {
+      "file": "backend/famidas/core/formula.py",
+      "name": "annotations",
+      "line": 29
+    },
+    {
+      "file": "backend/famidas/core/formula.py",
+      "name": "finite",
+      "line": 33
+    },
+    {
+      "file": "backend/famidas/core/provenance.py",
+      "name": "annotations",
+      "line": 8
+    },
+    {
+      "file": "backend/famidas/core/section_fibre.py",
+      "name": "annotations",
+      "line": 17
+    },
+    {
+      "file": "backend/famidas/core/units.py",
+      "name": "annotations",
+      "line": 7
+    },
+    {
+      "file": "backend/famidas/hydro/api.py",
+      "name": "annotations",
+      "line": 7
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "name": "annotations",
+      "line": 8
+    },
+    {
+      "file": "backend/famidas/hydro/contracts.py",
+      "name": "Any",
+      "line": 17
+    },
+    {
+      "file": "backend/famidas/hydro/envprobe.py",
+      "name": "annotations",
+      "line": 6
+    },
+    {
+      "file": "backend/famidas/hydro/layout.py",
+      "name": "annotations",
+      "line": 2
+    },
+    {
+      "file": "backend/famidas/hydro/numerics.py",
+      "name": "annotations",
+      "line": 6
+    },
+    {
+      "file": "backend/famidas/hydro/pipeline.py",
+      "name": "annotations",
+      "line": 12
+    },
+    {
+      "file": "backend/famidas/hydro/pipeline.py",
+      "name": "RunLayout",
+      "line": 26
+    },
+    {
+      "file": "backend/famidas/hydro/processes.py",
+      "name": "annotations",
+      "line": 12
+    },
+    {
+      "file": "backend/famidas/hydro/stage.py",
+      "name": "annotations",
+      "line": 8
+    },
+    {
+      "file": "backend/famidas/hydro/store.py",
+      "name": "annotations",
+      "line": 6
+    },
+    {
+      "file": "backend/famidas/ingest/designer_actions.py",
+      "name": "annotations",
+      "line": 13
+    },
+    {
+      "file": "backend/famidas/ingest/materials.py",
+      "name": "annotations",
+      "line": 14
+    },
+    {
+      "file": "backend/famidas/ingest/workplane.py",
+      "name": "annotations",
+      "line": 23
+    },
+    {
+      "file": "backend/famidas/solver/bridge_loads.py",
+      "name": "annotations",
+      "line": 22
+    },
+    {
+      "file": "backend/famidas/solver/bridge_run.py",
+      "name": "annotations",
+      "line": 11
+    },
+    {
+      "file": "backend/famidas/solver/combinations.py",
+      "name": "annotations",
+      "line": 14
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "name": "annotations",
+      "line": 16
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "name": "Trace",
+      "line": 22
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "name": "Citation",
+      "line": 23
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "name": "Evidence",
+      "line": 23
+    },
+    {
+      "file": "backend/famidas/solver/midas_bridge.py",
+      "name": "positive",
+      "line": 24
+    },
+    {
+      "file": "backend/famidas/hydro/gis/runner.py",
+      "name": "annotations",
+      "line": 22
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "name": "annotations",
+      "line": 8
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "name": "StageContext",
+      "line": 16
+    },
+    {
+      "file": "backend/famidas/hydro/gis/stages.py",
+      "name": "GisError",
+      "line": 17
+    },
+    {
+      "file": "backend/famidas/hydro/gis/synthetic.py",
+      "name": "annotations",
+      "line": 26
+    },
+    {
+      "file": "backend/famidas/hydro/hms/dss.py",
+      "name": "annotations",
+      "line": 16
+    },
+    {
+      "file": "backend/famidas/hydro/hms/launcher.py",
+      "name": "annotations",
+      "line": 13
+    },
+    {
+      "file": "backend/famidas/hydro/hms/project_writer.py",
+      "name": "annotations",
+      "line": 21
+    },
+    {
+      "file": "backend/famidas/hydro/hms/stages.py",
+      "name": "annotations",
+      "line": 12
+    },
+    {
+      "file": "backend/famidas/hydro/report/figures.py",
+      "name": "annotations",
+      "line": 18
+    },
+    {
+      "file": "backend/famidas/hydro/report/release.py",
+      "name": "annotations",
+      "line": 12
+    },
+    {
+      "file": "backend/famidas/hydro/report/render.py",
+      "name": "annotations",
+      "line": 18
+    },
+    {
+      "file": "backend/famidas/hydro/report/stages.py",
+      "name": "annotations",
+      "line": 6
+    },
+    {
+      "file": "backend/famidas/hydro/report/summarise.py",
+      "name": "annotations",
+      "line": 23
+    },
+    {
+      "file": "backend/famidas/hydro/report/validate.py",
+      "name": "annotations",
+      "line": 23
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/common.py",
+      "name": "annotations",
+      "line": 7
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/d8path.py",
+      "name": "annotations",
+      "line": 16
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/drainage_probe.py",
+      "name": "annotations",
+      "line": 15
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/make_dem.py",
+      "name": "annotations",
+      "line": 7
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s01_terrain.py",
+      "name": "annotations",
+      "line": 11
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s01_terrain.py",
+      "name": "np",
+      "line": 24
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s02_drainage.py",
+      "name": "annotations",
+      "line": 12
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s03_outlets.py",
+      "name": "annotations",
+      "line": 11
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s03_outlets.py",
+      "name": "Path",
+      "line": 15
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s04_basins.py",
+      "name": "annotations",
+      "line": 12
+    },
+    {
+      "file": "backend/famidas/hydro/gis/scripts/s05_characteristics.py",
+      "name": "annotations",
+      "line": 11
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g1.py",
+      "name": "annotations",
+      "line": 11
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "name": "annotations",
+      "line": 17
+    },
+    {
+      "file": "backend/famidas/codes/eurocode/g2.py",
+      "name": "Trace",
+      "line": 21
+    }
+  ]
+}

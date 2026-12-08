@@ -1,0 +1,216 @@
+### EN1992-1-1 L4505 :: ^7\.4\s+.*Deflection control
+7.4 ^{given in this Standard or substantiated by tests. }Deflection control 
+7.4.1 General considerations 
+(1)P  The deformation of a member or structure shall not be such that it adversely affects its 
+proper functioning or appearance. 
+(2)  Appropriate limiting values of deflection taking into account the nature of the structure, of 
+the finishes, partitions and fixings and upon the function of the structure should be established. 
+(3)  Deformations should not exceed those that can be accommodated by other connected 
+elements such as partitions, glazing, cladding, services or finishes. In some cases limitation 
+may be required to ensure the proper functioning of machinery or apparatus supported by the 
+structure, or to avoid ponding on flat roofs. _{result in satisfactory performance of buildings such as dwellings, offices, public buildings or factories.  Care }_{Note:}_{  The limiting deflections given in (4) and (5) below are derived from ISO 4356 and should generally }
+(4)  The appearance and general utility of the structure could be impaired when the calculated ^{should be taken to ensure that the limits are appropriate for the particular structure considered and that that }^{there are no special requirements. Further information on deflections and limiting values may be obtained from }^{ISO 4356. }
+sag of a beam, slab or cantilever subjected to quasi-permanent loads exceeds span/250. The 
+sag is assessed relative to the supports. Pre-camber may be used to compensate for some or 
+126 
+
+===== PDF p131 (printed p127) =====
+EN 1992-1-1:2004 (E) 
+all of the deflection but any upward deflection incorporated in the formwork should not generally 
+exceed span/250. 
+(5)  Deflections that could damage adjacent parts of the structure should be limited. For the 
+deflection after construction, span/500 is normally an appropriate limit for quasi-permanent 
+loads. Other limits may be considered, depending on the sensitivity of adjacent parts. 
+ (6)  The limit state of deformation may be checked by either:  
+- by limiting the span/depth ratio, according to 7.4.2 or 
+- _{moments are close to the cracking moment. The differences will depend on the dispersion of the material }_{Note:}_{  The actual deformations may differ from the estimated values, particularly if the values of applied }by comparing a calculated deflection, according to 7.4.3, with a limit value  
+7.4.2 Cases where calculations may be omitted ^{properties, on the environmental conditions, on the load history, on the restraints at the supports, ground }^{conditions, etc.   }
+(1)P  Generally, it is not necessary to calculate the deflections explicitly as simple rules, for 
+example limits to span/depth ratio may be formulated, which will be adequate for avoiding 
+deflection problems in normal circumstances. More rigorous checks are necessary for members 
+which lie outside such limits, or where deflection limits other than those implicit in simplified 
+methods are appropriate. 
+(2)  Provided that reinforced concrete beams or slabs in buildings are dimensioned so that they 
+comply with the limits of span to depth ratio given in this clause, their deflections may be 
+considered as not exceeding the limits set out in 7.4.1 (4) and (5). The limiting span/depth ratio 
+may be estimated using Expressions (7.16.a) and (7.16.b) and multiplying this by correction 
+factors to allow for the type of reinforcement used and other variables. No allowance has been 
+made for any pre-camber in the derivation of these Expressions. 
+⎡
+⎤
+3
+⎛
+⎞
+lρρ
+2
+⎢
+⎥
+⎜
+⎟
+=++−
+K115,1f^{0}2,3f^{0}1    if ρ≤ρ             (7.16.a) 
+⎜
+⎟
+⎢
+⎥
+d^{ck}ρ^{ck}ρ^{0}
+⎝
+⎠
+⎣
+⎦
+⎤
+⎡
+lρ1ρ'
+=++
+K115,1f^{0}f       if ρ > ρ             (7.16.b) 
+⎥
+⎢
+−
+d^{ck}ρρ'12^{ck}_{0}ρ^{0}
+⎦
+⎣
+where: 
+l/d is the limit span/depth  
+K is the factor to take into account the different structural systems 
+ρ_0 is the reference reinforcement ratio = √f_ck 10^{-3}
+ρ is the required tension reinforcement ratio at mid-span to resist the moment due to 
+the design loads (at support for cantilevers) 
+ρ´ is the required compression reinforcement ratio at mid-span to resist the moment due 
+to design loads (at support for cantilevers) 
+f_ck is in MPa units 
+Expressions (7.16.a) and (7.16.b) have been derived on the assumption that the steel stress, 
+under the appropriate design load at SLS at a cracked section at the mid-span of a beam or 
+slab or at the support of a cantilever, is 310 MPa, (corresponding roughly to f_yk = 500 MPa). 
+127 
+
+===== PDF p132 (printed p128) =====
+EN 1992-1-1:2004 (E) 
+Where other stress levels are used, the values obtained using Expression (7.16) should be 
+multiplied by 310/_sσ.  It will normally be conservative to assume that: 
+310 /_s σ = 500 /(f_ykA_s,req / A_s,prov)      (7.17) 
+where: 
+σ_sis the tensile steel stress at mid-span (at support for cantilevers) under the design  
+load at SLS 
+A_s,prov is the area of steel provided at this section 
+A_s,req  is the area of steel required at this section for ultimate limit state 
+For flanged sections where the ratio of the flange breadth to the rib breadth exceeds 3, the 
+values of l/d given by Expression (7.16) should be multiplied by 0,8. 
+For beams and slabs, other than flat slabs, with spans exceeding 7 m, which support partitions 
+liable to be damaged by excessive deflections, the values of l/d given by Expression (7.16) 
+should be multiplied by 7 / l_eff (l_eff in metres, see 5.3.2.2 (1)). 
+For flat slabs where the greater span exceeds 8,5 m, and which support partitions liable to be 
+damaged by excessive deflections, the values of l/d given by Expression (7.16) should be 
+multiplied by 8,5 / _{Simply supported beam, one- or }_{two-way spanning simply }_{supported slab }_{End span of continuous beam or }_{one-way continuous slab or two-}_{way spanning slab continuous over }_{one long side }_{Interior span of beam or one-way }_{or two-way spanning slab }_{Slab supported on columns without }_{beams (flat slab) (based on longer }_{span) }_{Cantilever }_{Note:}_{given in Table 7.4N. Values obtained using Expression (7.16) for common cases (C30, }_{structural systems and reinforcement ratios }_{Table 7.4N:  Basic ratios of span/effective depth for reinforced concrete members without axial }_{  Values of }_{Structural System }_{K}l_{compression }_eff_{ for use in a Country may be found in its National Annex.  Recommended values of } (l_eff in metres). _{K  }_{ρ}_{= 0,5 % and }_{Concrete highly stressed }_{ρ }_{= 1,5% }_{ρ}_{= 1,5 %) are also given.  }_{Concrete lightly stressed }_{ρ}_{σ}_{ = 0,5% }_{s }_{= 310 MPa, different }_{K }_{are }
+20 
+14 
+1,0 
+26 
+18 
+1,3 
+30 
+20 
+1,5 
+24 
+17 
+1,2 
+8 
+6 
+0,4 
+Note 1:  The values given have been chosen to be generally conservative and calculation may frequently 
+show that thinner members are possible. 
+Note 2:  For 2-way spanning slabs, the check should be carried out on the basis of the shorter span. For 
+flat slabs the longer span should be taken. 
+Note 3:  The limits given for flat slabs correspond to a less severe limitation than a mid-span deflection of 
+span/250 relative to the columns. Experience has shown this to be satisfactory. 
+The values given by Expression (7.16) and Table 7.4N have been derived from results of a parametric study 
+made for a series of beams or slabs simply supported with rectangular cross section, using the general 
+128 
+
+===== PDF p133 (printed p129) =====
+EN 1992-1-1:2004 (E) 
+7.4.3 Checking deflections by calculation ^{permanent load was assumed as 50% of the corresponding total design load. The span/depth limits obtained }^{were considered. For a given area of tension reinforcement the ultimate moment was calculated and the quasi-}^{satisfy the limiting deflection given in 7.4.1(5). }^{approach given in 7.4.3. Different values of concrete strength class and a 500 MPa characteristic yield strength }
+(1)P  Where a calculation is deemed necessary, the deformations shall be calculated under 
+load conditions which are appropriate to the purpose of the check. 
+(2)P The calculation method adopted shall represent the true behaviour of the structure under 
+relevant actions to an accuracy appropriate to the objectives of the calculation. 
+(3)  Members which are not expected to be loaded above the level which would cause the 
+tensile strength of the concrete to be exceeded anywhere within the member should be 
+considered to be uncracked. Members which are expected to crack, but may not be fully 
+cracked, will behave in a manner intermediate between the uncracked and fully cracked 
+conditions and, for members subjected mainly to flexure, an adequate prediction of behaviour is 
+given by Expression (7.18): 
+α = _II ζα+ (1 - ζ )_I      α     (7.18) 
+where 
+αis the deformation parameter considered which may be, for example, a 
+strain, a curvature, or a rotation. (As a simplification, α may also be taken as a 
+deflection - see (6) below) 
+α_I, _IIα  are the values of the parameter calculated for the uncracked and fully 
+cracked conditions respectively 
+ζis a distribution coefficient (allowing for tensioning stiffening at a section) given by 
+Expression (7.19): 
+2
+⎞
+⎛
+σ
+⎜
+ζβ     (7.19) 
+ = 1 - ^{sr}⎟
+⎟
+⎜
+σ
+⎠
+⎝
+s
+ζ  = 0 for uncracked sections 
+βis a coefficient taking account of the influence of the duration of the loading 
+or of repeated loading on the average strain 
+= 1,0 for a single short-term loading 
+= 0,5 for sustained loads or many cycles of repeated loading 
+σ_sis the stress in the tension reinforcement calculated on the basis of a 
+cracked section 
+σ_sris the stress in the tension reinforcement calculated on the basis of a 
+cracked section under the loading conditions causing first cracking _{Note:}_{σ}_{/}_{σ}_{ may be replaced by }_{M}_{/}_{M}_{ for flexure or }_{N}_{/}_{N}_{ for pure tension, where }_{M}_{is the cracking moment }
+(4)  Deformations due to loading may be assessed using the tensile strength and the effective ^{and }^{N}^{cr}^{ is the cracking force. }^{sr}^{s}^{cr}^{cr}^{cr }
+modulus of elasticity of the concrete (see (5)).  
+129 
+
+===== PDF p134 (printed p130) =====
+EN 1992-1-1:2004 (E) 
+Table 3.1 indicates the range of likely values for tensile strength. In general, the best estimate 
+of the behaviour will be obtained if f_ctm is used. Where it can be shown that there are no axial 
+tensile stresses (e.g. those caused by shrinkage or thermal effects) the flexural tensile strength, 
+f_ctm,fl, (see 3.1.8) may be used. 
+(5)  For loads with a duration causing creep, the total deformation including creep may be 
+calculated by using an effective modulus of elasticity for concrete according to Expression 
+(7.20): 
+E
+E=^{cm}     (7.20) 
+(_{0})
+1^{c}^{,}^{eff}+ϕ∞,t
+where: 
+ϕ(∞,t_0)  is the creep coefficient relevant for the load and time interval (see 3.1.3) 
+(6)  Shrinkage curvatures may be assessed using Expression (7.21): 
+S
+1
+εα
+=     (7.21) 
+r_{cs}^{cs}^{e}Ι
+where: 
+1/r_csis the curvature due to shrinkage 
+ε_csis the free shrinkage strain (see 3.1.4) 
+Sis the first moment of area of the reinforcement about the centroid of the section 
+Ιis the second moment of area of the section 
+α_eis the effective modular ratio 
+α_e = E_s / E_c,eff 
+S and Ιshould be calculated for the uncracked condition and the fully cracked condition, the 
+final curvature being assessed by use of Expression (7.18). 
+(7)  The most rigorous method of assessing deflections using the method given in (3) above is 
+to compute the curvatures at frequent sections along the member and then calculate the 
+deflection by numerical integration. In most cases it will be acceptable to compute the deflection 
+twice, assuming the whole member to be in the uncracked and fully cracked condition in turn, 
+and then interpolate using Expression (7.18).  _{Note:}_{given in this Standard and substantiated by tests. }_{  Where simplified methods of calculating deflections are used they should be based on the properties }
+130 
+
+===== PDF p135 (printed p131) =====
+EN 1992-1-1:2004 (E) 
+SECTION  8    DETAILING OF REINFORCEMENT AND PRESTRESSING TENDONS - 

@@ -1,0 +1,123 @@
+======= EN1990
+  A2.2.1     pdf=  63 printed=  61  General
+  A2.2.2     pdf=  65 printed=  63  Combination rules for road bridges
+  A2.2.3     pdf=  66 printed=  64  Combination rules for footbridges
+  A2.2.4     pdf=  66 printed=  64  Combination rules for railway bridges
+  A2.2.5     pdf=  67 printed=  65  Combinations of actions for accidental (non seismic) design situations
+  A2.2.6     pdf=  67 printed=  65  Values of ψ factors
+  A2.3.1     pdf=  60 printed=  58  Table A2.4(A)
+  A2.3.2     pdf=  60 printed=  58  Table A2.5
+  A2.3.3     NOT-FOUND
+  A2.4.1     pdf=  76 printed=  74  General
+  A2.4.2     pdf=  77 printed=  75  Serviceability criteria regarding deformation and vibration for road bridges
+  A2.4.3     pdf=  77 printed=  75  Verifications concerning vibration for footbridges due to pedestrian traffic
+  A2.5       NOT-FOUND
+  A2.6       NOT-FOUND
+  A2.7       pdf=  61 printed=  59  NOTE
+  A2.8       pdf=  61 printed=  59  NOTE 3
+  A2.9       NOT-FOUND
+======= EN1991-2
+  4.2        pdf=  35 printed=  31  Representation of actions
+  4.3.1      pdf=  39 printed=  35  General and associated design situations
+  4.3.2      pdf=  39 printed=  35  Load Model 1
+  4.3.3      pdf=  42 printed=  38  Load Model 2
+  4.3.4      pdf=  43 printed=  39  Load Model 3 (special vehicles)
+  4.4.1      pdf=  45 printed=  41  Braking and acceleration forces
+  4.4.2      pdf=  46 printed=  42  Centrifugal and other transverse forces
+  4.4.3      NOT-FOUND
+  4.4.4      NOT-FOUND
+  4.4.5      NOT-FOUND
+  4.5        pdf=  46 printed=  42  Groups of traffic loads on road bridges
+  4.5.1      pdf=  46 printed=  42  Characteristic values of the multi-component action
+  4.6.1      pdf=  49 printed=  45  General
+  4.6.2      pdf=  52 printed=  48  Fatigue Load Model 1 (similar to LM1)
+  4.7        pdf=  57 printed=  53  Actions for accidental design situations
+  4.8        pdf=  60 printed=  56  Actions on pedestrian parapets
+  4.9        pdf=  61 printed=  57  Load models for abutments and walls adjacent to bridges
+  5.1        pdf=  63 printed=  59  Field of application
+  5.2        pdf=  63 printed=  59  Representation of actions
+  5.3        pdf=  64 printed=  60  Static models for vertical loads - characteristic values
+  5.4        pdf=  66 printed=  62  Static model for horizontal forces - Characteristic values
+======= EN1991-1-5
+  5.1        pdf=  21 printed=  17  General
+  5.2        pdf=  21 printed=  17  Determination of temperatures
+  5.3        pdf=  22 printed=  18  Determination of temperature profiles
+  5.4        NOT-FOUND
+  5.5        NOT-FOUND
+  6.1        NOT-FOUND
+======= EN1992-1-1
+  3.1.2      pdf=  31 printed=  27  Strength
+  3.1.3      pdf=  32 printed=  28  Elastic deformation
+  3.1.6      pdf=  38 printed=  34  Design compressive and tensile strengths
+  3.1.7      pdf=  38 printed=  34  Stress-strain relations for the design of cross-sections
+  3.2.3      pdf=  42 printed=  38  Strength
+  3.2.4      pdf=  42 printed=  38  Ductility characteristics
+  3.2.7      pdf=  44 printed=  40  Design assumptions
+  5.5.4      NOT-FOUND
+  5.8.3      pdf=  69 printed=  65  Simplified criteria for second order effects
+  5.8.4      pdf=  72 printed=  68  Creep
+  5.8.5      pdf=  72 printed=  68  Methods of analysis
+  5.8.6      pdf=  73 printed=  69  General method
+  5.10.1     pdf=  79 printed=  75  General
+  6.1        NOT-FOUND
+  6.2.2      pdf=  89 printed=  85  Members not requiring design shear reinforcement
+  6.2.3      pdf=  92 printed=  88  Members requiring design shear reinforcement
+  6.3.1      pdf=  98 printed=  94  General
+  6.3.2      pdf=  99 printed=  95  Design procedure
+  6.4.2      pdf= 102 printed=  98  Load distribution and basic control perimeter
+  6.4.3      pdf= 105 printed= 101  Punching shear calculation
+  6.4.4      pdf= 108 printed= 104  Punching shear resistance of slabs and column bases without shear reinforcement
+  6.4.5      pdf= 109 printed= 105  Punching shear resistance of slabs and column bases with shear reinforcement
+  6.4.6      NOT-FOUND
+  7.3        NOT-FOUND
+  7.4        NOT-FOUND
+  8.2        NOT-FOUND
+  8.3        NOT-FOUND
+  8.4        NOT-FOUND
+  8.5        NOT-FOUND
+  9.2        NOT-FOUND
+======= EN1992-2
+  4.1        NOT-FOUND
+  4.2        NOT-FOUND
+  5.1        NOT-FOUND
+  5.2        NOT-FOUND
+  5.3        NOT-FOUND
+  5.4        NOT-FOUND
+  5.5        NOT-FOUND
+  6.1        NOT-FOUND
+  6.2        NOT-FOUND
+  7.1        NOT-FOUND
+  8.1        NOT-FOUND
+  9.1        NOT-FOUND
+  9.2        NOT-FOUND
+======= EN1992-3
+  5.1        NOT-FOUND
+  5.2        NOT-FOUND
+  6.1        NOT-FOUND
+  6.2        NOT-FOUND
+  7.1        NOT-FOUND
+  8.1        NOT-FOUND
+  9.1        NOT-FOUND
+======= EN1993-1-1
+  6.2.1      NOT-FOUND
+  6.2.2      NOT-FOUND
+  6.2.3      NOT-FOUND
+  6.2.4      NOT-FOUND
+  6.2.5      NOT-FOUND
+  6.2.6      NOT-FOUND
+  6.3.1      NOT-FOUND
+  6.3.2      NOT-FOUND
+  6.3.3      NOT-FOUND
+  6.4.1      NOT-FOUND
+  6.4.2      NOT-FOUND
+======= EN1997-1
+  2.4.2      pdf=  28 printed=  24  Actions
+  7.2        NOT-FOUND
+  7.3        NOT-FOUND
+  8.1        NOT-FOUND
+  8.2        NOT-FOUND
+  8.3        NOT-FOUND
+  8.4        NOT-FOUND
+  8.5        NOT-FOUND
+  9.1        NOT-FOUND
+  9.2        NOT-FOUND

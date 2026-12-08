@@ -1,0 +1,1404 @@
+
+===== PDF p40 (printed p38) =====
+EN 1990:2002 (E)
+(5) Where relevant to the specific material and the method of assessment : 
+–thermal models may be based on the assumption of a uniform or a non-uniform tem-
+perature within cross-sections and along members ; 
+–structural models may be confined to an analysis of individual members or may ac-
+count for the interaction between members in fire exposure. 
+(6) The models of mechanical behaviour of structural members at elevated temperatures 
+should be non-linear. 
+NOTE  See also EN 1991 to EN 1999. 
+5.2 Design assisted by testing 
+(1)Design may be based on a combination of tests and calculations. 
+NOTE  Testing may be carried out, for example, in the following circumstances : 
+–if adequate calculation models are not available ; 
+–if a large number of similar components are to be used ; 
+–to confirm by control checks assumptions made in the design. 
+See Annex D. 
+(2)P Design assisted by test results shall achieve the level of reliability required for the 
+relevant design situation. The statistical uncertainty due to a limited number of test re-
+sults shall be taken into account. 
+(3) Partial factors (including those for model uncertainties) comparable to those used in 
+EN 1991 to EN 1999 should be used. 
+38
+
+===== PDF p41 (printed p39) =====
+EN 1990:2002 (E)
+Section 6     Verification by the partial factor method 
+6.1 General 
+(1)P When using the partial factor method, it shall be verified that, in all relevant design 
+situations, no relevant limit state is exceeded when design values for actions or effects of 
+actions and resistances are used in the design models. 
+(2) For the selected design situations and the relevant limit states the individual actions for 
+the critical load cases should be combined as detailed in this section. However actions that 
+cannot occur simultaneously, for example due to physical reasons, should not be 
+considered together in combination. 
+(3) Design values should be obtained by using : 
+-the characteristic, or 
+- other representative values, 
+in combination with partial and other factors as defined in this section and EN 1991 to 
+EN 1999. 
+(4) It can be appropriate to determine design values directly where conservative values 
+should be chosen. 
+(5)P Design values directly determined on statistical bases shall correspond to at least 
+the same degree of reliability for the various limit states as implied by the partial factors 
+given in this standard. 
+6.2 Limitations 
+(1) The use of the Application Rules given in EN 1990 is limited to ultimate and 
+serviceability limit state verifications of structures subject to static loading, including cases 
+where the dynamic effects are assessed using equivalent quasi-static loads and dynamic 
+amplification factors, including wind or traffic loads. For non-linear analysis and fatigue 
+the specific rules given in various Parts of EN 1991 to EN 1999 should be applied. 
+6.3 Design values 
+6.3.1 Design values of actions 
+(1) The design value F_d of an action F can be expressed in general terms as : 
+F_{d}= γ_{f}F_{rep}(6.1a) 
+with : 
+F_{rep}=ψ_{k}F(6.1b) 
+where : 
+39
+
+===== PDF p42 (printed p40) =====
+EN 1990:2002 (E)
+F_{k}is the characteristic value of the action. 
+F_repis the relevant representative value of the action. 
+γ_{f}is a partial factor for the action which takes account of the possibility of unfa-
+vourable deviations of the action values from the representative values. 
+ψis either 1,00 or _0ψ,_1 ψ or_2 ψ.
+(2) For seismic actions the design value A_Ed should be determined taking account of the 
+structural behaviour and other relevant criteria detailed in EN 1998. 
+6.3.2 Design values of the effects of actions 
+(1) For a specific load case the design values of the effects of actions (E_d) can be expressed 
+in general terms as : 
+{}
+E=γEγF;ai≥1(6.2) 
+dSdf,irep,id
+where : 
+a_{d}is the design values of the geometrical data (see 6.3.4) ;
+γ_{Sd}is a partial factor taking account of uncertainties : 
+− in modelling the effects of actions ; 
+− in some cases, in modelling the actions. 
+NOTE  In a more general case the effects of actions depend on material properties. 
+(2) In most cases, the following simplification can be made : 
+{}
+E_{d}=E_{F}γ_{,}_{i}_{rep}F_{,}_{i};a_{d}i≥1(6.2a) 
+with : 
+γ=γ×γ(6.2b) 
+F,iSdf,i
+NOTE  When relevant, e.g. where geotechnical actions are involved, partial factors _F,iγ can be applied to 
+the effects of individual actions or only one particular factor _Fγ can be globally applied to the effect of the 
+combination of actions with appropriate partial factors. 
+(3)P Where a distinction has to be made between favourable and unfavourable effects of 
+permanent actions, two different partial factors shall be used (_G,infγ and _G,supγ).
+(4) For non-linear analysis (i.e. when the relationship between actions and their effects is 
+not linear), the following simplified rules may be considered in the case of a single 
+predominant action : 
+a)When the action effect increases more than the action, the partial factor _Fγ should be 
+applied to the representative value of the action. 
+40
+
+===== PDF p43 (printed p41) =====
+EN 1990:2002 (E)
+b)When the action effect increases less than the action, the partial factor _Fγ should be 
+applied to the action effect of the representative value of the action. 
+NOTE  Except for rope, cable and membrane structures, most structures or structural elements are in category 
+a).
+(5) In those cases where more refined methods are detailed in the relevant EN 1991 to 
+EN 1999 (e.g. for prestressed structures), they should be used in preference to 6.3.2(4). 
+6.3.3 Design values of material or product properties 
+(1) The design value X_d of a material or product property can be expressed in general 
+terms as : 
+X
+X_{d}^{k}
+= η γ_{m}(6.3) 
+where : 
+X_kis the characteristic value of the material or product property (see 4.2(3)) ; 
+ηis the mean value of the conversion factor taking into account  
+–volume and scale effects, 
+–effects of moisture and temperature, and 
+–any other relevant parameters ; 
+γ_{m}is the partial factor for the material or product property to take account of : 
+–the possibility of an unfavourable deviation of a material or product property 
+from its characteristic value ; 
+–the random part of the conversion factor η.
+(2) Alternatively, in appropriate cases, the conversion factor η may be : 
+–implicitly taken into account within the characteristic value itself, or  
+–by using _Mγ instead of _mγ (see expression (6.6b)). 
+NOTE  The design value can be established by such means as : 
+–empirical relationships with measured physical properties, or 
+–with chemical composition, or 
+–from previous experience, or 
+– from values given in European Standards or other appropriate documents. 
+6.3.4 Design values of geometrical data 
+(1) Design values of geometrical data such as dimensions of members that are used to 
+assess action effects and/or resistances may be represented by nominal values : 
+a_d = a_nom(6.4) 
+41
+
+===== PDF p44 (printed p42) =====
+EN 1990:2002 (E)
+(2)P Where the effects of deviations in geometrical data (e.g. inaccuracy in the load 
+application or location of supports) are significant for the reliability of the structure (e.g. by 
+second order effects) the design values of geometrical data shall be defined by : 
+a_{d}=a_{nom}±Δa(6.5) 
+where : 
+Δatakes account of : 
+–the possibility of unfavourable deviations from the characteristic or nominal 
+values ; 
+–the cumulative effect of a simultaneous occurrence of several geometrical de-
+viations.
+NOTE 1a_d can also represent geometrical imperfections where a_nom = 0 (i.e.,Δa ≠0).
+NOTE 2  Where relevant, EN 1991 to EN 1999 provide further provisions. 
+(3) Effects of other deviations should be covered by partial factors
+–on the action side (_Fγ), and/or 
+–resistance side (_Mγ).
+NOTE  Tolerances are defined in the relevant standards on execution referred to in EN 1990 to EN 1999. 
+6.3.5 Design resistance 
+(1) The design resistance R_d can be expressed in the following form : 
+­X
+½
+11
+°¾
+°®
+{}
+ki
+;;1
+R=RXa=R_{m}_{i}a_{d}i
+η(6.6) 
+≥_{,}^{,}
+ddidi
+γγγ
+°¿
+°¯
+RdRd
+,
+where : 
+γ_{Rd}is a partial factor covering uncertainty in the resistance model, plus geometric 
+deviations if these are not modelled explicitly (see 6.3.4(2)); 
+X_d,iis the design value of material property i.
+(2) The following simplification of expression (6.6) may be made : 
+X_{k}_{i}
+½
+­
+°¾
+°®
+R_{d}R_{i}_{,};a
+η^{,}i ≥ 1 (6.6a) 
+=_{M}_{i}_{d}
+γ
+°¿
+°¯
+where : 
+γ=γ×γ(6.6b)
+M,iRdm,i
+NOTE_iη may be incorporated in _M,iγ, see 6.3.3.(2).
+42
+
+===== PDF p45 (printed p43) =====
+EN 1990:2002 (E)
+(3) Alternatively to expression (6.6a), the design resistance may be obtained directly from 
+the characteristic value of a material or product resistance, without explicit determination of 
+design values for individual basic variables, using : 
+R
+R_{d}=^{k}(6.6c) 
+γ
+M
+NOTE  This is applicable to products or members made of a single material (e.g. steel) and is also used in 
+connection with Annex D “Design assisted by testing”. 
+(4) Alternatively to expressions (6.6a) and (6.6c), for structures or structural members that 
+are analysed by non-linear methods, and comprise more than one material acting in 
+association, or where ground properties are involved in the design resistance, the following 
+expression for design resistance can be used : 
+γ
+½
+­
+1
+°¾
+°®
+1,
+m
+RRX;X;a
+ηη(6.6d) 
+=_{>}_{m}_{i}_{d}
+11,,()1
+dkikii
+γ
+γ
+°¿
+°¯
+1,
+,
+M
+NOTE  In some cases, the design resistance can be expressed by applying directly _Mγ partial factors to the 
+individual resistances due to material properties. 
+6.4 Ultimate limit states 
+6.4.1 General 
+(1)P The following ultimate limit states shall be verified as relevant : 
+a)EQU : Loss of static equilibrium of the structure or any part of it considered as a 
+rigid body, where : 
+–minor variations in the value or the spatial distribution of actions from a single 
+source are significant, and 
+–the strengths of construction materials or ground are generally not governing ;  
+b)STR : Internal failure or excessive deformation of the structure or structural mem-
+bers, including footings, piles, basement walls, etc., where the strength of construc-
+tion materials of the structure governs ; 
+c)GEO : Failure or excessive deformation of the ground where the strengths of soil or 
+rock are significant in providing resistance ; 
+d)FAT : Fatigue failure of the structure or structural members. 
+NOTE  For fatigue design, the combinations of actions are given in EN 1992 to EN 1999. 
+(2)P The design values of actions shall be in accordance with Annex A.
+43
+
+===== PDF p46 (printed p44) =====
+EN 1990:2002 (E)
+6.4.2 Verifications of static equilibrium and resistance 
+(1)P When considering a limit state of static equilibrium of the structure (EQU), it shall be 
+verified that : 
+E ≤E(6.7) 
+d ,dstd ,stb
+where : 
+E_d ,dstis the design value of the effect of destabilising actions ; 
+E_d ,stbis the design value of the effect of stabilising actions. 
+(2) Where appropriate the expression for a limit state of static equilibrium may be 
+supplemented by additional terms, including, for example, a coefficient of friction between 
+rigid bodies. 
+(3)P When considering a limit state of rupture or excessive deformation of a section, 
+member or connection (STR and/or GEO), it shall be verified that :  
+E_d ≤R_d(6.8) 
+where : 
+E_dis the design value of the effect of actions such as internal force, moment or a vector 
+representing several internal forces or moments ; 
+R_dis the design value of the corresponding resistance. 
+NOTE.1  Details for the methods STR and GEO are given in Annex A. 
+NOTE 2  Expression (6.8) does not cover all verification formats concerning buckling, i.e. failure that happens 
+where second order effects cannot be limited by the structural response, or by an acceptable structural 
+response. See EN 1992 to EN 1999. 
+6.4.3 Combination of actions (fatigue verifications excluded) 
+6.4.3.1 General 
+(1)P For each critical load case, the design values of the effects of actions (E_d) shall be 
+determined by combining the values of actions that are considered to occur simultaneously. 
+(2) Each combination of actions should include : 
+–a leading variable action, or 
+–an accidental action. 
+(3) The combinations of actions should be in accordance with 6.4.3.2 to 6.4.3.4. 
+44
+
+===== PDF p47 (printed p45) =====
+EN 1990:2002 (E)
+(4)P Where the results of a verification are very sensitive to variations of the magnitude of 
+a permanent action from place to place in the structure, the unfavourable and the favourable 
+parts of this action shall be considered as individual actions. 
+NOTE  This applies in particular to the verification of static equilibrium and analogous limit states, see 
+6.4.2(2).
+(5) Where several effects of one action (e.g. bending moment and normal force due to self-
+weight) are not fully correlated, the partial factor applied to any favourable component may 
+be reduced. 
+NOTE  For further guidance on this topic see the clauses on vectorial effects in EN 1992 to EN 1999. 
+(6) Imposed deformations should be taken into account where relevant. 
+NOTE  For further guidance, see 5.1.2.4(P) and EN 1992 to EN 1999. 
+6.4.3.2 Combinations of actions for persistent or transient design situations (funda-
+mental combinations) 
+(1) The general format of effects of actions should be : 
+{}
+E_{d}=_{Sd}γE_{g}γ_{,}_{j}G_{k}_{,}_{j};γ_{p}P;_{q}γ_{1,}Q_{k}_{1,};_{q}γ_{,}_{i}_{,0}ψ_{i}Q_{k}_{,}_{i}j≥1;i>1(6.9a) 
+(2) The combination of effects of actions to be considered should be based on 
+–the design value of the leading variable action, and 
+–the design combination values of accompanying variable actions : 
+NOTE  See also 6.4.3.2(4). 
+{}
+E_{d}=E_{G}γ_{,}_{j}G_{k}_{,}_{j};_{P}γP;_{Q}γ_{1,}Q_{k}_{1,};_{Q}γ_{,}_{i}_{,0}ψ_{i}Q_{k}_{,}_{i}j≥1;i>1(6.9b) 
+(3) The combination of actions in brackets {  }, in (6.9b) may either be expressed as : 
+¦γG"+"γP"+"γQ"+"¦γψQ(6.10) 
+G,jk,jPQ,1k,1Q,i0,ik,i
+j≥1i>1
+or, alternatively for STR and GEO limit states, the less favourable of the two following 
+expressions:
+(6.10a)
+""""""
+GPQQ
+γγγψγψ
+¦+++¦
+­
+,,1,1,01,,,0,
+GjkjPQkQiiki
+11
+ji
+°
+≥>
+®
+(6.10b)
+""""""
+GPQQ
+ξγγγγψ
+¦+++¦
+,,1,1,,,0,
+jGjkjPQkQiiki
+°
+11
+ji
+≥>
+¯
+Where : 
+"+ " implies "to be combined with" 
+Σimplies "the combined effect of" 
+ξis a reduction factor for unfavourable permanent actions G
+45
+
+===== PDF p48 (printed p46) =====
+EN 1990:2002 (E)
+NOTE  Further information for this choice is given in Annex A. 
+(4) If the relationship between actions and their effects is not linear, expressions (6.9a) or 
+(6.9b) should be applied directly, depending upon the relative increase of the effects of 
+actions compared to the increase in the magnitude of actions (see also 6.3.2.(4)). 
+6.4.3.3 Combinations of actions for accidental design situations 
+(1) The general format of effects of actions should be : 
+{}
+E_{d}=EG_{k}_{,}_{j};P;_{d}A;(_{1,1}ψor_{2,1}ψ)Q_{k}_{1,};_{,2}ψ_{i}Q_{k}_{,}_{i}j≥1;i>1(6.11a) 
+(2) The combination of actions in brackets {  } can be expressed as : 
+(6.11b) _ψ_ψ_ψ
+G"+"P"+"A"+"(or)Q"+"Q
+¦_{j}_{≥}_{1}_k,_j_d_{1,1}_{2,1}_k,1_{i}_{>}_{1}¦_{2,}_{i}_k,_i
+(3) The choice between _1,1ψQ_k,1 or _2,1ψQ_k,1 should be related to the relevant accidental 
+design situation (impact, fire or survival after an accidental event or situation). 
+NOTE  Guidance is given in the relevant Parts of EN 1991 to EN 1999. 
+(4) Combinations of actions for accidental design situations should either  
+–involve an explicit accidental action A (fire or impact), or 
+–refer to a situation after an accidental event (A = 0). 
+For fire situations, apart from the temperature effect on the material properties, A_d should 
+represent the design value of the indirect thermal action due to fire. 
+6.4.3.4 Combinations of actions for seismic design situations 
+(1) The general format of effects of actions should be : 
+{}
+E_{d}=EG_{k}_{,}_{j};P;_{Ed}A;_{,2}ψ_{i}Q_{k}_{,}_{i}j≥1;i≥1(6.12a) 
+(2) The combination of actions in brackets {  } can be expressed as : 
+G"+"P"+"A"+"ψQ(6.12b) 
+¦_{j}_{≥}_{1}_k_,_j_Ed_{i}_{≥}_{1}¦_{2,}_{i}_k,_i
+6.4.4 Partial factors for actions and combinations of actions 
+(1) The values of the γ and ψ factors for actions should be obtained from EN 1991 and 
+from Annex A. 
+46
+
+===== PDF p49 (printed p47) =====
+EN 1990:2002 (E)
+6.4.5 Partial factors for materials and products 
+(1) The partialfactors for properties of materials and products should be obtained from 
+EN 1992 to EN 1999. 
+6.5 Serviceability limit states 
+6.5.1 Verifications
+(1)P It shall be verified that : 
+E_d ≤ C_d(6.13) 
+where : 
+C_dis the limiting design value of the relevant serviceability criterion. 
+E_dis the design value of the effects of actions specified in the serviceability 
+criterion, determined on the basis of the relevant combination. 
+6.5.2 Serviceability criteria 
+(1) The deformations to be taken into account in relation to serviceability requirements 
+should be as detailed in the relevant Annex A according to the type of construction 
+works, or agreed with the client or the National authority. 
+NOTE  For other specific serviceability criteria such as crack width, stress or strain limitation, slip 
+resistance, see EN 1991 to EN 1999. 
+6.5.3 Combination of actions 
+(1) The combinations of actions to be taken into account in the relevant design 
+situations should be appropriate for the serviceability requirements and performance 
+criteria being verified. 
+(2) The combinations of actions for serviceability limit states  are defined symbolically 
+by the following expressions (see also 6.5.4) : 
+NOTE  It is assumed, in these expressions, that all partial factors are equal to 1. See Annex A and 
+EN 1991 to EN 1999. 
+a) Characteristic combination : 
+{}
+E_{d}=EG_{k}_{,}_{j};P;Q_{k}_{1,};_{,0}ψ_{i}Q_{k}_{,}_{i}j≥1;i>1(6.14a) 
+in which the combination of actions in brackets {  } (called the characteristic combination), 
+can be expressed as : 
+47
+
+===== PDF p50 (printed p48) =====
+EN 1990:2002 (E)
+G"+"P"+"Q"+"ψQ(6.14b) 
+¦¦
+k,jk,10,ik,i
+j≥1i>1
+NOTE  The characteristic combination is normally used for irreversible limit states. 
+b) Frequent combination : 
+{}
+E_{d}=EG_{k}_{,}_{j};P;_{1,1}ψQ_{k}_{1,};_{,2}ψ_{i}Q_{k}_{,}_{i}j≥1;i>1(6.15a) 
+in which the combination of actions in brackets {  }, (called the frequent combination), can 
+be expressed as : 
+G"+"P"+"ψQ"+"ψQ(6.15b) 
+¦¦
+k,j1,1k,12,ik,i
+j≥1i>1
+NOTE  The frequent combination is normally used for reversible limit states. 
+c) Quasi-permanent combination : 
+{}
+E_{d}=EG_{k}_{,}_{j};P;_{,2}ψ_{i}Q_{k}_{,}_{i}j≥1;i≥1(6.16a) 
+in which the combination of actions in brackets {  }, (called the quasi-permanent 
+combination), can be expressed as : 
+G"+"P"+"ψQ(6.16b) 
+¦¦
+k,j2,ik,i
+j≥1i≥1
+where the notation is as given in 1.6 and 6.4.3(1). 
+NOTE  The quasi-permanent combination is normally used for long-term effects and the appearance of 
+the structure. 
+(3) For the representative value of the prestressing action (i.e.P_k or P_m), reference 
+should be made to the relevant design Eurocode for the type of prestress under 
+consideration.
+(4)P Effects of actions due to imposed deformations shall be considered where relevant. 
+NOTE  In some cases expressions (6.14) to (6.16) require modification. Detailed rules are given in the 
+relevant Parts of EN 1991 to EN 1999. 
+6.5.4 Partial factors for materials 
+(1) For serviceability limit states the partial factors _Mγ for the properties of materials 
+should be taken as 1,0 except if differently specified in EN 1992 to EN 1999. 
+48
+
+===== PDF p60 (printed p58) =====
+EN 1990:2002 (E)
+Annex A2 
+(normative) 
+Application for bridges 
+National Annex for EN 1990 Annex A2 
+National choice is allowed in EN 1990 Annex A2 through the following clauses: 
+General clauses 
+Clause Item 
+A2.1 (1) NOTE 3 Use of Table 2.1: Design working life 
+A2.2.1(2) NOTE 1 Combinations involving actions which are outside the scope of EN 1991 
+A2.2.6(1) NOTE 1 Values of ψ factors 
+A2.3.1(1) Alteration of design values of actions for ultimate limit states 
+A2.3.1(5) Choice of Approach 1, 2 or 3 
+A2.3.1(7) Definition of forces due to ice pressure 
+A2.3.1(8) Values of _Pγ factors for prestressing actions where not specified in the 
+relevant design Eurocodes 
+A2.3.1 Table A2.4(A) 
+Values of γ factors 
+NOTES 1 and 2 
+A2.3.1 Table A2.4(B) - NOTE 1: choice between 6.10 and 6.10a/b 
+- NOTE 2: Values of γ  and ξ factors 
+- NOTE 4: Values of _Sdγ
+A2.3.1 Table A2.4 (C) Values of γ factors 
+A2.3.2(1) Design values in Table A2.5 for accidental design situations, design values 
+of accompanying variable actions and seismic design situations 
+A2.3.2 Table A2.5 Design values of actions 
+NOTE 
+A2.4.1(1) 
+NOTE 1 (Table A2.6) Alternative γ values for traffic actions for the serviceability limit state 
+NOTE 2 Infrequent combination of actions 
+A2.4.1(2) Serviceability requirements and criteria for the calculation of deformations 
+Clauses specific for road bridges 
+Clause Item 
+A2.2.2 (1) Reference to the infrequent combination of actions 
+A2.2.2(3) Combination rules for special vehicles 
+A2.2.2(4) Combination rules for snow loads and traffic loads 
+A2.2.2(6) Combination rules for wind and thermal actions 
+A2.2.6(1) NOTE 2 Values of _1,infqψ factors 
+A2.2.6(1) NOTE 3 Values of water forces 
+Clauses specific for footbridges 
+Clause Item 
+A2.2.3(2) Combination rules for wind and thermal actions 
+A2.2.3(3) Combination rules for snow loads and traffic loads 
+A2.2.3(4) Combination rules for footbridges protected from bad weather 
+58
+
+===== PDF p61 (printed p59) =====
+EN 1990:2002 (E)
+A2.4.3.2(1) Comfort criteria for footbridges 
+Clauses specific for railway bridges 
+Clause Item 
+A2.2.4(1) Combination rules for snow loading on railway bridges 
+A2.2.4(4) Maximum wind speed compatible with rail traffic 
+A2.4.4.1(1) NOTE 3 Deformation and vibration requirements for temporary railway bridges 
+A2.4.4.2.1(4)P Peak values of deck acceleration for railway bridges and associated 
+frequency range 
+A2.4.4.2.2 – Table Limiting values of deck twist for railway bridges 
+A2.7 NOTE 
+A2.4.4.2.2(3)P Limiting values of the total deck twist for railway bridges 
+A2.4.4.2.3(1) Vertical deformation of ballasted and non ballasted railway bridges 
+A2.4.4.2.3(2) Limitations on the rotations of non ballasted bridge deck ends for railway 
+bridges 
+A2.4.4.2.3(3) Additional limits of angular rotations at the end of decks 
+A2.4.4.2.4(2) – Table 
+Values of _iα and r_i factors 
+A2.8 NOTE 3 
+A2.4.4.2.4(3) Minimum lateral frequency for railway bridges 
+A2.4.4.3.2(6) Requirements for passenger comfort for temporary bridges 
+59
+
+===== PDF p62 (printed p60) =====
+EN 1990:2002 (E)
+A2.1 Field of application 
+A2.1.1 General 
+1) This Annex A2 to EN 1990 gives rules and methods for establishing combinations of _(
+actions for serviceability and ultimate limit state verifications (except fatigue verifications) 
+with the recommended design values of permanent, variable and accidental actions and ψ
+factors to be used in the design of road bridges, footbridges and railway bridges. It also 
+applies to actions during execution. Methods and rules for verifications relating to some 
+material-independent serviceability limit states are also given. 
+NOTE 1  Symbols, notations, Load Models and groups of loads are those used or defined in the relevant section 
+of EN 1991-2. 
+NOTE 2  Symbols, notations and models of construction loads are those defined in EN 1991-1-6. 
+NOTE 3  Guidance may be given in the National Annex with regard to the use of Table 2.1 (design working 
+life). 
+NOTE 4  Most of the combination rules defined in clauses A2.2.2 to A2.2.5 are simplifications intended to avoid 
+needlessly complicated calculations. They may be changed in the National Annex or for the individual project as 
+described in A2.2.1 to A2.2.5. 
+NOTE 5 This Annex A2 to EN 1990 does not include rules for the determination of actions on structural 
+bearings (forces and moments) and associated movements of bearings or give rules for the analysis of bridges 
+involving ground-structure interaction that may depend on movements or deformations of structural bearings. 
+(2) The rules given in this Annex A2 to EN 1990 may not be sufficient for: 
+⎯ bridges that are not covered by EN 1991-2 (for example bridges under an airport 
+runway, mechanically-moveable bridges, roofed bridges, bridges carrying water, etc.), 
+⎯ bridges carrying both road and rail traffic, and 
+⎯ other civil engineering structures carrying traffic loads (for example backfill behind a 
+retaining wall). 
+A2.1.2 Symbols 
+For the purpose of this European Standard, symbols defined in EN1991-2 – Eurocode 1:
+General actions: Traffic loads on bridges, and the following complementary symbols apply: 
+Latin upper case letters 
+F_{W}Wind force (general symbol) 
+F_{Wk}Characteristic wind force 
+F_{W}^{*}Wind force compatible with road traffic 
+F_{W}^{*}^{*}Wind force compatible with railway traffic 
+G_{set}Permanent action due to uneven settlements 
+Q_{Sn}Snow load 
+TThermal climatic action (general symbol) 
+T_{k}Characteristic value of the thermal climatic action 
+60
+
+===== PDF p63 (printed p61) =====
+EN 1990:2002 (E)
+Latin lower case letters 
+dDifference of settlement of an individual foundation or part of a foundation 
+compared to a reference level ^{set}
+Greek upper case letters 
+ΔdUncertainty attached to the assessment of the settlement of a foundation or 
+part of a foundation ^{set}
+Greek lower case letters 
+γ_{bt}Maximum peak value of bridge deck acceleration for ballasted track 
+γ_{df}Maximum peak value of bridge deck acceleration for direct fastened track 
+γPartial factor for permanent actions due to settlements, also accounting for 
+model uncertainties ^{Gset}
+γ_{I}Importance factor for the seismic action (see EN 1998) 
+A2.2 Combinations of actions 
+A2.2.1 General 
+(1) Effects of actions that cannot occur simultaneously due to physical or functional reasons 
+need not be considered together in combinations of actions. 
+(2) Combinations involving actions which are outside the scope of EN 1991 (e.g. due to 
+mining subsidence, particular wind effects, water, floating debris, flooding, mud slides, 
+avalanches, fire and ice pressure) should be defined in accordance with EN 1990, 1.1(3). 
+NOTE 1  Combinations involving actions that are outside the scope of EN 1991 may be defined either in the 
+National Annex or for the individual project. 
+NOTE 2  For seismic actions, see EN 1998. 
+NOTE 3  For water actions exerted by currents and debris effects, see also EN 1991-1-6. 
+(3) The combinations of actions given in expressions 6.9a to 6.12b should be used when 
+verifying ultimate limit states.  
+NOTE  Expressions 6.9a to 6.12b are not for the verification of the limit states due to fatigue. For fatigue 
+verifications, see EN 1991 to EN 1999. 
+(4) The combinations of actions given in expressions 6.14a to 6.16b should be used when 
+verifying serviceability limit states. Additional rules are given in A2.4 for verifications 
+regarding deformations and vibrations. 
+(5) Where relevant, variable traffic actions should be taken into account simultaneously with 
+each other in accordance with the relevant sections of EN 1991-2. 
+(6)P During execution the relevant design situations shall be taken into account. 
+(7)P The relevant design situations shall be taken into account where a bridge is brought into 
+use in stages. 
+61
+
+===== PDF p64 (printed p62) =====
+EN 1990:2002 (E)
+(8) Where relevant, particular construction loads should be taken into account simultaneously 
+in the appropriate combinations of actions. 
+NOTE Where construction loads cannot occur simultaneously due to the implementation of control measures 
+they need not be taken into account in the relevant combinations of actions. 
+(9)P For any combination of variable traffic actions with other variable actions specified in 
+other parts of EN 1991, any group of loads, as defined in EN 1991-2, shall be taken into 
+account as one variable action.  
+(10) Snow loads and wind actions need not be considered simultaneously with loads arising 
+from construction activity Q_{ca}(i.e. loads due to working personnel). 
+NOTE  For an individual project it may be necessary to agree the requirements for snow loads and wind actions 
+to be taken into account simultaneously with other construction loads (e.g. actions due to heavy equipment or 
+cranes) during some transient design situations. See also EN 1991-1-3, 1-4 and 1-6. 
+(11) Where relevant, thermal and water actions should be considered simultaneously with 
+construction loads. Where relevant the various parameters governing water actions and 
+components of thermal actions should be taken into account when identifying appropriate 
+combinations with construction loads. 
+(12) The inclusion of prestressing actions in combinations of actions should be in accordance 
+with A2.3.1(8) and EN 1992 to EN 1999. 
+(13) Effects of uneven settlements should be taken into account if they are considered 
+significant compared to the effects from direct actions. 
+NOTE  The individual project may specify limits on total settlement and differential settlement. 
+(14) Where the structure is very sensitive to uneven settlements, uncertainty in the assessment 
+of these settlements should be taken into account. 
+(15) Uneven settlements on the structure due to soil subsidence should be classified as a 
+permanent action, G_set, and included in combinations of actions for ultimate and serviceability 
+limit state verifications of the structure. G_set should be represented by a set of values 
+corresponding to differences (compared to a reference level) of settlements between 
+individual foundations or parts of foundations, d_set,i (i is the number of the individual 
+foundation or part of foundation). 
+NOTE 1  Settlements are mainly caused by permanent loads and backfill. Variable actions may have to be taken 
+into account for some individual projects. 
+NOTE 2  Settlements vary monotonically (in the same direction) with time and need to be taken into account 
+from the time they give rise to effects in the structure (i.e. after the structure, or a part of it, becomes statically 
+indeterminate). In addition, in the case of a concrete structure or a structure with concrete elements, there may be 
+an interaction between the development of settlements and creep of concrete members.  
+(16) The differences of settlements of individual foundations or parts of foundations, d_set,i,
+should be taken into account as best-estimate predicted values in accordance with EN 1997 with 
+due regard for the construction process of the structure. 
+NOTE Methods for the assessment of settlements are given in EN 1997 
+62
+
+===== PDF p65 (printed p63) =====
+EN 1990:2002 (E)
+(17) In the absence of control measures, the permanent action representing settlements should 
+be determined as follows: 
+- the best-estimate predicted values d_set,i are assigned to all individual foundations or parts of 
+foundations, 
+- two individual foundations or parts of an individual foundation, selected in order to obtain 
+the most unfavourable effect, are subject to a settlement d_set,i±Δd_set,i, where Δd_set,i takes 
+account of uncertainties attached to the assessment of settlements. 
+A2.2.2 Combination rules for road bridges 
+(1) The infrequent values of variable actions may be used for certain serviceability limit states 
+of concrete bridges. 
+NOTE  The National Annex may refer to the infrequent combination of actions. The expression of this 
+combination of actions is: 
+{}(A2.1a) 
+E_{d}=EG_{k}_{,}_{j};P;_{,1}ψ_{infq}Q_{k}_{1,};_{,1}ψ_{i}Q_{k}_{,}_{i}j≥1;i>1
+in which the combination of actions in brackets {  } may be expressed as: 
+(A2.1b) 
+¦_{j}_{≥}^{k}^{j}^{ψ}_{i}_{>}^{ψ}¦^{i}
+G"+"P"+"Q"+"Q
+,1,infqk,1,1k,i
+11
+(2) Load Model 2 (or associated group of loads gr1b) and the concentrated load Q_fwk (see 
+5.3.2.2 in EN 1991-2) on footways need not be combined with any other variable non traffic 
+action. 
+(3) Neither snow loads nor wind actions need be combined with: 
+– braking and acceleration forces or the centrifugal forces or the associated group of loads 
+gr2,
+– loads on footways and cycle tracks or with the associated group of loads gr3, 
+– crowd loading (Load Model 4) or the associated group of loads gr4. 
+NOTE  The combination rules for special vehicles (see EN 1991-2, Annex A, Informative) with normal traffic 
+(covered by LM1 and LM2) and other variable actions may be referenced as appropriate in the National Annex 
+or agreed for the individual project. 
+(4) Snow loads need not be combined with Load Models 1 and 2 or with the associated groups 
+of loads gr1a and gr1b unless otherwise specified for particular geographical areas. 
+NOTE  Geographical areas where snow loads may have to be combined with groups of loads gr1a and gr1b in 
+combinations of actions may be specified in the National Annex. 
+(5) No wind action greater than the smaller of _{W}F^{*} and _{0}ψ_{Wk}F should be combined with Load 
+Model 1 or with the associated group of loads gr1a. 
+NOTE  For wind actions, see EN1991-1-4. 
+(6) Wind actions and thermal actions need not be taken into account simultaneously unless 
+otherwise specified for local climatic conditions. 
+NOTE  Depending upon the local climatic conditions a different simultaneity rule for wind and thermal actions 
+may be defined either in the National Annex or for the individual project. 
+63
+
+===== PDF p66 (printed p64) =====
+EN 1990:2002 (E)
+A2.2.3 Combination rules for footbridges 
+(1) The concentrated load Q_fwk need not be combined with any other variable actions that are 
+not due to traffic. 
+(2) Wind actions and thermal actions need not be taken into account simultaneously unless 
+otherwise specified for local climatic conditions. 
+NOTE  Depending upon the local climatic conditions a different simultaneity rule for wind and thermal actions 
+may be defined either in the National Annex or for the individual project. 
+(3) Snow loads need not be combined with groups of loads gr1 and gr2 for footbridges unless 
+otherwise specified for particular geographical areas and certain types of footbridges. 
+NOTE  Geographical areas, and certain types of footbridges, where snow loads may have to be combined with 
+groups of loads gr1 and gr2 in combinations of actions may be specified in the National Annex. 
+(4) For footbridges on which pedestrian and cycle traffic is fully protected from all types of 
+bad weather, specific combinations of actions should be defined.  
+NOTE  Such combinations of actions may be given as appropriate in the National Annex or agreed for the 
+individual project. Combinations of actions similar to those for buildings (see Annex A1), the imposed loads 
+being replaced by the relevant group of loads and the ψ factors for traffic actions being in accordance with Table 
+A2.2, are recommended. 
+A2.2.4 Combination rules for railway bridges 
+(1) Snow loads need not be taken into account in any combination for persistent design situations 
+nor for any transient design situation after the completion of the bridge unless otherwise specified 
+for particular geographical areas and certain types of railway bridges. 
+NOTE  Geographical areas, and certain types of railway bridges, where snow loads may have to be taken into 
+account in combinations of actions are to be specified in the National Annex. 
+(2) The combinations of actions to be taken into account when traffic actions and wind actions 
+act simultaneously should include: 
+- vertical rail traffic actions including dynamic factor, horizontal rail traffic actions and 
+wind forces with each action being considered as the leading action of the combination of 
+actions one at a time; 
+- vertical rail traffic actions excluding dynamic factor and lateral rail traffic actions from the 
+“unloaded train” defined in EN 1991-2 (6.3.4) without wind forces for checking stability.  
+(3) Wind action need not be combined with: 
+- groups of loads gr 13 or gr 23; 
+- groups of loads gr 16, gr 17, gr 26, gr 27 and Load Model SW/2 (see EN 1991-2, 6.3.3). 
+(4) No wind action greater than the smaller of _{W}F^{*}^{*} and _{0}ψ_{Wk}F should be combined with traffic 
+actions.
+NOTE  The National Annex may give the limits of the maximum wind speed(s) compatible with rail traffic for 
+determining _{W}F^{*}^{*}. See also EN 1991-1-4. 
+64
+
+===== PDF p67 (printed p65) =====
+EN 1990:2002 (E)
+(5) Actions due to aerodynamic effects of rail traffic (see EN 1991-2, 6.6) and wind actions 
+should be combined together. Each action should be considered individually as a leading variable 
+action.
+(6) If a structural member is not directly exposed to wind, the action q_ik due to aerodynamic 
+effects should be determined for train speeds enhanced by the speed of the wind. 
+(7) Where groups of loads are not used for rail traffic loading, rail traffic loading should be 
+considered as a single multi-directional variable action with individual components of rail 
+traffic actions to be taken as the maximum unfavourable and minimum favourable values as 
+appropriate. 
+A2.2.5 Combinations of actions for accidental (non seismic) design situations 
+(1) Where an action for an accidental design situation needs to be taken into account, no other 
+accidental action or wind action or snow load need be taken into account in the same 
+combination. 
+(2) For an accidental design situation concerning impact from traffic (road or rail traffic) 
+under the bridge, the loads due to the traffic on the bridge should be taken into account in the 
+combinations as accompanying actions with their frequent value. 
+NOTE 1  For actions due to impact from traffic, see EN 1991-2 and EN 1991-1-7. 
+NOTE 2  Additional combinations of actions for other accidental design situations (e.g. combination of road or 
+rail traffic actions with avalanche, flood or scour effects) may be agreed for the individual project. 
+NOTE 3  Also see 1) in Table A2.1. 
+(3) For railway bridges, for an accidental design situation concerning actions caused by a 
+derailed train on the bridge, rail traffic actions on the other tracks should be taken into account 
+as accompanying actions in the combinations with their combination value. 
+NOTE 1  For actions due to impact from traffic, see EN 1991-2 and EN 1991-1-7. 
+NOTE 2  Actions for accidental design situations due to impact from rail traffic running on the bridge including 
+derailment actions are specified in EN1991-2, 6.7.1. 
+(4) Accidental design situations involving ship collisions against bridges should be identified. 
+NOTE  For ship impact, see EN1991-1-7. Additional requirements may be specified for the individual project. 
+A2.2.6 Values of ψ factors
+(1) Values of ψ factors should be specified.  
+NOTE 1  The ψ values may be set by the National Annex. Recommended values of  ψ factors for the groups of 
+traffic loads and the more common other actions are given in: 
+Table A2.1 for road bridges, 
+Table A2.2 for footbridges, and 
+Table A2.3 for railway bridges, both for groups of loads and individual components of traffic actions. 
+65
+
+===== PDF p68 (printed p66) =====
+EN 1990:2002 (E)
+Table A2.1 – Recommended values of ψ factors for road bridges 
+Action Symbol _{0}ψ_{1}ψ_{2}ψ
+gr1a TS 0,75 0,75 0
+(LM1+pedestrian or UDL 0,40 0,40 0
+cycle-track loads)^{ 1)}_Pedestrian+cycle-track loads ^{2)}0,40 0,40 0 
+gr1b (Single axle) 0 0,75 0 
+Traffic loads gr2 (Horizontal forces) 0 0 0 
+(see EN 1991-2, gr3 (Pedestrian loads) 0 0 0 
+Table 4.4) 
+gr4 (LM4 – Crowd loading)) 0 0,75 0 
+gr5 (LM3 – Special vehicles)) 0 0 0 
+Wind forces _{Wk}F
+0,60,20
+- Persistent design situations 
+0,8-0
+- Execution 
+1,0 _*- - 
+F_{W}
+Thermal actions T_k0,6 ^{3)}0,6 0,5 
+Snow loads Q_Sn,k (during execution)0,8 - - 
+Construction loads  Q_c1,0 - 1,0 
+1) The recommended values of _0ψ,_1ψ and _2ψ for gr1a and gr1b are given for road traffic corresponding to 
+adjusting factors _Qiα,_qiα,_qrα and _{Q}β equal to 1. Those relating to UDL correspond to common traffic 
+scenarios, in which a rare accumulation of lorries can occur. Other values may be envisaged for other classes of 
+routes, or of expected traffic, related to the choice of the corresponding α factors. For example, a value of _2ψ
+other than zero may be envisaged for the UDL system of LM1 only, for bridges supporting severe continuous 
+traffic. See also EN 1998. 
+2) The combination value of the pedestrian and cycle-track load, mentioned in Table 4.4a of EN 1991-2, is a 
+“reduced” value. _0ψ and _1ψ factors are applicable to this value.  
+3) The recommended _0ψ value for thermal actions may in most cases be reduced to 0 for ultimate limit states 
+EQU, STR and GEO. See also the design Eurocodes. 
+NOTE 2  When the National Annex refers to the infrequent combination of actions for some serviceability limit 
+states of concrete bridges, the National Annex may define the values of _1,infqψ. The recommended values of _1,infqψ are 
+:
+− 0,80 for gr1a (LM1), gr1b (LM2), gr3 (pedestrian loads), gr4 (LM4, crowd loading) and T (thermal actions); 
+− 0,60 for F_Wk in persistent design situations; 
+− 1,00 in other cases (i.e. the characteristic value is used as the infrequent value). 
+NOTE 3  The characteristic values of wind actions and snow loads during execution are defined in EN 1991-1-6. 
+Where relevant, representative values of water forces (F_wa) may be defined in the National Annex or for the 
+individual project. 
+Table A2.2 – Recommended values of ψ factors for footbridges 
+Action Symbol _{0}ψ_{1}ψ_{2}ψ
+gr1 0,40 0,40 0
+Traffic loads Q_{fwk}0 0 0 
+gr20 0 0 
+Wind forces  _{Wk}F0,3 0,2 0 
+Thermal actions T_k0,6^{ 1)}0,6 0,5 
+Snow loads Q_Sn,k (during execution)0,8 - 0 
+Construction loads  Q_c1,0 - 1,0 
+1) The recommended _0ψ value for thermal actions may in most cases be reduced to 0 for ultimate limit states 
+EQU, STR and GEO. See also the design Eurocodes. 
+NOTE 4  For footbridges, the infrequent value of variable actions is not relevant. 
+66
+
+===== PDF p69 (printed p67) =====
+EN 1990:2002 (E)
+Table A2.3 – Recommended values of ψ factors for railway bridges 
+Actions_{0}ψ_{1}ψ_{2}ψ^{4)}
+1) 
+Individual 
+LM 71 
+0,80 
+0
+1) 
+components 
+SW/0 
+0,80 
+0
+of traffic 
+SW/2 
+0
+1,00 
+0
+actions^{5)}
+Unloaded train 
+1,00 
+–
+–
+HSLM 
+1,00 
+1,00 
+0
+Traction and braking 
+Individual components of 
+Centrifugal forces 
+traffic actions in design 
+Interaction forces due to deformation under vertical 
+situations where the traffic 
+traffic loads 
+loads are considered as a 
+single (multi-directional) 
+leading action and not as 
+groups of loads should use 
+the same values of ψ factors 
+as those adopted for the 
+associated vertical loads 
+Nosing forces 1,00 0,80 0 
+Non public footpaths loads 
+0,80 
+0
+0,50 
+Real trains 
+1,00 
+0
+1,00 _{1) }
+0,80 
+0
+0,50 
+Horizontal earth pressure due to traffic load 
+0,80 
+0
+surcharge
+Aerodynamic effects 
+gr11 (LM71 + SW/0) Max. vertical 1 with max. 
+longitudinal 
+gr12 (LM71 + SW/0) Max. vertical 2 with max. 
+transverse 
+gr13 (Braking/traction) Max. longitudinal 
+gr14 (Centrifugal/nosing) Max. lateral 0,80 0,80 0
+gr15 (Unloaded train) Lateral stability with 
+“unloaded train” 
+gr16 (SW/2) SW/2 with max. 
+longitudinal 
+Main traffic 
+gr17 (SW/2) SW/2 with max. 
+actions 
+transverse 
+(groups of loads) gr21 (LM71 + SW/0) Max. vertical 1 with max. 
+longitudinal 
+gr22 (LM71 + SW/0) Max. vertical 2 with max 
+transverse 
+gr23 (Braking/traction) Max. longitudinal 0,80 0,70 0
+gr24 (Centrifugal/nosing) Max. lateral 
+gr26 (SW/2) SW/2 with max. 
+longitudinal 
+gr27 (SW2) SW/2 with max. 
+transverse 
+gr31 (LM71 + SW/0) Additional load cases 0,80 0,60 0 
+Other operating Aerodynamic effects 0,80 0,50 0 
+actions 
+General maintenance loading for non public footpaths 0,80 0,50 0 
+Wind forces ^{2)}
+F_{Wk}0,75 0,50 0 
+F_{W}^{*}^{*}1,00 0 0 
+Table continued on next page 
+67
+
+===== PDF p70 (printed p68) =====
+EN 1990:2002 (E)
+Table continued from previous page 
+Thermal T0,60 0,60 0,50 
+actions ^{3)}^{k}
+Snow loads Q_Sn,k (during execution)0,8 - 0 
+Construction loads  Q_c1,0 - 1,0 
+1)           0,8 if 1 track only is loaded 
+              0,7 if 2 tracks are simultaneously loaded 
+              0,6 if 3 or more tracks are simultaneously loaded. 
+2) When wind forces act simultaneously with traffic actions, the wind force _0ψ F_Wk should be taken as 
+no greater than _{W}F^{*}^{*} (see EN 1991-1-4). See A2.2.4(4). 
+3) See EN 1991-1-5. 
+4) If deformation is being considered for Persistent and Transient design situations, _2ψ should be 
+taken equal to 1,00 for rail traffic actions. For seismic design situations, see Table A2.5. 
+5) Minimum coexistent favourable vertical load with individual components of rail traffic actions 
+(e.g. centrifugal, traction or braking) is 0,5LM71, etc. 
+NOTE 5  For specific design situations (e.g. calculation of bridge camber for aesthetics and drainage 
+consideration, calculation of clearance, etc.) the requirements for the combinations of actions to be used may be 
+defined for the individual project. 
+NOTE 6  For railway bridges, the infrequent value of variable actions is not relevant. 
+(2) For traffic actions, a unique ψ value should be applied to one group of loads as defined in 
+EN 1991-2, and taken as equal to the ψ value applicable to the leading component of the 
+group.
+(3) Where groups of loads are used the groups of loads defined in EN 1991-2, 6.8.2, Table 6.11 
+should be used. 
+(4) Where relevant, combinations of individual traffic actions (including individual components) 
+should be taken into account. 
+NOTE  Individual traffic actions may also have to be taken into account, for example for the design of bearings, for 
+the assessment of maximum lateral and minimum vertical traffic loading, bearing restraints, maximum overturning 
+effects on abutments (especially for continuous bridges), etc., see Table A2.3. 
+A2.3 Ultimate limit states  
+NOTE  Verification for fatigue excluded. 
+A2.3.1 Design values of actions in persistent and transient design situations 
+(1) The design values of actions for ultimate limit states in the persistent and transient design 
+situations (expressions 6.9a to 6.10b) should be in accordance with Tables A2.4(A) to (C).  
+NOTE  The values in Tables A2.4(A) to (C) may be changed in the National Annex (e.g. for different reliability 
+levels see Section 2 and Annex B). 
+(2) In applying Tables A2.4(A) to A2.4(C) in cases when the limit state is very sensitive to 
+variations in the magnitude of permanent actions, the upper and lower characteristic values of 
+these actions should be taken according to 4.1.2(2)P. 
+68
+
+===== PDF p71 (printed p69) =====
+EN 1990:2002 (E)
+(3) Static equilibrium (EQU, see 6.4.1 and 6.4.2(2)) for bridges should be verified using the 
+design values of actions in Table A2.4(A). 
+(4) Design of structural members (STR, see 6.4.1) not involving geotechnical actions should 
+be verified using the design values of actions in Table A2.4(B). 
+(5) Design of structural members (footings, piles, piers, side walls, wing walls, flank walls 
+and front walls of abutments, ballast retention walls, etc.) (STR) involving geotechnical 
+actions and the resistance of the ground (GEO, see 6.4.1) should be verified using one only of 
+the following three approaches supplemented, for geotechnical actions and resistances, by EN 
+1997: 
+– Approach 1: Applying in separate calculations design values from Table A2.4(C) and 
+Table A2.4(B) to the geotechnical actions as well as the actions on/from the structure; 
+– Approach 2: Applying design values of actions from Table A2.4(B) to the geotechnical 
+actions as well as the actions on/from the structure; 
+– Approach 3: Applying design values of actions from Table A2.4(C) to the geotechnical 
+actions and, simultaneously, applying design values of actions from Table A2.4(B) to the 
+actions on/from the structure. 
+NOTE  The choice of approach 1, 2 or 3 is given in the National Annex. 
+(6) Site stability (e.g. the stability of a slope supporting a bridge pier) should be verified in 
+accordance with EN 1997. 
+(7) Hydraulic and buoyancy failure (e.g. in the bottom of an excavation for a bridge foundation), 
+if relevant, should be verified in accordance with EN 1997. 
+NOTE  For water actions and debris effects, see EN 1991-1-6. General and local scour depths may have to be 
+assessed for the individual project. Requirements for taking account of forces due to ice pressure on bridge piers, etc., 
+may be defined as appropriate in the National Annex or for the individual project. 
+(8) The _Pγ values to be used for prestressing actions should be specified for the relevant 
+representative values of these actions in accordance with EN 1990 to EN 1999. 
+NOTE  In the cases where _Pγ values are not provided in the relevant design Eurocodes, these values may be defined 
+as appropriate in the National Annex or for the individual project. They depend, inter alia, on: 
+- the type of prestress (see the Note in 4.1.2(6)) 
+- the classification of prestress as a direct or an indirect action (see 1.5.3.1) 
+- the type of structural analysis (see 1.5.6) 
+- the unfavourable or favourable character of the prestressing action and the leading or accompanying character of 
+prestressing in the combination. 
+See also EN1991-1-6 during execution. 
+69
+
+===== PDF p72 (printed p70) =====
+EN 1990:2002 (E)
+Table A2.4(A) - Design values of actions (EQU) (Set A) 
+Permanent actions Accompanying variable 
+Persistent 
+Prestress Leading 
+actions (*) 
+and
+variable 
+transient 
+action (*) 
+design 
+situation
+Unfavourable Favourable 
+Main Others 
+(if any) 
+(Eq. 6.10) γGγGγPγ QγψQ
+Gj,supkj,supGj,infkj,inf_{P}Q,1k,1Q,i0,ik,i
+(*) Variable actions are those considered in Tables A2.1 to A2.3. 
+NOTE 1  The γ values for the persistent and transient design situations may be set by the National Annex. 
+For persistent design situations, the recommended set of values for γ are: 
+γ_{G,sup} = 1,05 
+γ_{G,inf} = 0,95^{(1)}
+γ_{Q} = 1,35 for road and pedestrian traffic actions, where unfavourable (0 where favourable) 
+γ_{Q} = 1,45 for rail traffic actions, where unfavourable (0 where favourable) 
+γ_{Q} = 1,50 for all other variable actions for persistent design situations, where unfavourable (0 where favourable). 
+γ_{P} = recommended values defined in the relevant design Eurocode. 
+For transient design situations during which there is a risk of loss of static equilibrium, Q_k,1 represents the dominant 
+destabilising variable action and Q_k,i represents the relevant accompanying destabilising variable actions. 
+During execution, if the construction process is adequately controlled, the recommended set of values for γ are: 
+γ_{G,sup} = 1,05 
+γ_{G,inf} = 0,95^{(1)}
+γ_{Q} = 1,35 for construction loads where unfavourable (0 where favourable) 
+γ_{Q} = 1,50 for all other variable actions, where unfavourable (0 where favourable) 
+ Where a counterweight is used, the variability of its characteristics may be taken into account, for example, by ^{(1)}
+one or both of the following recommended rules: 
+− applying a partial factor _{G}γ_{,}_{inf}=8,0 where the self-weight is not well defined (e.g. containers); 
+− by considering a variation of its project-defined position specified proportionately to the dimensions of the 
+bridge, where the magnitude of the counterweight is well defined. For steel bridges during launching, the 
+variation of the counterweight position is often taken equal to ± 1 m. 
+NOTE 2  For the verification of uplift of bearings of continuous bridges or in cases where the verification of static 
+equilibrium also involves the resistance of structural elements (for example where the loss of static equilibrium is 
+prevented by stabilising systems or devices, e.g. anchors, stays or auxiliary columns), as an alternative to two 
+separate verifications based on Tables A2.4(A) and A2.4(B), a combined verification, based on Table A2.4(A), may 
+be adopted. The National Annex may set the γ values. The following values of γ are recommended: 
+γ_{G,sup} = 1,35 
+γ_{G,inf} = 1,25 
+γ_{Q} = 1,35 for road and pedestrian traffic actions, where unfavourable (0 where favourable) 
+γ_{Q} = 1,45 for rail traffic actions, where unfavourable (0 where favourable) 
+γ_{Q} = 1,50 for all other variable actions for persistent design situations, where unfavourable (0 where favourable) 
+γ_{Q} = 1,35 for all other variable actions, where unfavourable (0 where favourable) 
+provided that applying _G,infγ = 1,00 both to the favourable part and to the unfavourable part of permanent actions 
+does not give a more unfavourable effect. 
+70
+
+===== PDF p73 (printed p71) =====
+Licensed Copy: Nanyang Tech University Library, , Tue Aug 22 15:00:06 BST 2006, Uncontrolled Copy, (c)
+Table A2.4(B) - Design values of actions (STR/GEO) (Set B) 
+PrestressLeading 
+Persistent 
+Persistent Permanent actions ^{Accompanying }Permanent actions ^{Accompanying }
+Prestress ^{Leading }_{variable }
+variable 
+and transient 
+and^{variable actions (*)}^{variable actions (*)}
+action (*)MainOthers 
+design UnfavourableFavourable 
+Main^{action (*)}Others 
+Unfavourable Favourable 
+transient 
+situation
+(if any) 
+(if any) 
+design 
+situation 
+(Eq. 6.10) γGγGγPPγQγψQ(Eq. 6.10a) γGγGγPPγψQγψQ
+Gj,supkj,supGj,infkj,infQ,1k,1Q,i0,ik,iGj,supkj,supGj,infkj,infQ,10,1k,1Q,i0,ik,i
+(Eq. 6.10b) ξγGγGγPPγQγψQ
+Gj,supkj,supGj,infkj,infQ,1k,1Q,i0,ik,i
+(*) Variable actions are those considered in Tables A2.1 to A2.3. 
+NOTE 1  The choice between 6.10, or 6.10a and 6.10b will be in the National Annex. In the case of 6.10a and 6.10b, the National Annex may in addition modify 6.10a to include permanent actions 
+only. 
+NOTE 2  The γ and ξ values may be set by the National Annex. The following values for γ and ξ are recommended when using expressions 6.10, or 6.10a and 6.10b: 
+γ_{G,sup} = 1,35^{1)}
+γ_{G,inf} = 1,00 
+BSI
+γ_{Q} = 1,35 when Q represents unfavourable actions due to road or pedestrian traffic (0 when favourable) 
+γ_{Q} = 1,45 when Q represents unfavourable actions due to rail traffic, for groups of loads 11 to 31 (except 16, 17, 26^{3)} and 27^{3)}), load models LM71, SW/0 and HSLM and real trains, when 
+considered as individual leading traffic actions (0 when favourable) 
+γ_{Q} = 1,20 when Q represents unfavourable actions due to rail traffic, for groups of loads 16 and 17 and SW/2 (0 when favourable) 
+γ_{Q} = 1,50 for other traffic actions and other variable actions ^{2)}
+ξ = 0,85 (so that _G,supξγ = 0,85 × 1,35 ≅ 1,15). 
+γ_{Gset} = 1,20 in the case of a linear elastic analysis, and _Gsetγ = 1,35 in the case of a non linear analysis, for design situations where actions due to uneven settlements may have unfavourable effects. 
+For design situations where actions due to uneven settlements may have favourable effects, these actions are not to be taken into account. 
+See also EN 1991 to EN 1999 for γ values to be used for imposed deformations. 
+γ_{P} = recommended values defined in the relevant design Eurocode.  
+This value covers: self-weight of structural and non structural elements, ballast, soil, ground water and free water, removable loads, etc. ^{1)}
+EN 1990:2002 (E)
+This value covers: variable horizontal earth pressure from soil, ground water, free water and ballast, traffic load surcharge earth pressure, traffic aerodynamic actions, wind and thermal actions, etc. ^{2)}
+For rail traffic actions for groups of loads 26 and 27 ^{3)}_Qγ = 1,20 may be applied to individual components of traffic actions associated with SW/2 and _Qγ = 1,45 may be applied to individual 
+components of traffic actions associated with load models LM71, SW/0 and HSLM, etc. 
+Table continued on next page  
+71
+
+===== PDF p74 (printed p72) =====
+Licensed Copy: Nanyang Tech University Library, , Tue Aug 22 15:00:06 BST 2006, Uncontrolled Copy, (c)
+EN 1990:2002 (E)
+72
+Table continued from previous page 
+NOTE 3  The characteristic values of all permanent actions from one source are multiplied by _G,supγ if the total resulting action effect is unfavourable and _G,infγ if the total resulting action effect is 
+favourable. For example, all actions originating from the self-weight of the structure may be considered as coming from one source; this also applies if different materials are involved. See however 
+A2.3.1(2). 
+BSI
+NOTE 4  For particular verifications, the values for _Gγ and _Qγ may be subdivided into _gγ and _qγ and the model uncertainty factor _Sdγ. A value of _Sdγ in the range 1,0–1,15 may be used in most common 
+cases and may be modified in the National Annex. 
+NOTE 5  Where actions due to water are not covered by EN 1997 (e.g. flowing water), the combinations of actions to be used may be specified for the individual project. 
+
+===== PDF p75 (printed p73) =====
+EN 1990:2002 (E)
+Table A2.4(C) - Design values of actions (STR/GEO) (Set C) 
+Prestress Leading 
+Persistent Permanent actions Accompanying variable 
+variable 
+and actions (*) 
+action (*) _{(if any) }^{Main}^{Others }
+transient 
+Unfavourable Favourable 
+design 
+situation 
+(Eq. 6.10) γGγGγPγ QγψQ
+Gj,supkj,sup Gj,infkj,inf_{P}Q,1k,1Q,i0,ik,i
+(*) Variable actions are those considered in Tables A2.1 to A2.3 
+NOTE  The γ values may be set by the National Annex. The recommended set of values for γ are: 
+γ_{G,sup} = 1,00 
+γ_{G,inf} = 1,00 
+γ_{Gset} = 1,00 
+γ_{Q} = 1,15 for road and pedestrian traffic actions where unfavourable (0 where favourable) 
+γ_{Q} = 1,25 for rail traffic actions where unfavourable (0 where favourable) 
+γ_{Q} = 1,30 for the variable part of horizontal earth pressure from soil, ground water, free water and ballast, 
+for traffic load surcharge horizontal earth pressure, where unfavourable (0 where favourable) 
+γ_{Q} = 1,30 for all other variable actions where unfavourable (0 where favourable) 
+γ_{Gset} = 1,00 in the case of linear elastic or non linear analysis, for design situations where actions due to 
+uneven settlements may have unfavourable effects. For design situations where actions due to uneven 
+settlements may have favourable effects, these actions are not to be taken into account. 
+γ_{P} = recommended values defined in the relevant design Eurocode. 
+A2.3.2 Design values of actions in the accidental and seismic design situations 
+(1) The partial factors for actions for the ultimate limit states in the accidental and 
+seismic design situations (expressions 6.11a to 6.12b) are given in Table A2.5. ψ values 
+are given in Tables A2.1 to A2.3. 
+NOTE  For the seismic design situation see also EN 1998. 
+73
+
+===== PDF p76 (printed p74) =====
+EN 1990:2002 (E)
+Table A2.5 - Design values of actions for use in accidental and seismic 
+combinations of actions 
+Prestress Accidental 
+Design Permanent actions Accompanying 
+or seismic 
+situation _{Unfavourable }_{Favourable }variable actions (**) 
+action_{(if any) }^{Main}^{Others }
+Accidental(*) G_kj,supG_kj,infPA_d_{1,1}ψQ_k,1 
+ψ Q
+2,ik,i
+(Eq. 6.11a/b) or 
+ψ_2,1Q_k,1
+Seismic(***) GGPAAψ Q
+=^{kj,sup}^{kj,inf}γ_2,i_k,i
+(Eq. 6.12a/b) ^{Ed}^{I}^{Ek}
+(*) In the case of accidental design situations, the main variable action may be taken with its frequent or, 
+as in seismic combinations of actions, its quasi-permanent values. The choice will be in the National 
+Annex, depending on the accidental action under consideration. 
+(**) Variable actions are those considered in Tables A2.1 to A2.3. 
+(***) The National Annex or the individual project may specify particular seismic design situations. For 
+railway bridges only one track need be loaded and load model SW/2 may be neglected. 
+NOTE  The design values in this Table A2.5 may be changed in the National Annex. The recommended 
+values are  γ = 1,0 for all non seismic actions.
+(2) Where, in special cases, one or several variable actions need to be considered 
+simultaneously with the accidental action, their representative values should be defined. 
+NOTE  As an example, in the case of bridges built by the cantilevered method, some construction loads 
+may be considered as simultaneous with the action corresponding to the accidental fall of a prefabricated 
+unit. The relevant representative values may be defined for the individual project. 
+(3) For execution phases during which there is a risk of loss of static equilibrium, the 
+combination of actions should be as follows: 
+¦_{j}_{≥}^{+}_{j}_{≥}¦^{+}^{ψ}(A2.2) 
+G""G""P"+"A"+"Q
+kj,supkj,infd2c,k
+11
+where: 
+Q_{c}_{,}_{k}is the characteristic value of construction loads as defined in EN 1991-1-6 (i.e.
+the characteristic value of the relevant combination of groups Q_ca, Q_cb, Q_cc, Q_cd,
+Q_ce and Q_cf). 
+A2.4 Serviceability and other specific limit states 
+A2.4.1 General 
+(1) For serviceability limit states the design values of actions should be taken from 
+Table A2.6 except if differently specified in EN1991 to EN1999. 
+NOTE 1γ factors for traffic and other actions for the serviceability limit state may be defined in the 
+National Annex. The recommended design values are given in Table A2.6, with all γ factors being taken 
+as 1,0. 
+74
+
+===== PDF p77 (printed p75) =====
+EN 1990:2002 (E)
+Table A2.6 - Design values of actions for use in the combination of actions 
+Combination Permanent actions G_dPrestress Variable actions Q_d
+Unfavourable Favourable Leading Others 
+Characteristic 
+G
+G
+P
+Q
+ψQ
+kj,sup
+kj,inf
+k,1
+0,ik,i 
+Frequent 
+G
+G
+P
+ψQ
+ψQ
+kj,sup
+kj,inf
+1,1k,1
+2,ik,i 
+Quasi-permanent 
+G
+G
+P
+ψQ
+ψQ
+kj,sup
+kj,inf
+2,1k,1
+2,ik,i
+NOTE 2  The National Annex may also refer to the infrequent combination of actions. 
+(2) The serviceability criteria should be defined in relation to the serviceability 
+requirements in accordance with 3.4 and EN 1992 to EN 1999. Deformations should be 
+calculated in accordance with EN 1991 to EN 1999 by using the appropriate 
+combinations of actions according to expressions (6.14a) to (6.16b) (see Table A2.6) 
+taking into account the serviceability requirements and the distinction between 
+reversible and irreversible limit states. 
+NOTE  Serviceability requirements and criteria may be defined as appropriate in the National Annex or 
+for the individual project. 
+A2.4.2 Serviceability criteria regarding deformation and vibration for road bridges 
+(1) Where relevant, requirements and criteria should be defined for road bridges 
+concerning: 
+- uplift of the bridge deck at supports, 
+- damage to structural bearings. 
+NOTE  Uplift at the end of a deck can jeopardise traffic safety and damage structural and non structural 
+elements. Uplift may be avoided by using a higher safety level than usually accepted for serviceability 
+limit states. 
+(2) Serviceability limit states during execution should be defined in accordance with EN 
+1990 to EN 1999 
+(3) Requirements and criteria should be defined for road bridges concerning 
+deformations and vibrations, where relevant. 
+NOTE 1  The verification of serviceability limit states concerning deformation and vibration needs to be 
+considered only in exceptional cases for road bridges. The frequent combination of actions is 
+recommended for the assessment of deformation. 
+NOTE 2  Vibrations of road bridges may have various origins, in particular traffic actions and wind 
+actions. For vibrations due to wind actions, see EN 1991-1-4. For vibrations due to traffic actions, 
+comfort criteria may have to be considered. Fatigue may also have to be taken into account. 
+A2.4.3 Verifications concerning vibration for footbridges due to pedestrian traffic 
+NOTE  For vibrations due to wind actions, see EN 1991-1-4. 
+75
+
+===== PDF p78 (printed p76) =====
+EN 1990:2002 (E)
+A2.4.3.1 Design situations and associated traffic assumptions 
+(1) The design situations (see 3.2) should be selected depending on the pedestrian traffic 
+to be admitted on the individual footbridge during its design working life. 
+NOTE  The design situations may take into account the way the traffic will be authorised, regulated and 
+controlled, depending on the individual project. 
+(2) Depending on the deck area or the part of the deck area under consideration, the 
+presence of a group of about 8 to 15 persons walking normally should be taken into 
+account for design situations considered as persistent design situations. 
+(3) Depending on the deck area or the part of the deck area under consideration, other 
+traffic categories, associated with design situations which may be persistent, transient or 
+accidental, should be specified when relevant, including: 
+– the presence of streams of pedestrians (significantly more than 15 persons), 
+– occasional festive or choreographic events. 
+NOTE 1  These traffic categories and the relevant design situations may have to be agreed for the 
+individual project, not only for bridges in highly populated urban areas, but also in the vicinity of railway 
+and bus stations, schools, or any other places where crowds may congregate, or any important building 
+with public admittance.  
+NOTE 2  The definition of design situations corresponding to occasional festive or choreographic events 
+depends on the expected degree of control of them by a responsible owner or authority. No verification 
+rule is provided in the present clause and special studies may need to be considered. Some information on 
+the relevant design criteria may be found in the appropriate literature. 
+A2.4.3.2 Pedestrian comfort criteria (for serviceability) 
+(1) The comfort criteria should be defined in terms of maximum acceptable acceleration 
+of any part of the deck. 
+NOTE  The criteria may be defined as appropriate in the National Annex or for the individual project. 
+The following accelerations (m/s^{2}) are the recommended maximum values for any part of the deck: 
+i) 0,7 for vertical vibrations, 
+ii) 0,2 for horizontal vibrations due to normal use, 
+iii) 0,4 for exceptional crowd conditions. 
+(2) A verification of the comfort criteria should be performed if the fundamental 
+frequency of the deck is less than: 
+- 5 Hz for vertical vibrations, 
+- 2,5 Hz for horizontal (lateral) and torsional vibrations. 
+NOTE  The data used in the calculations, and therefore the results, are subject to very high uncertainties. 
+When the comfort criteria are not satisfied with a significant margin, it may be necessary to make provision 
+in the design for the possible installation of dampers in the structure after its completion. In such cases the 
+designer should consider and identify any requirements for commissioning tests. 
+76
+
+===== PDF p79 (printed p77) =====
+EN 1990:2002 (E)
+A2.4.4 Verifications regarding deformations and vibrations for railway bridges 
+A2.4.4.1 General 
+(1) This clause A2.4.4 gives the limits of deformation and vibration to be taken into 
+account for the design of new railway bridges. 
+NOTE 1  Excessive bridge deformations can endanger traffic by creating unacceptable changes in vertical 
+and horizontal track geometry, excessive rail stresses and vibrations in bridge structures. Excessive 
+vibrations can lead to ballast instability and unacceptable reduction in wheel rail contact forces. Excessive 
+deformations can also affect the loads imposed on the track/bridge system, and create conditions which 
+cause passenger discomfort. 
+NOTE 2  Deformation and vibration limits are either explicit or implicit in the bridge stiffness criteria 
+given in A2.4.4.1(2)P. 
+NOTE 3  The National Annex may specify limits of deformation and vibration to be taken into account for 
+the design of temporary railway bridges. The National Annex may give special requirements for temporary 
+bridges depending upon the conditions in which they are used (e.g. special requirements for skew bridges). 
+(2)P Checks on bridge deformations shall be performed for traffic safety purposes for 
+the following items: 
+– vertical accelerations of the deck (to avoid ballast instability and unacceptable 
+reduction in wheel rail contact forces – see A2.4.4.2.1), 
+– vertical deflection of the deck throughout each span (to ensure acceptable vertical 
+track radii and generally robust structures – see A2.4.4.2.3(3)), 
+– unrestrained uplift at the bearings (to avoid premature bearing failure), 
+– vertical deflection of the end of the deck beyond bearings (to avoid destabilising the 
+track, limit uplift forces on rail fastening systems and limit additional rail stresses – 
+see A2.4.4.2.3(1) and EN1991-2, 6.5.4.5.2), 
+– twist of the deck measured along the centre line of each track on the approaches to a 
+bridge and across a bridge (to minimise the risk of train derailment – see A2.4.4.2.2), 
+NOTE  A2.4.4.2.2 contains a mix of traffic safety and passenger comfort criteria that satisfy both traffic 
+safety and passenger comfort requirements. 
+– rotation of the ends of each deck about a transverse axis or the relative total rotation 
+between adjacent deck ends (to limit additional rail stresses (see EN 1991-2, 6.5.4), 
+limit uplift forces on rail fastening systems and limit angular discontinuity at 
+expansion devices and switch blades – see A2.4.4.2.3(2)), 
+– longitudinal displacement of the end of the upper surface of the deck due to 
+longitudinal displacement and rotation of the deck end (to limit additional rail 
+stresses and minimise disturbance to track ballast and adjacent track formation – see 
+EN 1991-2, 6.5.4.5.2), 
+– horizontal transverse deflection (to ensure acceptable horizontal track radii – see 
+A2.4.4.2.4, Table A2.8), 
+– horizontal rotation of a deck about a vertical axis at ends of a deck (to ensure 
+acceptable horizontal track geometry and passenger comfort – see A2.4.4.2.4, Table 
+A2.8),
+– limits on the first natural frequency of lateral vibration of the span to avoid the 
+occurrence of resonance between the lateral motion of vehicles on their suspension 
+and the bridge – see A2.4.4.2.4(3). 
+77
+
+===== PDF p80 (printed p78) =====
+EN 1990:2002 (E)
+NOTE  There are other implicit stiffness criteria in the limits of bridge natural frequency given in EN 
+1991-2, 6.4.4 and when determining dynamic factors for real trains in accordance with EN 1991-2, 
+6.4.6.4 and EN1991-2 Annex C. 
+(3) Checks on bridge deformations should be performed for passenger comfort, i.e. 
+vertical deflection of the deck to limit coach body acceleration in accordance with 
+A2.4.4.3. 
+(4) The limits given in A2.4.4.2 and A2.4.4.3 take into account the mitigating effects of 
+track maintenance (for example to overcome the effects of the settlement of 
+foundations, creep, etc.). 
+A2.4.4.2 Criteria for traffic safety 
+A2.4.4.2.1 Vertical acceleration of the deck 
+(1)P To ensure traffic safety, where a dynamic analysis is necessary, the verification of 
+maximum peak deck acceleration due to rail traffic actions shall be regarded as a traffic 
+safety requirement checked at the serviceability limit state for the prevention of track 
+instability. 
+(2) The requirements for determining whether a dynamic analysis is necessary are given in 
+EN 1991-2, 6.4.4. 
+(3)P Where a dynamic analysis is necessary, it shall comply with the requirements given in 
+EN 1991-2, 6.4.6. 
+NOTE  Generally only characteristic rail traffic actions in accordance with EN1991-2, 6.4.6.1 need to be 
+considered. 
+(4)P The maximum peak values of bridge deck acceleration calculated along each track 
+shall not exceed the following design values: 
+i) _btγ for ballasted track; 
+ii) _dfγ for direct fastened tracks with track and structural elements designed for high 
+speed traffic 
+for all members supporting the track considering frequencies (including consideration of 
+associated mode shapes) up to the greater of: 
+i) 30 Hz; 
+ii) 1,5 times the frequency of the fundamental mode of vibration of the member being 
+considered; 
+iii) the frequency of the third mode of vibration of the member. 
+NOTE  The values and the associated frequency limits may be defined in the National Annex. The 
+recommended values are: 
+γ_{bt} = 3,5 m/s^{2}
+γ_{df} = 5 m/s^{2}
+A2.4.4.2.2 Deck twist 
+(1)P The twist of the bridge deck shall be calculated taking into account the characteristic 
+values of Load Model 71 as well as SW/0 or SW/2 as appropriate multiplied by Φ and α
+and Load Model HSLM including centrifugal effects, all in accordance with EN1991-2, 6. 
+78

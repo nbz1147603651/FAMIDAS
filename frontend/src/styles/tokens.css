@@ -1,0 +1,109 @@
+/* Design tokens.
+ *
+ * The workbench is a calculation instrument: the reader has to trust the
+ * numbers before anything else. The palette therefore separates three things
+ * that must never be confused — what is measured, what is assumed, and what
+ * is still missing — and the type scale separates the result from the label
+ * that names it.
+ *
+ * Every colour and size used anywhere in the app comes from here, so a change
+ * to the visual language is a change to this file.
+ */
+
+:root {
+  /* Surfaces, from the page to the raised card. */
+  --surface-page: #f4f6fa;
+  --surface-card: #ffffff;
+  --surface-sunken: #eef2f8;
+  --surface-inset: #f7f9fc;
+
+  /* Ink, from the headline to the quietest caption. */
+  --ink-strong: #0c1a30;
+  --ink: #182438;
+  --ink-muted: #596a7f;
+  --ink-faint: #8594a9;
+
+  /* Lines. */
+  --line: #d7dfe9;
+  --line-soft: #e4e9ef;
+  --line-strong: #bcc9d9;
+
+  /* The accent is used for what the reader can act on. */
+  --accent: #164dd7;
+  --accent-strong: #123faf;
+  --accent-soft: #eaf1ff;
+  --accent-line: #9db8ee;
+
+  /* The navigation is a different world from the page: a drawing board. */
+  --nav: #081b39;
+  --nav-raised: #142e52;
+  --nav-active: #194bc3;
+  --nav-ink: #d7e6fc;
+  --nav-line: #2c3d57;
+
+  /* Status. Each one has a fill, a line and an ink so a chip stays legible. */
+  --ok-fill: #e8f5ee;
+  --ok-line: #9fd3b6;
+  --ok-ink: #146754;
+  --warn-fill: #fff6e0;
+  --warn-line: #e6c877;
+  --warn-ink: #7a5a00;
+  --fail-fill: #fdecea;
+  --fail-line: #e3a39b;
+  --fail-ink: #8d3127;
+  --info-fill: #eaf1ff;
+  --info-line: #9db8ee;
+  --info-ink: #164dd7;
+  --idle-fill: #f2f5f9;
+  --idle-line: #d7dfe9;
+  --idle-ink: #3c4d63;
+
+  /* The model canvas is a blueprint: dark, gridded, quiet. */
+  --canvas: #0b213f;
+  --canvas-grid: #7495b318;
+  --canvas-grid-fine: #709cd511;
+  --canvas-ink: #e2f0ff;
+  --canvas-ink-muted: #abc5d7;
+  --canvas-tool: #102540;
+  --canvas-tool-hover: #233f60;
+  --canvas-line: #4d627e;
+
+  /* Type. A humanist sans for prose, a monospace for anything a reader
+     might compare digit by digit. */
+  --font-sans: 'Instrument Sans', 'Segoe UI', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, 'Microsoft YaHei', monospace;
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 13px;
+  --text-md: 14px;
+  --text-lg: 17px;
+  --text-xl: 22px;
+  --text-2xl: 30px;
+
+  /* Spacing, in a 4px rhythm. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 8px;
+
+  --shadow-card: 0 1px 2px rgba(12, 26, 48, 0.04);
+  --shadow-raised: 0 8px 24px rgba(12, 26, 48, 0.12);
+
+  --rail-width: 196px;
+  --topbar-height: 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+  }
+}

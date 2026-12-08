@@ -1,0 +1,612 @@
+/* Components: the reusable pieces every page is built from. */
+
+/* --- Card --------------------------------------------------------------- */
+
+.card {
+  background: var(--surface-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.card > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.card > header h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-lg);
+  font-weight: 650;
+}
+
+.card > header h2 svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.7;
+  color: #364c68;
+}
+
+.card > header .hint {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+.card-body {
+  padding: var(--space-5);
+}
+
+.card-body.tight {
+  padding: var(--space-3) var(--space-5);
+}
+
+.card-body.flush {
+  padding: 0;
+}
+
+/* --- Button ------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 36px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  color: var(--ink-strong);
+  font-weight: 600;
+  font-size: var(--text-base);
+  text-decoration: none;
+  transition: background 0.14s, border-color 0.14s;
+}
+
+.btn:hover:not(:disabled) {
+  background: #edf3fb;
+}
+
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.btn.primary:hover:not(:disabled) {
+  background: var(--accent-strong);
+}
+
+.btn.ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
+.btn.ghost:hover:not(:disabled) {
+  background: var(--surface-sunken);
+}
+
+.btn.small {
+  min-height: 30px;
+  padding: 0 var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.btn svg,
+.link-button svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.8;
+}
+
+.link-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--accent);
+  text-decoration: none;
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+}
+
+.link-button:hover {
+  background: var(--accent-soft);
+}
+
+.link-button svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* --- Status chip -------------------------------------------------------- */
+
+/* The chip is the single place a verdict is shown, so every verdict in the
+   app reads the same way: a colour, a word, and nothing else. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--idle-line);
+  background: var(--idle-fill);
+  color: var(--idle-ink);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.chip svg {
+  width: 12px;
+  height: 12px;
+  stroke-width: 2.2;
+}
+
+.chip.ok,
+.chip.pass,
+.chip.complete,
+.chip.satisfied {
+  background: var(--ok-fill);
+  border-color: var(--ok-line);
+  color: var(--ok-ink);
+}
+
+.chip.warn,
+.chip.partial,
+.chip.review {
+  background: var(--warn-fill);
+  border-color: var(--warn-line);
+  color: var(--warn-ink);
+}
+
+.chip.fail,
+.chip.exceeded,
+.chip.failed {
+  background: var(--fail-fill);
+  border-color: var(--fail-line);
+  color: var(--fail-ink);
+}
+
+.chip.info,
+.chip.running {
+  background: var(--info-fill);
+  border-color: var(--info-line);
+  color: var(--info-ink);
+}
+
+/* --- Metric ------------------------------------------------------------- */
+
+/* A metric answers one question: how much. The label is quiet, the value is
+   loud, and the unit is neither. */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  border-top: 1px solid var(--line-soft);
+}
+
+.metric {
+  padding: var(--space-4) var(--space-5);
+  border-left: 1px solid var(--line-soft);
+}
+
+.metric:first-child {
+  border-left: 0;
+}
+
+.metric span {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: var(--space-1);
+}
+
+.metric strong {
+  font-size: clamp(18px, 1.6vw, 26px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.metric strong small {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  font-weight: 500;
+  margin-left: 3px;
+}
+
+/* --- Definition list ---------------------------------------------------- */
+
+.facts {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.facts > div {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  border-bottom: 1px solid var(--line-soft);
+  font-size: var(--text-sm);
+}
+
+.facts > div:last-child {
+  border-bottom: 0;
+}
+
+.facts dt,
+.facts dd {
+  padding: var(--space-2) var(--space-3);
+  margin: 0;
+}
+
+.facts dt {
+  color: var(--ink-muted);
+  background: var(--surface-inset);
+}
+
+.facts dd {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Table -------------------------------------------------------------- */
+
+.table-scroll {
+  overflow: auto;
+  max-width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  text-align: left;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-inset);
+  color: #50637a;
+  font-weight: 600;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+th,
+td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: top;
+}
+
+td {
+  font-variant-numeric: tabular-nums;
+}
+
+tbody tr:hover {
+  background: var(--surface-inset);
+}
+
+td.num {
+  text-align: right;
+}
+
+/* A wide table scrolls sideways; the column that names the row stays in
+   view, so the reader never loses track of which row they are looking at. */
+th.sticky,
+td.sticky {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--surface-card);
+}
+
+thead th.sticky {
+  z-index: 3;
+  background: var(--surface-inset);
+}
+
+tbody tr:hover td.sticky {
+  background: var(--surface-inset);
+}
+
+/* --- Tabs --------------------------------------------------------------- */
+
+.tabs {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: var(--space-4);
+}
+
+.tabs button {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.tabs button:hover {
+  color: var(--ink-strong);
+}
+
+.tabs button[aria-selected='true'] {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+.tabs .count {
+  font: 600 var(--text-xs) / 1 var(--font-mono);
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: var(--surface-sunken);
+  color: var(--ink-muted);
+}
+
+/* --- Notice ------------------------------------------------------------- */
+
+/* A notice explains a gap. It says what is missing and what the reader can
+   do about it, never just that something went wrong. */
+.notice {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  border: 1px solid var(--warn-line);
+  background: var(--warn-fill);
+  color: var(--warn-ink);
+  font-size: var(--text-sm);
+}
+
+.notice.info {
+  border-color: var(--info-line);
+  background: var(--info-fill);
+  color: var(--info-ink);
+}
+
+.notice.fail {
+  border-color: var(--fail-line);
+  background: var(--fail-fill);
+  color: var(--fail-ink);
+}
+
+.notice.ok {
+  border-color: var(--ok-line);
+  background: var(--ok-fill);
+  color: var(--ok-ink);
+}
+
+.notice > svg {
+  flex: none;
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+}
+
+.notice p {
+  margin: var(--space-1) 0;
+}
+
+.notice p:first-child {
+  margin-top: 0;
+}
+
+.notice p:last-child {
+  margin-bottom: 0;
+}
+
+.notice-title {
+  font-weight: 650;
+}
+
+/* --- Empty state -------------------------------------------------------- */
+
+/* An empty state is an invitation to act, not a mood. */
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+  padding: var(--space-8) var(--space-5);
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+.empty svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.5;
+  color: var(--ink-faint);
+}
+
+.empty b {
+  color: var(--ink-strong);
+  font-size: var(--text-md);
+}
+
+.empty small {
+  font-size: var(--text-sm);
+  max-width: 46ch;
+}
+
+/* --- Form --------------------------------------------------------------- */
+
+.field {
+  display: grid;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+.field > span {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: #425672;
+}
+
+.field > small {
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+/* A label introduces the field below it, so every form reads the same. */
+label {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin: var(--space-3) 0 var(--space-1);
+}
+
+.card form .btn {
+  margin-top: var(--space-3);
+}
+
+.card .actions {
+  margin: var(--space-3) 0;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  background: var(--surface-card);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 7px 10px;
+  color: var(--ink-strong);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--accent);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: var(--space-3);
+}
+
+/* --- Record list -------------------------------------------------------- */
+
+.records details {
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.records details:last-child {
+  border-bottom: 0;
+}
+
+.records summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-2);
+  font-size: var(--text-base);
+  list-style: none;
+}
+
+.records summary::-webkit-details-marker {
+  display: none;
+}
+
+.records summary::before {
+  content: '';
+  flex: none;
+  border: 5px solid transparent;
+  border-left-color: var(--ink-faint);
+  transition: transform 0.14s;
+}
+
+.records details[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.records summary b {
+  font-weight: 550;
+}
+
+.records summary .tag {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  margin-left: auto;
+}
+
+.records pre {
+  margin: 0;
+  background: var(--surface-inset);
+  padding: var(--space-3);
+  max-height: 320px;
+  overflow: auto;
+  font: var(--text-sm) / 1.55 var(--font-mono);
+  border-radius: var(--radius-sm);
+}
+
+.records .record-body {
+  padding: 0 var(--space-2) var(--space-3);
+}
+
+/* --- Formula trace ------------------------------------------------------ */
+
+/* A calculation is read as a chain: the expression, the numbers put into it,
+   and the result. Each link is labelled so a reviewer can check one step
+   without reading the whole chain. */
+.trace {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.trace-step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: baseline;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-sm);
+  background: var(--surface-inset);
+  font-size: var(--text-sm);
+}
+
+.trace-step .expression {
+  font-family: var(--font-mono);
+  color: var(--ink-strong);
+  overflow-wrap: anywhere;
+}
+
+.trace-step .result {
+  font-family: var(--font-mono);
+  font-weight: 650;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.trace-step .cite {
+  grid-column: 1 / -1;
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.trace-step .cite .unverified {
+  color: var(--warn-ink);
+  font-weight: 600;
+}

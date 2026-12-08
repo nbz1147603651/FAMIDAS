@@ -1,0 +1,267 @@
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs,longtable,array,graphicx,xcolor,hyperref,caption,float,amsmath,enumitem}
+\usepackage{fancyhdr}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black}
+\definecolor{famgreen}{HTML}{146754}
+\definecolor{famlight}{HTML}{E7F0EB}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 方案迈大师 · 水文分析报告}
+\fancyhead[R]{\small ((* meta.project_name | tex *))}
+\fancyfoot[C]{\thepage}
+\setlength{\parskip}{4pt}
+\setlength{\tabcolsep}{4pt}
+\captionsetup{font=small,labelfont=bf}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+\input{auto_values.tex}
+
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+{\color{famgreen}\rule{\textwidth}{2pt}}\\[0.6cm]
+{\Huge\bfseries 水文分析报告}\\[0.5cm]
+{\LARGE ((* meta.project_name | tex *))}\\[0.8cm]
+((% if meta.data_origin and meta.data_origin != "project" %))
+{\color{red}\bfseries 本报告基于合成冒烟数据生成，不构成任何工程结论。}\\[0.4cm]
+((% endif %))
+{\large 数据来源：S11–S14 阶段产物，全部数值取自 report\_payload.json}\\[1.2cm]
+\begin{tabular}{rl}
+\textbf{项目编号} & ((* meta.project_id | tex *)) \\
+\textbf{运行编号} & ((* meta.run_id | tex *)) \\
+\textbf{坐标系} & ((* meta.crs | tex *)) \\
+\textbf{参数版本} & ((* meta.parameter_set_id | tex *)) \\
+\textbf{容差策略} & 版本 ((* meta.policy_version | tex *))（sha256 前 12 位 ((* meta.policy_sha256[:12] | tex *))） \\
+\textbf{工况 / 桥位 / 案例} & \ScenarioCount{} / \BridgeCount{} / \CaseCount{} \\
+\textbf{生成时间} & ((* meta.generated | tex *)) \\
+\end{tabular}
+\vfill
+{\small 本报告由 FAMIDAS 水文分析模块自动编制；数值核验、历时包络与面积审计见第~\ref{sec:qa}~章与第~\ref{sec:envelope}~章。}\\
+{\small 报告不给出水位、净空、冲刷或淹没结论，相关判断需另行人工核定。}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{摘要}\label{sec:summary}
+本报告的数值全部来自 \texttt{report\_payload.json}（S12 生成），排版阶段不再计算任何数值。
+本次共处理 \CaseCount{} 个案例，其中证据状态为 complete 的 \CompleteCaseCount{} 个、
+peak\_only 的 \PeakOnlyCaseCount{} 个、not\_run 的 \NotRunCaseCount{} 个。
+数值核验的最差状态为 \QaWorstStatus{}，待人工核定项 \ReviewItemCount{} 条。
+
+\begin{itemize}[leftmargin=1.5em]
+((% for item in notes %))
+\item ((* item | tex *))
+((% endfor %))
+\end{itemize}
+
+\section{数据来源与可追溯性}\label{sec:source}
+下表列出本次运行所读取的上游产物及其哈希；数值核验的每一条结论都可以回溯到这些文件。
+
+{\footnotesize
+\begin{longtable}{L{3.2cm}L{4.6cm}L{1.6cm}L{6.0cm}}
+\toprule
+阶段 & 文件 & 字节 & sha256 \\ \midrule
+\endhead
+((% for item in input_files %))
+((* item.stage | tex *)) & ((* item.name | tex *)) & ((* item.bytes | tex *)) & \texttt{((* item.sha256[:16] | tex *))} \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+参数版本标识 \texttt{((* meta.parameter_set_id | tex *))} 的来源：((* meta.parameter_set_source | tex *))。
+
+\section{计算方法与假定}\label{sec:method}
+\begin{itemize}[leftmargin=1.5em]
+\item 峰值与洪量：\texttt{INST-VAL} 用梯形积分、\texttt{PER-AVER} 用 $\Sigma Q \times$ 区间秒数；时间差以秒计；缺测不按 0 处理。
+\item 水量核验：$P \approx Loss + Pe$，$V \approx 1000 \cdot A \cdot Pe$，其中 $A$ 取实际送入 HMS 的面积 \texttt{area\_hms\_input\_km2}。
+\item SCS 净雨：先累计雨量、再算累计净雨，初损只扣一次；时段净雨由差分得到。
+\item 证据状态：\texttt{complete | peak\_only | failed | not\_run}；\texttt{peak\_only} 的峰时与洪量留空，\texttt{not\_run} 不等于零流量。
+\item 显示位数是排版约定：((* display_precision.note | tex *))
+\end{itemize}
+
+\subsection{容差策略}
+容差写在 \texttt{qa\_policy.json}（版本 ((* meta.policy_version | tex *))，sha256 前 12 位 ((* meta.policy_sha256[:12] | tex *))）中，
+每条容差都注明依据；这些阈值是模块内部的诊断阈值，不是规范条文，也不代表率定精度。
+
+{\footnotesize
+\begin{longtable}{L{5.2cm}L{1.8cm}L{9.2cm}}
+\toprule
+容差项 & 取值 & 依据 \\ \midrule
+\endhead
+((% for key, item in qa.policy.tolerances.items() %))
+{\scriptsize ((* key | tex *))} & ((* item.value | tex *)) ((* item.unit | tex *)) & ((* item.basis | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+\section{工况与降雨}\label{sec:scenarios}
+{\footnotesize
+\begin{longtable}{L{2.4cm}L{1.0cm}L{1.0cm}L{1.4cm}L{1.6cm}L{1.6cm}L{3.0cm}L{1.8cm}}
+\toprule
+工况 & T (a) & D (min) & 降雨 (mm) & 雨量步长 (min) & 计算步长 (min) & 控制名 & 证据状态 \\ \midrule
+\endhead
+((% for row in scenarios %))
+((* row.scenario_id | tex *)) & ((* row.T_year | tex *)) & ((* row.D_min | tex *)) & ((* row.rain_total_text | tex *)) & ((* row.dt_rain_min | tex *)) & ((* row.dt_compute_min | tex *)) & ((* row.control_name | tex *)) & ((* row.evidence_status | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+((% for figure in figures %))
+((% if figure.id == "rain" %))
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{((* figure.file *))}\caption{((* figure.caption_zh | tex *))}\end{figure}
+((% endif %))
+((% endfor %))
+
+\section{数值核验}\label{sec:qa}
+核验按结构、输入一致性、数值一致性、可复现性、工程合理性五层组织。容差写在
+\texttt{qa\_policy.json} 中并注明依据；需要人工判断的项记为 \texttt{needs\_review}，
+不以布尔通过的形式出现。
+
+((% for layer in qa_layers %))
+\subsection{((* layer.title_zh | tex *))}
+{\footnotesize
+\begin{longtable}{L{4.8cm}L{1.8cm}L{9.6cm}}
+\toprule
+检查项 & 状态 & 说明 \\ \midrule
+\endhead
+((% for item in layer.entries %))
+{\scriptsize ((* item.id | tex *))} & ((* item.status | tex *)) & ((* item.detail | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+((% endfor %))
+\subsection{逐工况统计与水量核验}
+{\footnotesize
+\begin{longtable}{L{2.3cm}L{1.1cm}L{0.9cm}L{0.9cm}L{1.5cm}L{1.1cm}L{1.5cm}L{1.1cm}L{1.1cm}L{1.6cm}L{1.4cm}}
+\toprule
+工况 & 桥位 & T & D & 洪峰 (m³/s) & 峰时 (min) & 洪量 (m³) & 降雨 (mm) & 净雨 (mm) & HMS 面积 (km²) & 证据状态 \\ \midrule
+\endhead
+((% for row in statistics %))
+((* row.scenario_id | tex *)) & ((* row.bridge_id | tex *)) & ((* row.T_text | tex *)) & ((* row.D_text | tex *)) & ((* row.Qpeak_text | tex *)) & ((* row.t_peak_text | tex *)) & ((* row.V_text | tex *)) & ((* row.rain_text | tex *)) & ((* row.excess_text | tex *)) & ((* row.area_text | tex *)) & ((* row.evidence_status | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+\subsection{水量平衡与体积核验}
+洪量与期望体积 $1000 \cdot A \cdot Pe$ 的对照；$A$ 为实际送入 HMS 的面积。
+偏差超阈值时只记 \texttt{needs\_review}，不以布尔通过的形式出现。
+
+{\footnotesize
+\begin{longtable}{L{2.6cm}L{1.2cm}L{1.9cm}L{2.0cm}L{2.5cm}L{1.7cm}}
+\toprule
+工况 & 桥位 & 证据状态 & 洪量 V (m³) & 期望 1000·A·Pe (m³) & 相对偏差 (\%) \\ \midrule
+\endhead
+((% for row in statistics %))
+((* row.scenario_id | tex *)) & ((* row.bridge_id | tex *)) & ((* row.evidence_status | tex *)) & ((* row.V_text | tex *)) & ((* row.expected_volume_text | tex *)) & ((* row.deviation_text | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+((% for figure in figures %))
+((% if figure.id == "loss_excess" %))
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{((* figure.file *))}\caption{((* figure.caption_zh | tex *))}\end{figure}
+((% endif %))
+((% endfor %))
+
+\section{流量过程与洪峰}\label{sec:hydrograph}
+((% for figure in figures %))
+((% if figure.id == "hydrograph" %))
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{((* figure.file *))}\caption{((* figure.caption_zh | tex *))}\end{figure}
+((% endif %))
+((% endfor %))
+
+\section{历时包络与控制历时（候选）}\label{sec:envelope}
+包络只在同一参数版本、同一重现期、同一雨型/雨量策略/计算步长下比较历时。
+已测试历时包络不等于已确定的临界历时；最大值落在扫描边界时给出 \texttt{needs\_review}。
+
+{\footnotesize
+\begin{longtable}{L{1.4cm}L{1.0cm}L{2.6cm}L{1.8cm}L{2.0cm}L{1.6cm}L{1.6cm}L{4.6cm}}
+\toprule
+桥位 & T & 已测试历时 (min) & 包络洪峰 (m³/s) & 控制历时 (min) & 扫描边界 & 证据状态 & 说明 \\ \midrule
+\endhead
+((% for row in envelopes %))
+((* row.bridge_id | tex *)) & ((* row.T_text | tex *)) & ((* row.tested_durations_min | tex *)) & ((* row.Qpeak_envelope_text | tex *)) & ((* row.controlling_D_text | tex *)) & ((* row.at_scan_boundary | tex *)) & ((* row.envelope_evidence_status | tex *)) & ((* row.note | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+((% for figure in figures %))
+((% if figure.id == "peak_duration" or figure.id == "envelope" %))
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{((* figure.file *))}\caption{((* figure.caption_zh | tex *))}\end{figure}
+((% endif %))
+((% endfor %))
+
+\section{面积审计}\label{sec:area}
+三列面积分别为 GIS 几何面积、实际送入 HMS 的面积与输出诊断面积。诊断面积由 $V/(1000 \cdot Pe)$ 反推，
+只作诊断列并标注证据级别 \texttt{diagnostic\_only}，不参与任何独立验证。
+
+{\footnotesize
+\begin{longtable}{L{1.3cm}L{2.3cm}L{2.0cm}L{2.0cm}L{1.8cm}L{1.3cm}L{1.3cm}L{4.6cm}}
+\toprule
+桥位 & 工况 & GIS 几何 (km²) & HMS 输入 (km²) & 诊断面积 (km²) & HMS−GIS (\%) & 诊断−HMS (\%) & 说明 \\ \midrule
+\endhead
+((% for row in area_audit %))
+((* row.bridge_id | tex *)) & ((* row.scenario_id | tex *)) & ((* row.area_geometry_text | tex *)) & ((* row.area_hms_input_text | tex *)) & ((* row.area_diagnostic_text | tex *)) & ((* row.deviation_hms_text | tex *)) & ((* row.deviation_diagnostic_text | tex *)) & ((* row.note | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+((% for figure in figures %))
+((% if figure.id == "basin" %))
+\begin{figure}[H]\centering\includegraphics[width=0.95\textwidth]{((* figure.file *))}\caption{((* figure.caption_zh | tex *))}\end{figure}
+((% endif %))
+((% endfor %))
+
+\section{待核定项与限制}\label{sec:review}
+\subsection{人工闸门}
+\begin{itemize}[leftmargin=1.5em]
+((% for gate in manual_gates %))
+\item \textbf{((* gate.item | tex *))}：((* gate.detail | tex *))
+((% endfor %))
+\end{itemize}
+
+\subsection{待人工判断的检查项}
+{\footnotesize
+\begin{longtable}{L{4.8cm}L{1.8cm}L{9.6cm}}
+\toprule
+检查项 & 状态 & 说明 \\ \midrule
+\endhead
+((% for item in review_items %))
+{\scriptsize ((* item.id | tex *))} & ((* item.status | tex *)) & ((* item.detail | tex *)) \\
+((% endfor %))
+((% for item in stage_review_items %))
+{\scriptsize ((* item.id | tex *))} & ((* item.status | tex *)) & ((* item.detail | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+\section{附录}\label{sec:appendix}
+\subsection{图件清单}
+{\footnotesize
+\begin{longtable}{L{2.5cm}L{4.4cm}L{1.3cm}L{8.0cm}}
+\toprule
+编号 & 文件 & 字节 & 说明（含数据来源） \\ \midrule
+\endhead
+((% for figure in figures %))
+{\scriptsize ((* figure.id | tex *))} & {\scriptsize\texttt{((* figure.file | tex *))}} & ((* figure.bytes | tex *)) & ((* figure.caption_zh | tex *)) \\
+((% endfor %))
+\bottomrule
+\end{longtable}
+}
+
+\subsection{统计口径}
+计数：工况 \ScenarioCount{}、桥位 \BridgeCount{}、案例 \CaseCount{}、图件 \FigureCount{}；
+证据状态 complete \CompleteCaseCount{}、peak\_only \PeakOnlyCaseCount{}、not\_run \NotRunCaseCount{}。
+
+\end{document}

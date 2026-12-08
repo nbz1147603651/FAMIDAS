@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "stage": "S11_validate",
+  "note": "本文件是水文分析模块内部的诊断容差策略，不是任何规范条文，也不代表率定精度。凡是需要工程判断的项一律记 needs_review，不用阈值把人的判断伪装成布尔通过。",
+  "layers": [
+    "structure",
+    "input_consistency",
+    "numeric_consistency",
+    "reproducibility",
+    "engineering_reasoning"
+  ],
+  "tolerances": {
+    "rain_total_relative": {
+      "value": 1e-06,
+      "unit": "relative",
+      "basis": "同一来源的雨量增量之和与工况表记录的总雨量比较，只允许浮点舍入误差；这是同一数值的两种写法是否一致，不是工程容差。"
+    },
+    "rain_cover_relative": {
+      "value": 1e-06,
+      "unit": "relative",
+      "basis": "雨量文件累计末值必须覆盖工况表的总雨量，否则该工况的净雨与水量平衡不可计算。"
+    },
+    "volume_vs_area_pe_relative_pct": {
+      "value": 5.0,
+      "unit": "%",
+      "basis": "V 与 1000·A·Pe 之差来自离散计算步长（梯形积分）、单位洪水响应与计算窗口尾部截断，属数值一致性诊断。5% 是本模块内部的宽松提示阈值，来源是工程诊断经验而非规范要求；超出即 needs_review 由人工判断，不得据此宣称率定精度。"
+    },
+    "area_geometry_vs_hms_input_pct": {
+      "value": 3.0,
+      "unit": "%",
+      "basis": "GIS 几何面积与实际送入 HMS 的面积之差反映边界口径与数据版本差异，属工程判断项。3% 为内部提示阈值，来源是工程诊断经验；超出时必须人工确认采用面积。"
+    },
+    "gis_area_vs_parameters_relative_pct": {
+      "value": 0.5,
+      "unit": "%",
+      "basis": "GIS 阶段产出与参数采用表的几何面积若来自同一次计算则应几乎相同，容差只覆盖末位舍入。"
+    },
+    "recompute_relative": {
+      "value": 1e-09,
+      "unit": "relative",
+      "basis": "同一算法、同一输入的重算必须一致，属于可复现性检查，阈值只允许浮点噪声。"
+    },
+    "tail_ratio_max": {
+      "value": 0.1,
+      "unit": "ratio",
+      "basis": "时序末值/峰值大于该值说明退水尚未结束，洪量可能被计算窗口截断；这是物理形态判断的提示线，不是精度指标。"
+    },
+    "missing_measurements_max": {
+      "value": 0,
+      "unit": "count",
+      "basis": "任一缺测即不允许给出洪量与峰时（证据状态 peak_only），缺测不得按 0 参与统计或绘图。"
+    },
+    "duration_scan_min": {
+      "value": 2,
+      "unit": "count",
+      "basis": "同一 T 下至少测试两个历时才能谈包络比较；只有一个历时时不产生控制历时结论。"
+    }
+  }
+}

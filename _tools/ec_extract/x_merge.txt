@@ -1,0 +1,1002 @@
+
+### EN1992-1-1 L816 :: ^3\.2\.3\s+Strength
+3.2.3  Strength ^{Note:}^{  For bend and rebend requirements see Annex C.}
+(1)P  The yield strength f_yk (or the 0,2% proof stress, f_0,2k) and the tensile strength f_tk are defined 
+respectively as the characteristic value of the yield load, and the characteristic maximum load in 
+direct axial tension, each divided by the nominal cross sectional area. 
+3.2.4  Ductility characteristics 
+(1)P  The reinforcement shall have adequate ductility as defined by the ratio of tensile strength 
+to the yield stress, (f_t/f_y)_k and the elongation at maximum force, _ukε .   
+(2)  Figure 3.7 shows stress-strain curves for typical hot rolled and cold worked steel. _{Note: }_{ Values of (}_{f}_{t}_{/f}_{y}_{)}_{k}_{  and }_{ε}_{uk}_{ for Class A, B and C are given in Annex C. }
+38 
+
+===== PDF p43 (printed p39) =====
+EN 1992-1-1:2004 (E) 
+σ
+σ
+f^{t} = kf^{0,2k}
+f^{t} = kf^{ykt}
+f
+0,2k
+f
+yk
+ε
+ε
+0,2%
+ε^{uk}
+ε
+uk
+a)  Hot rolled steel  b)  Cold worked steel 
+Figure 3.7: Stress-strain diagrams of typical reinforcing steel (absolute values are 
+shown for tensile stress and strain) 
+3.2.5  Welding 
+(1)P  Welding processes for reinforcing bars shall be in accordance with Table 3.4 and the 
+weldability shall be in accordance with EN10080. 
+Table 3.4:  Permitted welding processes and examples of application  _{Loading case }_{Welding method }_{Bars in tension}_{1}_{Bars in compression}_{1}
+flash-welding butt joint 
+manual metal arc welding 
+butt joint with φ≥ 20 mm, splice, lap, cruciform 
+and 
+Predominantly 
+joints^{3}, joint with other steel members 
+metal arc welding with filling 
+electrode 
+static  
+splice, lap, cruciform^{3} joints & joint with other 
+metal arc active welding^{2}
+(see 6.8.1 (2)) 
+steel members 
+- butt joint with φ≥ 20 mm 
+friction welding butt joint, joint with other steels 
+resistance spot welding  lap joint^{4}
+cruciform joint^{2, 4}
+flash-welding butt joint 
+Not predominantly 
+static (see 6.8.1 (2))
+manual metal arc welding - butt joint with φ≥ 14mm 
+metal arc active welding^{2}- butt joint with φ≥ 14mm 
+resistance spot welding lap joint^{4}
+cruciform joint^{2, 4}
+Notes: 
+1. Only bars with approximately the same nominal diameter may be welded together. 
+2.  Permitted ratio of mixed diameter bars ≥ 0,57 
+3. For bearing joints  φ≤ 16 mm 
+4. For bearing joints  φ≤ 28 mm 
+(2)P  All welding of reinforcing bars shall be carried out in accordance with EN ISO 17760. 
+39 
+
+===== PDF p44 (printed p40) =====
+EN 1992-1-1:2004 (E) 
+(3)P  The strength of the welded joints along the anchorage length of welded fabric shall be 
+sufficient to resist the design forces. 
+(4)  The strength of the welded joints of welded fabric may be assumed to be adequate if each 
+welded joint can withstand a shearing force not less than 25% of a force equivalent to the 
+specified characteristic yield stress times the nominal cross sectional area.  This force should 
+be based on the area of the thicker wire if the two are different.  
+3.2.6  Fatigue 
+(1)P  Where fatigue strength is required it shall be verified in accordance with EN 10080. 
+3.2.7 Design assumptions ^{Note :  }^{Information is given in Annex C.}
+(1)  Design should be based on the nominal cross-section area of the reinforcement and the 
+design values derived from the characteristic values given in 3.2.2.  
+(2)  For normal design, either of the following assumptions may be made (see Figure 3.8): 
+a) an inclined top branch with a strain limit of _udε and a maximum stress of kf_yk/_sγ at _ukε, 
+where k = (f_t/f_y)_k, 
+b) a horizontal top branch without the need to check the strain limit. _{Note 1:}_{ The value of }_{ε}_{ud}_{ for use in a Country may be found in its National Annex. The recommended value is }
+(_Note 2: ^{0,9}^{ε}^{uk }_The value of f_t/f_y)_k_is_given in Annex C. 
+ A 
+σ
+kf^{yk}
+kf^{yk}
+kf^{yk}/^{s}γ
+f
+yk
+ff/γ
+yd = yks
+k = (f_t /f_y)_k
+ B 
+ A      Idealised 
+ B      Design 
+ε_{uk}ε
+ε
+ ud
+f^{yd}/E^{s}
+Figure 3.8: Idealised and design stress-strain diagrams for reinforcing steel (for 
+tension and compression) 
+(3)  The mean value of density may be assumed to be 7850 kg/m^{3}. 
+40 
+
+===== PDF p45 (printed p41) =====
+EN 1992-1-1:2004 (E) 
+(4)  The design value of the modulus of elasticity, E_s may be assumed to be 200 GPa. 
+3.3 Prestressing steel 
+3.3.1 General 
+(1)P  This clause applies to wires, bars and strands used as prestressing tendons in concrete 
+structures. 
+(2)P  Prestressing tendons shall have an acceptably low level of susceptibility to stress 
+corrosion. 
+(3)  The level of susceptibility to stress corrosion may be assumed to be acceptably low if the 
+prestressing tendons comply with the criteria specified in EN 10138 or given in an appropriate 
+European Technical Approval. 
+(4)  The requirements for the properties of the prestressing tendons are for the materials as 
+placed in their final position in the structure.  Where the methods of production, testing and 
+attestation of conformity for prestressing tendons are in accordance with EN 10138 or given in 
+an appropriate European Technical Approval it may be assumed that the requirements of this 
+Eurocode are met. 
+(5)P  For steels complying with this Eurocode, tensile strength, 0,1% proof stress, and 
+elongation at maximum load are specified in terms of characteristic values; these values are 
+designated respectively _{level of production.  In contrast }_{Note:}_{only that prestressing steel required for the structure.  There is no direct relationship between the two sets of }_{   EN 10138 refers to the characteristic, minimum and maximum values based on the long-term quality }f_pk, f_p0,1k_{f}_{p0,1k}_{ and } and _{f}_{pk}ε_uk_{ are the characteristic proof stress and tensile strength based on }. 
+### EN1992-1-1 L2040 :: ^5\.10\.1\s+General
+5.10.1 General 
+(1)P  The prestress considered in this Standard is that applied to the concrete by stressed 
+tendons. 
+(2)  The effects of prestressing may be considered as an action or a resistance caused by 
+prestrain and precurvature.  The bearing capacity should be calculated accordingly. 
+75
+
+===== PDF p80 (printed p76) =====
+EN 1992-1-1:2004 (E)
+(3)  In general prestress is introduced in the action combinations defined in EN 1990 as part of 
+the loading cases and its effects should be included in the applied internal moment and axial 
+force. 
+(4)  Following the assumptions of (3) above, the contribution of the prestressing tendons to the 
+resistance of the section should be limited to their additional strength beyond prestressing.  This 
+may be calculated assuming that the origin of the stress/strain relationship of the tendons is 
+displaced by the effects of prestressing. 
+(5)P  Brittle failure of the member caused by failure of prestressing tendons shall be avoided. 
+(6)  Brittle failure should be avoided by one or more of the following methods: 
+Method A: Provide minimum reinforcement in accordance with 9.2.1. 
+Method B: Provide pretensioned bonded tendons. 
+Method C: Provide easy access to prestressed concrete members in order to check and 
+control the condition of tendons by non-destructive methods or by monitoring. 
+Method D: Provide satisfactory evidence concerning the reliability of the tendons. 
+Method E: Ensure that if failure were to occur due to either an increase of load or a 
+reduction of prestress under the frequent combination of actions, cracking would 
+occur before the ultimate capacity would be exceeded, taking account of moment 
+redistribution due to cracking effects. 
+5.10.2   Prestressing force during tensioning ^{Note:}^{  The selection of Methods to be used in a Country may be found in its National Annex. }
+5.10.2.1  Maximum stressing force 
+(1)P  The force applied to a tendon, P_max (i.e. the force at the active end during tensioning) shall 
+not exceed the following value_:
+P_max = A_p⋅_p,maxσ  (5.41) 
+where: 
+A_p is the cross-sectional area of the tendon 
+σ_p,max is the maximum stress applied to the tendon 
+= min { _{Note:}_{  The values of }_{k}_{1 }k_1_{and }· f_pk _{k}_{2}; _{ for use in a Country may be found in its National Annex.  The recommended }k_2· f_p0,1k} 
+(2)  Overstressing is permitted if the force in the jack can be measured to an accuracy of ^{values are }^{k}^{1 }^{= 0,8 and }^{k}^{2 }^{= 0,9 }± 5 % 
+of the final value of the prestressing force.  In such cases the maximum prestressing force P_max
+may be increased to k_3· f_p0,1k (e.g. for the occurrence of an unexpected high friction in long-line 
+pretensioning). _{0,95. }_{Note:}_{ The values of }_{k}_{3 }_{ for use in a Country may be found in its National Annex. The recommended value is }
+76 
+
+===== PDF p81 (printed p77) =====
+EN 1992-1-1:2004 (E)
+5.10.2.2  Limitation of concrete stress 
+(1)P  Local concrete crushing or splitting at the end of  pre- and post-tensioned members shall 
+be avoided. 
+(2) Local concrete crushing or splitting behind post-tensioning anchors should be avoided in 
+accordance with the relevant European Technical Approval. 
+(3)  The strength of concrete at application of or transfer of prestress should not be less than 
+the minimum value defined in the relevant European Technical Approval.  
+(4)  If prestress in an individual tendon is applied in steps, the required concrete strength may 
+be reduced. The minimum strength f_cm(t) at the time t should be k_4 [%] of the required concrete 
+strength for full prestressing given in the European Technical Approval. Between the minimum 
+strength and the required concrete strength for full prestressing, the prestress may be 
+interpolated between _{Note:}_{  The values of }_{k}k_5_{and }_{k}_{ for use in a Country may be found in its National Annex.  The recommended } [%] and 100% of the full prestressing. 
+(5)  The concrete compressive stress in the structure resulting from the prestressing force and ^{value for }^{k}^{4 }^{ is 50 and for }^{4}^{k}^{5 }^{is 30.}^{5}
+other loads acting at the time of tensioning or release of prestress, should be limited to: 
+σ_c≤ 0,6 f_ck(t)   (5.42) 
+where f_ck(t) is the characteristic compressive strength of the concrete at time t when it is 
+subjected to the prestressing force. 
+For pretensioned elements the stress at the time of transfer of prestress may be increased to 
+k_6· f_ck(t), if it can be justified by tests or experience that longitudinal cracking is prevented. 
+k_{0,7. }_Note:_  The value of _6 _for use in a Country may be found in its National Annex. The recommended value is 
+If the compressive stress permanently exceeds 0,45 f_ck(t) the non-linearity of creep should be 
+taken into account. 
+5.10.2.3  Measurements 
+(1)P  In post-tensioning the prestressing force and the related elongation of the tendon shall be 
+checked by measurements and the actual losses due to friction shall be controlled. 
+5.10.3 Prestress force 
+(1)P  At a given time t and distance x (or arc length) from the active end of the tendon the mean 
+prestress force P_m,t(x) is equal to the maximum force P_max imposed at the active end, minus the 
+immediate losses and the time dependent losses (see below). Absolute values are considered 
+for all the losses. 
+(2) The value of the initial prestress force P_m0(x) (at time t = t0) applied to the concrete 
+immediately after tensioning and anchoring (post-tensioning) or after transfer of prestressing 
+(pre-tensioning) is obtained by subtracting from the force at tensioning P_max the immediate 
+losses ∆P_i(x) and should not exceed the following value: 
+77
+
+===== PDF p82 (printed p78) =====
+EN 1992-1-1:2004 (E)
+P_m0(x) = A_p ⋅_pm0σ(x)    (5.43) 
+where: 
+σ_pm0(x)  is the stress in the tendon immediately after tensioning or transfer 
+= min { _{Note:}_{  The values of }_{k}_{and }k_7_{k}· f_pk _{ for use in a Country may be found in its National Annex.  The recommended };k_8f_p0,1k} 
+(3)   When determining the immediate losses ^{value for }^{k}^{7 }^{ is 0,75 and for }^{7 }^{k}^{8 }^{8}^{is 0,85 }∆P_i(x) the following immediate influences should 
+be considered for pre-tensioning and post-tensioning where relevant (see 5.10.4 and 5.10.5): 
+losses due to elastic deformation of concrete ^{- }∆P_el
+losses due to short term relaxation ^{- }∆P_r
+losses due to friction ^{- }∆P_µ(x) 
+losses due to anchorage slip ^{- }∆P_sl
+(4)  The mean value of the prestress force P_m,t(x) at the time t>t0  should be determined with 
+respect to the prestressing method. In addition to the immediate losses given in (3) the time-
+dependent losses of prestress ∆P_c+s+r(x)(see 5.10.6) as a result of creep and shrinkage of the 
+concrete and the long term relaxation of the prestressing steel should be considered and P_m,t(x) 
+= P_m0(x) - ∆P_c+s+r(x). 
+5.10.4 Immediate losses of prestress for pre-tensioning 
+(1)  The following losses occurring during pre-tensioning should be considered: 
+(i) during the stressing process: loss due to friction at the bends (in the case of curved wires 
+or strands) and losses due to wedge draw-in of the anchorage devices. 
+(ii)  before the transfer of prestress to concrete: loss due to relaxation of the pretensioning  
+tendons during the period which elapses between the tensioning of the tendons and 
+prestressing of the concrete.  _{Note:}_{  In case of heat curing, losses due to shrinkage and relaxation are modified and should be assessed }
+(iii)  at the transfer of prestress to concrete: loss due to elastic deformation of concrete as ^{accordingly; direct thermal effect should also be considered (see Annex D) }
+the result of the action of pre-tensioned tendons when they are released from the 
+anchorages. 
+5.10.5  Immediate losses of prestress for post-tensioning 
+5.10.5.1 Losses due to the instantaneous deformation of concrete
+(1)Account should be taken of the loss in tendon force corresponding to the deformation of 
+concrete, taking account the order in which the tendons are stressed. 
+(2)  This loss, ∆P_e_l, may be assumed as a mean loss in each tendon as follows: 
+()
+⎤
+∆σ
+⎡⋅jt
+∑
+∆_{el}_{p}_{p}^{c}(5.44) 
+P=A⋅E⋅
+⎢⎣
+()⎥⎦
+Et
+cm
+where: 
+∆_cσ(t) is the variation of stress at the centre of gravity of the tendons applied at time t
+78 
+
+===== PDF p83 (printed p79) =====
+EN 1992-1-1:2004 (E)
+jis  a coefficient equal to  
+(n -1)/2n  where n is the number of identical tendons successively 
+prestressed.  As an approximation j may be taken as 1/2  
+1 for the variations due to permanent actions applied after prestressing. 
+5.10.5.2  Losses due to friction
+(1)  The losses due to friction ∆P_µ(x) in post-tensioned tendons may be estimated from: 
+  (5.45)
+∆P_{µ}(x)=P_{max}(1−e^{−}^{µ}^{(}^{θ}^{+}^{k}^{x}^{)})
+where: 
+θ is the sum of the angular displacements over a distance x (irrespective of direction or 
+sign) 
+µis the coefficient of friction between the tendon and its duct 
+k is an unintentional angular displacement for internal tendons (per unit length)  
+x is the distance along the tendon from the point where the prestressing force is equal 
+to P_max  (the force at the active end during tensioning) 
+The values µand k are given in the relevant European Technical Approval.The value µ
+depends on the surface characteristics of the tendons and the duct, on the presence of rust, on 
+the elongation of the tendon and on the tendon profile.  
+The value k for unintentional angular displacement depends on the quality of workmanship, on 
+the distance between tendon supports, on the type of duct or sheath employed, and on the 
+degree of vibration used in placing the concrete. 
+### EN1992-1-1 L2325 :: ^6\.1\s+Bending
+6.1 Bending with or without axial force 
+(1)P  This section applies to undisturbed regions of beams, slabs and similar types of members 
+for which sections remain approximately plane before and after loading. The discontinuity 
+regions of beams and other members in which plane sections do not remain plane may be 
+designed and detailed according to 6.5. 
+(2)P  When determining the ultimate moment resistance of reinforced or prestressed concrete 
+cross-sections, the following assumptions are made: 
+-   plane sections remain plane. 
+-   the strain in bonded reinforcement or bonded prestressing tendons, whether in tension or   
+in compression, is the same as that in the surrounding concrete. 
+-   the tensile strength of the concrete is ignored. 
+-   the stresses in the concrete in compression are derived from the design stress/strain 
+relationship given in 3.1.7. 
+-   the stresses in the reinforcing or prestressing steel are derived from the design curves in 
+3.2 (Figure 3.8) and 3.3 (Figure 3.10). 
+-   the initial strain in prestressing tendons is taken into account when assessing the 
+stresses in the tendons.
+(3)P  The compressive strain in the concrete shall be limited to _cu2ε, or _cu3ε, depending on the 
+stress-strain diagram used, see 3.1.7 and Table 3.1. The strains in the reinforcing steel and the 
+prestressing steel shall be limited to _udε (where applicable); see 3.2.7 (2) and 3.3.6 (7) 
+respectively.  
+(4)   For cross-sections with symmetrical reinforcement loaded by the compression force it is 
+necessary to assume the minimum eccentricity, e_0 = h/30 but not less than 20 mm where h is 
+the depth of the section. 
+(5)   In parts of cross-sections which are subjected to approximately concentric loading (e/h < 
+0,1), such as compression flanges of box girders, the mean compressive strain in that part of 
+the section should be limited to _c2ε (or _c3ε if the bilinear relation of Figure 3.4 is used).  
+(6)  The possible range of strain distributions is shown in Figure 6.1. 
+(7)  For prestressed members with permanently unbonded tendons see 5.10.8. 
+(8)  For external prestressing tendons the strain in the prestressing steel between two 
+subsequent contact points (anchors or deviation saddles) is assumed to be constant. The strain 
+in the prestressing steel is then equal to the initial strain, realised just after completion of the 
+prestressing operation, increased by the strain resulting from the structural deformation 
+between the contact areas considered. See also 5.10.
+83 
+
+===== PDF p88 (printed p84) =====
+EN 1992-1-1:2004 (E)
+(1- ^{c2}ε/^{cu2}ε)h
+(1- ^{or}^{c3}ε/^{cu3}ε)h
+ B 
+A
+s2
+d
+ C 
+h
+∆ε^{p}
+ε
+p(0)
+A^{p}
+ A 
+A
+s1
+εεε
+ε^{y}
+ε^{s ,}^{p}ε^{c}
+ε
+0^{ud}^{c2}
+(ε    )  ^{cu2}_{cu3}
+(ε   )  _{c3}
+ A  - reinforcing steel tension strain limit 
+ B  - concrete compression strain limit 
+ C  - concrete pure compression strain limit 
+Figure 6.1:  Possible strain distributions in the ultimate limit state
+6.2 Shear 
+6.2.1 General verification procedure 
+(1)P  For the verification of the shear resistance the following symbols are defined: 
+V_Rd,c is the design shear resistance of the member without shear reinforcement. 
+V_Rd,s  is the design value of the shear force which can be sustained by the yielding shear 
+reinforcement. 
+V_Rd,max is the design value of the maximum shear force which can be sustained by the 
+member, limited by crushing of the compression struts. 
+In members with inclined chords the following additional values are defined (see Figure 6.2): 
+V_ccdis the design value of the shear component of the force in the compression area, in 
+the case of an inclined compression chord. 
+V_tdis the design value of the shear component of the force in the tensile reinforcement, 
+in the case of an inclined tensile chord. 
+V
+ccd
+V
+td
+Figure 6.2:  Shear component for members with inclined chords 
+84 
+
+===== PDF p89 (printed p85) =====
+EN 1992-1-1:2004 (E)  
+(2) The shear resistance of a member with shear reinforcement is equal to: 
+V_Rd = V_Rd,s + V_ccd + V_td               (6.1) 
+(3)   In regions of the member where V_Ed≤V_Rd,c no calculated shear reinforcement is necessary.  
+V_Ed is the design shear force in the section considered resulting from external loading and 
+prestressing (bonded or unbonded).  
+(4)  When, on the basis of the design shear calculation, no shear reinforcement is required, 
+minimum shear reinforcement should nevertheless be provided according to 9.2.2. The 
+minimum shear reinforcement may be omitted in members such as slabs (solid, ribbed or 
+hollow core slabs) where transverse redistribution of loads is possible. Minimum reinforcement 
+may also be omitted in members of minor importance (e.g. lintels with span ≤ 2 m) which do not 
+contribute significantly to the overall resistance and stability of the structure. 
+(5)  In regions where V_Ed > V_Rd,c according to Expression (6.2), sufficient shear reinforcement 
+should be provided in order that V_Ed ≤V_Rd (see Expression (6.8)).  
+(6)  The sum of the design shear force and the contributions of the flanges, V_Ed - V_ccd - V_td, 
+should not exceed the permitted maximum value V_Rd,max (see 6.2.3), anywhere in the member. 
+(7)  The longitudinal tension reinforcement should be able to resist the additional tensile force 
+caused  by shear (see 6.2.3 (7)). 
+(8)  For members subject to predominantly uniformly distributed loading the design shear force  
+need not to be checked at a distance less than d from the face of the support.   Any shear 
+reinforcement required should continue to the support.  In addition it should be verified that  the 
+shear at the support does not exceed V_Rd,max (see also 6.2.2 (6) and 6.2.3 (8). 
+(9)  Where a load is applied near the bottom of a section, sufficient vertical reinforcement to 
+carry the load to the top of the section should be provided in addition to any reinforcement 
+required to resist shear. 
+6.2.2  Members not requiring design shear reinforcement 
+(1)  The design value for the shear resistance V_Rd,c is given by: 
+V_Rd,c = [C_Rd,ck(100 _l ρf_ck)^{1/3} + k_1_cpσ] b_wd (6.2.a) 
+with a minimum of  
+V_Rd,c = (v_min + k_1_cpσ) b_wd  (6.2.b) 
+where:  
+f_ck isin MPa 
+200
+k= 1+≤0,2 with d in mm 
+d
+A
+≤^{sl}
+ρ_ l= ,002
+bd
+w
+A_slis the area of the tensile reinforcement, which extends ≥ (l_bd + d) beyond the 
+section considered (see Figure 6.3). 
+85 
+
+===== PDF p90 (printed p86) =====
+### EN1992-1-1 L2832 :: ^6\.3\.1\s+General
+6.3.1 General
+(1)P  Where the static equilibrium of a structure depends on the torsional resistance of 
+elements of the structure, a full torsional design covering both ultimate and serviceability limit 
+states shall be made. 
+(2)  Where, in statically indeterminate structures, torsion arises from consideration of 
+compatibility only, and the structure is not dependent on the torsional resistance for its stability, 
+then it will normally be unnecessary to consider torsion at the ultimate limit state. In such cases 
+a minimum reinforcement, given in Sections 7.3 and 9.2, in the form of stirrups and longitudinal 
+bars should be provided in order to prevent excessive cracking.  
+(3)  The torsional resistance of a section may be calculated on the basis of a thin-walled closed 
+section, in which equilibrium is satisfied by a closed shear flow. Solid sections may be modelled 
+by equivalent thin-walled sections. Complex shapes, such as T-sections, may be divided into a 
+series of sub-sections, each of which is modelled as an equivalent thin-walled section, and the 
+total torsional resistance taken as the sum of the capacities of the individual elements. 
+(4)  The distribution of the acting torsional moments over the sub-sections should be in 
+proportion to their uncracked torsional stiffnesses. For non-solid sections the equivalent wall 
+thickness should not exceed the actual wall thickness.  
+(5)  Each sub-section may be designed separately. 
+94 
+
+===== PDF p99 (printed p95) =====
+EN 1992-1-1:2004 (E)  
+6.3.2 Design procedure 
+(1)  The shear stress in a wall of a section subject to a pure torsional moment may be 
+calculated from: 
+T
+τt=Ed  (6.26) 
+t,ief,i2A
+k
+The shear force V_Ed,i in a wall i due to torsion is given by: 
+V=τtz  (6.27) 
+Ed,it,ief,ii
+where 
+T_Edis the applied design torsion (see Figure 6.11) 
+ A 
+z^{i}
+ A  - centre-line 
+ C 
+ B 
+T
+ B  - outer edge of effective cross-  
+Ed
+        section, circumference u, 
+t^{ef}/2
+ C  - cover 
+t
+ef
+Figure 6.11:  Notations and definitions used in Section 6.3  
+A_kis the area enclosed by the centre-lines of the connecting walls, including inner 
+hollow areas.  
+τ_ t,iis the torsional shear stress in wall i
+t_ef,i is the effective wall thickness. It may be taken as A/u, but should not be taken as 
+less than twice the distance between edge and centre of the longitudinal 
+reinforcement.  For hollow sections the real thickness is an upper limit 
+Ais the total area of the cross-section within the outer circumference, including inner 
+hollow areas 
+uis the outer circumference of the cross-section 
+z_i is the side length of wall i defined by the distance between the  
+intersection points with the adjacent walls 
+(2)  The effects of torsion and shear for both hollow and solid members may be superimposed, 
+assuming the same value for the strut inclination θ.  The limits for θ given in 6.2.3 (2) are also 
+fully applicable for the case of combined shear and torsion. 
+The maximum bearing capacity of a member loaded in shear and torsion follows from 6.3.2 (4). 
+(3)  The required cross-sectional area of the longitudinal reinforcement for torsion ΣA_sl may be 
+calculated from Expression (6.28): 
+95 
+
+===== PDF p100 (printed p96) =====
+EN 1992-1-1:2004 (E)
+∑Af
+T
+slyd
+cotθ
+=  (6.28) 
+Ed
+uA
+2_{k}
+k
+where  
+u_kis the perimeter of the area A_k
+f_ydis the design yield stress of the longitudinal reinforcement A_sl
+θis the angle of compression struts (see Figure 6.5). 
+In compressive chords, the longitudinal reinforcement may be reduced in proportion to the 
+available compressive force. In tensile chords the longitudinal reinforcement for torsion should 
+be added to the other reinforcement. The longitudinal reinforcement should generally be 
+distributed over the length of side, z_i, but for smaller sections it may be concentrated at the ends 
+of this length. 
+(4)  The maximum resistance of a member subjected to torsion and shear is limited by the 
+capacity of the concrete struts. In order not to exceed this resistance the following condition 
+should be satisfied: 
+T_Ed /T_Rd,max + V_Ed /V_Rd,max≤ 1,0   (6.29) 
+where: 
+T_Ed is the design torsional moment 
+V_Ed is the design transverse force  
+T_Rd,max is the design torsional resistance moment according to  
+T_{Rd,max}=2_{cw}ν αf_{cd}_{k}A t_{ef,i}sinθcosθ  (6.30) 
+whereν follows from 6.2.2 (6) and _c αfrom Expression (6.9) 
+V_Rd,max  is the maximum design shear resistance according to Expressions (6.9) or 
+(6.14).  In solid cross sections the full width of the web may be used to determine 
+V_Rd,max
+(5)  For approximately rectangular solid sections only minimum reinforcement is required (see 
+9.2.1.1) provided that the following condition is satisfied: 
+T_Ed /T_Rd,c + V_Ed /V_Rd,c≤ 1,0   (6.31) 
+where  
+T_Rd,c  is the torsional cracking moment, which may be determined by setting _ t,iτ = f_ctd
+V_Rd,_c   follows from Expression (6.2)
+6.3.3 Warping torsion 
+(1)  For closed thin-walled sections and solid sections, warping torsion may normally be 
+ignored. 
+(2)  In open thin walled members it may be necessary to consider warping torsion. For very 
+slender cross-sections the calculation should be carried out on the basis of a beam-grid model 
+and for other cases on the basis of a truss model.  In all cases the design should be carried out 
+according to the design rules for bending and longitudinal normal force, and for shear. 
+96 
+
+===== PDF p100 (printed p96) =====
+EN 1992-1-1:2004 (E)
+∑Af
+T
+slyd
+cotθ
+=  (6.28) 
+Ed
+uA
+2_{k}
+k
+where  
+u_kis the perimeter of the area A_k
+f_ydis the design yield stress of the longitudinal reinforcement A_sl
+θis the angle of compression struts (see Figure 6.5). 
+### EN1992-1-1 L4094 :: ^7\.2\s+Stress limitation
+7.2 Stress limitation 
+(1)P  The compressive stress in the concrete shall be limited in order to avoid longitudinal 
+cracks, micro-cracks or high levels of creep, where they could result in unacceptable effects on 
+the function of the structure. 
+(2)  Longitudinal cracks may occur if the stress level under the characteristic combination of 
+loads exceeds a critical value.  Such cracking may lead to a reduction of durability.  In the 
+absence of other measures, such as an increase in the cover to reinforcement in the 
+compressive zone or confinement by transverse reinforcement, it may be appropriate to limit 
+the compressive stress to a value k_1f_ck in areas exposed to environments of exposure classes 
+XD, XF and XS (see Table 4.1). 
+(3)  If the stress in the concrete under the quasi-permanent loads is less than ^{Note:}^{ The value of }^{k}^{1}^{ for use in a Country may be found in its National Annex. The recommended value is 0,6. }k_2f_ck, linear creep 
+may be assumed.  If the stress in concrete exceeds k_2f_ck, non-linear creep should be 
+considered (see 3.1.4) _{Note:}_{ The value of }_{k}_{ for use in a Country may be found in its National Annex. The recommended value is }
+(4)P  Tensile stresses in the reinforcement  shall be limited in order to avoid inelastic strain, ^{0,45. }^{2}
+unacceptable cracking or deformation. 
+(5)  Unacceptable cracking or deformation may be assumed to be avoided if, under the 
+characteristic combination of loads, the tensile stress in the reinforcement does not exceed 
+k_3f_yk.  Where the stress is caused by an imposed deformation, the tensile stress should not 
+exceed k_4f_yk. The mean value of the stress in prestressing tendons should not exceed k_5f_pk
+k_Note:_{recommended values are 0,8, 1 and 0,75 respectively. }_  The values of _3, k_4_ andk_5_ for use in a Country may be found in its National Annex.  The 
+118 
+
+===== PDF p123 (printed p119) =====
+EN 1992-1-1:2004 (E) 
+7.3 Crack control 
+7.3.1 General considerations 
+(1)P  Cracking shall be limited to an extent that will not impair the proper functioning or 
+durability of the structure or cause its appearance to be unacceptable. 
+(2)  Cracking is normal in reinforced concrete structures subject to bending, shear, torsion or 
+tension resulting from either direct loading or restraint or imposed deformations. 
+(3)  Cracks may also arise from other causes such as plastic shrinkage or expansive chemical 
+reactions within the hardened concrete. Such cracks may be unacceptably large but their 
+avoidance and control lie outside the scope of this Section. 
+(4)  Cracks may be permitted to form without any attempt to control their width, provided they 
+do not impair the functioning of the structure. 
+(5)  A limiting calculated crack width, w_max, taking into account the proposed function and nature 
+of the structure and the costs of limiting cracking, should be established. _{Note:}_{for relevant exposure classes are given in Table 7.1N.  }_{Table 7.1N  Recommended values of }_{  The value of }_{w}_{max}_{ for use in a Country may be found in its National Annex.  The recommended values }_{w}_{max}_{ (mm)}
+Exposure 
+Reinforced members and prestressed 
+Prestressed members with 
+bonded tendons 
+Class 
+members with unbonded tendons 
+Quasi-permanent load combination Frequent load combination 
+X0, XC1 0,4^{1}0,2 
+XC2, XC3, XC4 0,2^{2}
+0,3 
+XD1, XD2, XS1, 
+Decompression 
+XS2, XS3 
+Note 1:  For X0, XC1 exposure classes, crack width has no influence on durability and this limit 
+is set to guarantee acceptable appearance. In the absence of appearance conditions 
+this limit may be relaxed.
+Note 2:  For these exposure classes, in addition, decompression should be checked under the 
+quasi-permanent combination of loads.
+In the absence of specific requirements (e.g. water-tightness), it may be assumed that limiting the calculated 
+crack widths to the values of w_max given in Table 7.1N, under the quasi-permanent combination of loads, will 
+generally be satisfactory for reinforced concrete members in buildings with respect to appearance and 
+durability. 
+The durability of prestressed members may be more critically affected by cracking. In the absence of more 
+detailed requirements, it may be assumed that limiting the calculated crack widths to the values of w_max given 
+in Table 7.1N, under the frequent combination of loads, will generally be satisfactory for prestressed concrete 
+members. The decompression limit requires that all parts of the bonded tendons or duct lie at least 25 mm 
+within concrete in compression. 
+(6)  For members with only unbonded tendons, the requirements for reinforced concrete 
+elements apply. For members with a combination of bonded and unbonded tendons 
+requirements for prestressed concrete members with bonded tendons apply.
+119 
+
+===== PDF p124 (printed p120) =====
+EN 1992-1-1:2004 (E) 
+(7)  Special measures may be necessary for members subjected to exposure class XD3. The 
+choice of appropriate measures will depend upon the nature of the aggressive agent involved.  
+(8)  When using strut-and-tie models with the struts oriented according to the compressive 
+stress trajectories in the uncracked state, it is possible to use the forces in the ties to obtain the 
+corresponding steel stresses to estimate the crack width (see 5.6.4 (2).  
+(9)  Crack widths may be calculated according to 7.3.4. A simplified alternative is to limit the bar 
+size or spacing according to 7.3.3. 
+7.3.2 Minimum reinforcement areas 
+(1)P  If crack control is required, a minimum amount of bonded reinforcement is required to 
+control cracking in areas where tension is expected. The amount may be estimated from 
+equilibrium between the tensile force in concrete just before cracking and the tensile force in 
+reinforcement at yielding or at a lower stress if necessary to limit the crack width.  
+(2)   Unless a more rigorous calculation shows lesser areas to be adequate, the required 
+minimum areas of reinforcement may be calculated as follows. In profiled cross sections like T-
+beams and box girders, minimum reinforcement should be determined for the individual parts of 
+the section (webs, flanges).    
+A_s,min_s σ= k_ckf_ct,effA_ct       (7.1) 
+where: 
+A_s,min is the minimum area of reinforcing steel within the  tensile zone 
+A_ctis the area of concrete within tensile zone. The tensile zone is that part of the 
+section which is calculated to be in tension just before formation of the first crack 
+σ_s is the absolute value of the maximum stress permitted in the reinforcement 
+immediately after formation of the crack. This may be taken as the yield strength 
+of the reinforcement, f_yk. A lower value may, however, be needed to satisfy the 
+crack width limits according to the maximum bar size or spacing (see 7.3.3 (2)) 
+f_ct,effis the mean value of the tensile strength of the concrete  effective at the time 
+when the cracks may first be expected to occur: 
+f_ct,eff = f_ctm    or lower, (f_ctm(t)), if cracking is expected earlier than 28 days 
+kis the coefficient which allows for the effect of non-uniform self-equilibrating 
+stresses, which lead to a reduction of restraint forces 
+= 1,0 for webs with h ≤ 300 mm or flanges with widths less than 300 mm 
+= 0,65 for webs with h≥ 800 mm or flanges with widths greater than 800 mm 
+intermediate values may be interpolated 
+k_cis a coefficient which takes account of the stress distribution within the section 
+immediately prior to cracking and of the change of the lever arm: 
+For pure tension k_c = 1,0 
+For bending or bending combined with axial forces: 
+- For rectangular sections and webs of box sections and T-sections: 
+⎤
+⎡−σ
+≤
+k=⋅^{c}       (7.2) 
+,0411
+⎢
+⎥
+(/)
+k^{c}hh^{∗}f
+⎣
+⎦
+1ct,eff
+- For flanges of box sections and T-sections: 
+120 
+
+===== PDF p125 (printed p121) =====
+EN 1992-1-1:2004 (E) 
+F
+k=^{cr}≥(7.3)
+9,05,0
+A^{c}f
+### EN1992-1-1 L4732 :: ^8\.2\s+Spacing of bars
+8.2 Spacing of bars
+(1)P  The spacing of bars shall be such that the concrete can be placed and compacted 
+satisfactorily for the development of adequate bond. 
+(2)  The clear distance (horizontal and vertical) between individual parallel bars or horizontal 
+layers of parallel bars should be not less than the maximum of k_1⋅bar diameter, (d_g + k_2 mm) or 
+20 mm where _{Note:}_{ The value of }d_g_{k}_{ and }_{k}_{ for use in a Country may be found in its National Annex.  The recommended } is the maximum size of aggregate.  
+(3)  Where bars are positioned in separate horizontal layers, the bars in each layer should be ^{values are 1 and 5 mm respectively. }^{1}^{2}
+located vertically above each other. There should be sufficient space between the resulting 
+columns of bars to allow access for vibrators and good compaction of the concrete. 
+(4)  Lapped bars may be allowed to touch one another within the lap length. See 8.7 for more 
+details. 
+8.3 Permissible mandrel diameters for bent bars  
+(1)P  The minimum diameter to which a bar is bent shall be such as to avoid bending cracks in 
+the bar, and to avoid failure of the concrete inside the bend of the bar. 
+(2)  In order to avoid damage to the reinforcement the diameter to which the bar is bent 
+(Mandrel diameter) should not be less than_{Note:}_{are given in Table 8.1N. }_{ The values of }_{φ}_{m,min}_{ for use in a Country may be found in its National Annex.  The recommended values }_m,minφ. 
+131 
+
+===== PDF p136 (printed p132) =====
+EN 1992-1-1:2004 (E) 
+Table 8.1N:  Minimum mandrel diameter to avoid damage to reinforcement 
+a) for bars and wire
+Minimum mandrel diameter for 
+Bar diameterbends, hooks and loops (see Figure 8.1) 
+φ≤ 16 mm 4φ 
+φ > 16 mm  7φ 
+b) for welded bent reinforcement and mesh bent after welding 
+Minimum mandrel diameter 
+d
+or
+or
+(3)  The mandrel diameter need not be checked to avoid concrete failure if the following ^{Note:  }^{where the welding is carried out in accordance with prEN ISO 17660 Annex B}^{The mandrel size for welding within the curved zone may be reduced to 5}^{5}^{φ }^{d}^{20}^{d }^{≥}^{< 3}^{φ }^{ 3}^{φ}^{φ}^{  :            5}^{  or welding within the curved zone:   }^{φ  }^{φ}
+conditions exist: 
+-  the anchorage of the bar does not require a length more than 5φpast the end of the bend; 
+-  the bar is not positioned at the edge (plane of bend close to concrete face) and there is a 
+cross bar with a diameter ≥φ inside the bend. 
+-  the mandrel diameter is at least equal to the recommended values given in Table 8.1N. 
+Otherwise the mandrel diameter, _m,minφ, should be increased in accordance with Expression 
+(8.1) 
+φ_m,min  ≥F_bt ((1/a_b)+1/(2φ)) / f_cd     (8.1) 
+where: 
+F_btis the tensile force from ultimate loads in a bar or group of bars in contact at the 
+start of a bend 
+a_bfor a given bar (or group of bars in contact) is half of the centre-to-centre distance 
+between bars (or groups of bars) perpendicular to the plane of the bend.  For a 
+bar or group of bars adjacent to the face of the member, a_b should be taken as the 
+cover plus φ /2 
+The value of f_cd should not be taken greater than that for concrete class C55/67. 
+8.4 Anchorage of longitudinal reinforcement 
+8.4.1 General 
+(1)P  Reinforcing bars, wires or welded mesh fabrics shall be so anchored that the bond forces 
+are safely transmitted to the concrete avoiding longitudinal cracking or spalling.  Transverse 
+reinforcement shall be provided if necessary. 
+(2)  Methods of anchorage are shown in Figure 8.1 (see also 8.8 (3)). 
+132 
+
+===== PDF p137 (printed p133) =====
+EN 1992-1-1:2004 (E) 
+≥5φ
+α
+l
+b,eq
+90  ^{o}≤ α < 150^{o}
+b) Equivalent anchorage length for  
+a)  Basic tension anchorage length, l_b, 
+standard bend
+for any shape measured along the 
+centreline
+≥ 5φ
+φ  ≥_{t}0.6φ≥ 5φ
+≥150
+l
+l
+l
+b,eq
+b,eq
+b,eq
+c) Equivalent anchorage d) Equivalent anchorage e) Equivalent anchorage 
+length for standard hook length for standard loop length for welded 
+transverse bar 
+Figure 8.1: Methods of anchorage other than by a straight bar 
+(3)  Bends and hooks do not contribute to compression anchorages.   
+(4)  Concrete failure inside bends should be prevented by complying with 8.3 (3). 
+(5)  Where mechanical devices are used the test requirements should be in accordance with the 
+relevant product standard or a European Technical Approval. 
+(6)  For the transmission of prestressing forces to the concrete, see 8.10. 
+8.4.2 Ultimate bond stress  
+(1)P  The ultimate bond strength shall be sufficient to prevent bond failure. 
+(2)  The design value of the ultimate bond stress, f_bd, for ribbed bars may be taken as: 
+f_bd = 2,25 η_1η_2 f_ctd     (8.2) 
+where: 
+f_ctd  is the design value of concrete tensile strength according to 3.1.6 (2)P.  Due to the 
+increasing brittleness of higher strength concrete, f_ctk,0,05 should be limited here to the 
+value for C60/75, unless it can be verified that the average bond strength increases 
+above this limit 
+η_1   is a coefficient related to the quality of the bond condition and the position of the bar 
+during concreting (see Figure 8.2): 
+η_1 = 1,0 when ‘good’ conditions are obtained and  
+133 
+
+===== PDF p138 (printed p134) =====
+EN 1992-1-1:2004 (E) 
+η_1 = 0,7 for all other cases and for bars in structural elements built with slip-forms, 
+unless it can be shown that ‘good’ bond conditions exist 
+η_2    is related to the bar diameter: 
+η_2 = 1,0 for φ≤ 32 mm 
+η_2 = (132 - φ)/100 for φ  > 32 mm 
+ A    
+ A
+α
+250  
+a)  45º ≤α≤ 90ºc)  h > 250 mm           A     Direction of concreting 
+ A
+ A
+ 300
+h
+h
+b)  h≤ 250 mm   d) h > 600 mm 
+a) & b) ‘good’ bond conditions c) & d) unhatched zone – ‘good’ bond conditions 
+for all bars                   hatched zone – ‘poor’ bond conditions 
+Figure 8.2:  Description of bond conditions 
+8.4.3  Basic anchorage length 
+(1)P  The calculation of the required anchorage length shall take into consideration the type of 
+steel and bond properties of the bars. 
+(2)  The basic required anchorage length, l_b,rqd, for anchoring the force A_s_._sdσ in a straight bar 
+assuming constant bond stress equal to f_bd  follows from: 
+l_b,rqd = (φ / 4) (_sdσ/f_bd)      (8.3) 
+Where _sdσ is the design stress of the bar at the position from where the anchorage is 
+measured from. 
+Values for f_bd are given in 8.4.2.  
+(3)  For bent bars the basic anchorage length, l_b, and  the design length, l_bd, should be 
+measured along the centre-line of the bar (see Figure 8.1a). 
+(4)  Where pairs of wires/bars form welded fabrics the diameter, φ, in Expression (8.3) should 
+be replaced by the equivalent diameter _nφ = φ√2.
+134 
+
+===== PDF p139 (printed p135) =====
+EN 1992-1-1:2004 (E) 
+8.4.4  Design anchorage length 
+(1)  The design anchorage length, l_bd, is: 
+l_bd= α_1α_2 α_3α_4α_5l_b,rqd≥l_b,min     (8.4) 
+whereα_1, α_2 , α_3, α_4  and α_5are coefficients given in Table 8.2: 
+α_1  is for the effect of the form of the bars assuming adequate cover (see Figure 8.1).   
+α_2  is for the effect of concrete minimum cover (see Figure 8.3) 
+c
+a^{1}
+a
+c
+c
+c^{1}
+a) Straight bars           b) Bent or hooked bars        c) Looped bars 
+               c_d = min (a/2, c_1, c)            c_d = min (a/2, c_1)                        c_d = c
+Figure 8.3: Values of c_d  for beams and slabs
+α_3  is for the effect of confinement by transverse reinforcement 
+α_4  is for the influence of one or more welded transverse bars (_tφ > 0,6φ) along the design 
+anchorage length l_bd (see also 8.6) 
+α_5  is for the effect of the pressure transverse to the plane of splitting along the design 
+anchorage length 
+The product (α_2α_3α_5) ≥ 0,7       (8.5) 
+l_b,rqd   is taken from Expression (8.3) 
+l_b,min  is the minimum anchorage length if no other limitation is applied: 
+ -   for anchorages in tension:  l_b,min  > max{0,3l_b,rqd; 10φ; 100 mm}      (8.6) 
+-   for anchorages in compression: l_b,min > max{0,6l_b,rqd; 10φ; 100 mm}       (8.7) 
+(2)  As a simplified alternative to 8.4.4 (1) the tension anchorage of certain shapes shown in 
+Figure 8.1 may be provided as an equivalent anchorage length, l_b,eq.  l_b,eq is defined in this figure 
+and may be taken as: 
+-  _1 αl_b,rqd for shapes shown in Figure 8.1b to 8.1d (see Table 8.2 for values of _1α )   
+-  _4 αl_b,rqd for shapes shown in Figure 8.1e (see Table 8.2 for values of _4α). 
+where  
+α_1  and _4  αare defined in (1)  
+l_b,rqd  is calculated from Expression (8.3) 
+135 
+
+===== PDF p140 (printed p136) =====
+EN 1992-1-1:2004 (E) 
+Table 8.2: Values of α_1, α_2, α_3, α_4and α_5coefficients 
+Reinforcement bar 
+Type of anchorage 
+Influencing factor In tension In compression 
+Shape of bars 
+Straightα_1= 1,0 α_1= 1,0
+Other than straight 
+α_1= 0,7 if c_d >3φ
+(see Figure 8.1 (b), 
+otherwise α_1= 1,0 α_1= 1,0 
+(c) and (d)  
+(see Figure 8.3 for values of c_d) 
+α_2 = 1 – 0,15 (c_d – φ)/φ
+Straight 
+α_2= 1,0 
+≥0,7                 
+Concrete cover  
+≤1,0                 
+α_2 = 1 – 0,15 (c_d – 3φ)/φ
+Other than straight 
+α_2= 1,0 
+≥ 0,7           
+(see Figure 8.1 (b), 
+≤ 1,0           
+(c) and (d)) 
+(see Figure 8.3 for values of c_d) 
+Confinement by 
+transverse 
+α_3 = 1,0 
+α_3 = 1 – Kλ  
+All types 
+reinforcement not 
+≥ 0,7    
+welded to main 
+≤ 1,0    
+reinforcement 
+Confinement by 
+All types, position 
+α_4  = 0,7          α_4 = 0,7 
+welded transverse 
+and size as specified 
+reinforcement* 
+in Figure 8.1 (e) 
+Confinement by α_5 = 1 – 0,04p 
+- 
+transverse All types ≥  0,7 
+pressure ≤  1,0 
+where: 
+λ= (ΣA_st- ΣA_st,min)/ A_s 
+ΣA_stcross-sectional area of the transverse reinforcement along the design anchorage 
+length l_bd
+ΣA_st,min   cross-sectional area of  the minimum transverse reinforcement  
+= 0,25 A_s for beams and 0 for slabs 
+A_sarea of a single anchored bar with maximum bar diameter 
+K  values shown in Figure 8.4 
+ p transverse pressure [MPa] at ultimate limit state along l_bd
+* See also 8.6: For direct supports l_bd may be taken less than l_b,min provided that there is at 
+least one transverse wire welded within the support. This should be at least   
+15 mm from the face of the support. 
+φφ , Aφ
+A_s_{t}_{st} , AA_{s}_t^{st}A_{s}_{t} , A_{st}
+K = 0,1 K = 0,05 K = 0 
+Figure 8.4:  Values of K  for beams and slabs 
+136 
+
+===== PDF p141 (printed p137) =====
+EN 1992-1-1:2004 (E) 
+8.5 Anchorage of links and shear reinforcement 
+(1)  The anchorage of links and shear reinforcement should normally be effected by means of 
+bends and hooks, or by welded transverse reinforcement.  A bar should be provided inside a 
+hook or bend. 
+(2)  The anchorage should comply with Figure 8.5.  Welding should be carried out in 
+accordance with EN ISO 17660 and have a welding capacity in accordance with 8.6 (2).  _{Note:}_{ For definition of the bend angles see Figure 8.1. }
+10φ, but
+5φ , but
+≥
+ 2φ
+≥
+≥
+≥
+70 mm
+50 mm
+10 mm
+≥
+20 mm
+≥
+10 mm
+≤ 50 mm
+≥ 
+1,4φ
+≥
+0,7φ
+φ
+φ
+φ
+φ
+  a)                              b)                               c)                            d) 
+Figure  8.5: Anchorage of links ^{Note:  }^{For c) and d) the cover should not be less than either 3}^{φ}^{or 50 mm.}
+8.6 Anchorage by welded bars 
+(1)   Additional anchorage to that of 8.4 and 8.5 may be obtained by transverse welded bars 
+(see Figure 8.6) bearing on the concrete.  The quality of the welded joints should be shown to 
+be adequate. 
+φ
+F
+t
+wd
+c
+σ
+cm
+Figure 8.6: Welded transverse bar as anchoring device
+(2)  The anchorage capacity of one welded transverse bar (diameter 14 mm- 32 mm), welded 
+on the inside of the main bar, is F_btd.  _sdσ in Expression (8.3) may then be reduced by F_btd/A_s, 
+where A_s is the area of the bar. 
+Note: The value of F_btd for use in a Country may be found in its National Annex.  The recommended value is 
+determined from: 
+F_btd = l_td_tφ_tdσ  but not greater than F_wd     (8.8N) 
+where:  
+F_wd    is the design shear strength of weld (specified as a factor times A_sf_yd; say 0.5 A_sf_yd where A_s is the 
+cross-section of the anchored bar and f_yd is its design yield strength) 
+137 
+
+===== PDF p142 (printed p138) =====
+EN 1992-1-1:2004 (E) 
+≤_l_{l}_td_{       is the length of transverse bar, but not more than the spacing of bars to be anchored }_      is the design length of transverse bar: _l_td_ = 1,16 _φ_t_ (_f_yd_/_σ_td_)^{0,5}_l_t 
+≤^{φ}_σ_{σ}_{y}^{t }_{      is a function: }^{t}_td_{cm}^{     is the diameter of transverse bar }_   is the concrete stress; _{is the compression in the concrete perpendicular to both bars (mean value, positive for compression) }_{y}_{ = 0,015 + 0,14 e}_σ_td_ = (_f_ctd _+_{(-0,18}_σ_cm_{x}_)/_{)}_y_ 3 _f_cd
+(3)  If two bars of the same size are welded on opposite sides of the bar to be anchored, the ^{x}^{c}^{      is a function accounting for the geometry: }^{      is the concrete cover perpendicular to both bars }^{x}^{ = 2 (}^{c}^{/}^{φ}^{t}^{) + 1 }
+capacity calculated from 8.6 (2)may be doubled provided that the cover to the outer bar is in 
+accordance with Section 4.  
+(4)  If two bars are welded to the same side with a minimum spacing of 3φ, the capacity should 
+be multiplied by a factor of 1,41. 
+(5)  For nominal bar diameters of 12 mm and less, the anchorage capacity of a welded cross 
+bar is mainly dependent on the design strength of the welded joint.  It may be calculated as 
+follows:  
+F_btd = F_wd≤ 16 A_sf_cd_tφ / _lφ     (8.9) 
+where: 
+F_wddesign shear strength of weld (see 8.6 (2)) 
+φ_tnominal diameter of transverse bar: _tφ≤ 12 mm 
+φ_lnominal diameter of bar to anchor: _lφ≤ 12 mm 
+If two welded cross bars with a minimum spacing of _t φare used, the anchorage length given by 
+Expression (8.9) should be multiplied by a factor of 1,41. 
+8.7  Laps and mechanical couplers 
+8.7.1 General
+(1)P  Forces are transmitted from one bar to another by: 
+-  lapping of bars, with or without bends or hooks; 
+-  welding; 
+-  mechanical devices assuring load transfer in tension-compression or in compression only. 
+8.7.2 Laps 
+(1)P  The detailing of laps between bars shall be such that: 
+-  the transmission of the forces from one bar to the next is assured; 
+-  spalling of the concrete in the neighbourhood of the joints does not occur; 
+-  large cracks which affect the performance of the structure do not occur. 
+(2)  Laps: 
+-  between bars should normally be staggered and not located in areas of high moments 
+/forces (e.g. plastic hinges).  Exceptions are given in (4) below; 
+-  at any section should normally be arranged symmetrically. 

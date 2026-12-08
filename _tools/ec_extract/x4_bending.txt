@@ -1,0 +1,131 @@
+### EN1992-1-1 L2325 :: ^6\.1\s+Bending
+6.1 Bending with or without axial force 
+(1)P  This section applies to undisturbed regions of beams, slabs and similar types of members 
+for which sections remain approximately plane before and after loading. The discontinuity 
+regions of beams and other members in which plane sections do not remain plane may be 
+designed and detailed according to 6.5. 
+(2)P  When determining the ultimate moment resistance of reinforced or prestressed concrete 
+cross-sections, the following assumptions are made: 
+-   plane sections remain plane. 
+-   the strain in bonded reinforcement or bonded prestressing tendons, whether in tension or   
+in compression, is the same as that in the surrounding concrete. 
+-   the tensile strength of the concrete is ignored. 
+-   the stresses in the concrete in compression are derived from the design stress/strain 
+relationship given in 3.1.7. 
+-   the stresses in the reinforcing or prestressing steel are derived from the design curves in 
+3.2 (Figure 3.8) and 3.3 (Figure 3.10). 
+-   the initial strain in prestressing tendons is taken into account when assessing the 
+stresses in the tendons.
+(3)P  The compressive strain in the concrete shall be limited to _cu2ε, or _cu3ε, depending on the 
+stress-strain diagram used, see 3.1.7 and Table 3.1. The strains in the reinforcing steel and the 
+prestressing steel shall be limited to _udε (where applicable); see 3.2.7 (2) and 3.3.6 (7) 
+respectively.  
+(4)   For cross-sections with symmetrical reinforcement loaded by the compression force it is 
+necessary to assume the minimum eccentricity, e_0 = h/30 but not less than 20 mm where h is 
+the depth of the section. 
+(5)   In parts of cross-sections which are subjected to approximately concentric loading (e/h < 
+0,1), such as compression flanges of box girders, the mean compressive strain in that part of 
+the section should be limited to _c2ε (or _c3ε if the bilinear relation of Figure 3.4 is used).  
+(6)  The possible range of strain distributions is shown in Figure 6.1. 
+(7)  For prestressed members with permanently unbonded tendons see 5.10.8. 
+(8)  For external prestressing tendons the strain in the prestressing steel between two 
+subsequent contact points (anchors or deviation saddles) is assumed to be constant. The strain 
+in the prestressing steel is then equal to the initial strain, realised just after completion of the 
+prestressing operation, increased by the strain resulting from the structural deformation 
+between the contact areas considered. See also 5.10.
+83 
+
+===== PDF p88 (printed p84) =====
+EN 1992-1-1:2004 (E)
+(1- ^{c2}ε/^{cu2}ε)h
+(1- ^{or}^{c3}ε/^{cu3}ε)h
+ B 
+A
+s2
+d
+ C 
+h
+∆ε^{p}
+ε
+p(0)
+A^{p}
+ A 
+A
+s1
+εεε
+ε^{y}
+ε^{s ,}^{p}ε^{c}
+ε
+0^{ud}^{c2}
+(ε    )  ^{cu2}_{cu3}
+(ε   )  _{c3}
+ A  - reinforcing steel tension strain limit 
+ B  - concrete compression strain limit 
+ C  - concrete pure compression strain limit 
+Figure 6.1:  Possible strain distributions in the ultimate limit state
+6.2 Shear 
+6.2.1 General verification procedure 
+(1)P  For the verification of the shear resistance the following symbols are defined: 
+V_Rd,c is the design shear resistance of the member without shear reinforcement. 
+V_Rd,s  is the design value of the shear force which can be sustained by the yielding shear 
+reinforcement. 
+V_Rd,max is the design value of the maximum shear force which can be sustained by the 
+member, limited by crushing of the compression struts. 
+In members with inclined chords the following additional values are defined (see Figure 6.2): 
+V_ccdis the design value of the shear component of the force in the compression area, in 
+the case of an inclined compression chord. 
+V_tdis the design value of the shear component of the force in the tensile reinforcement, 
+in the case of an inclined tensile chord. 
+V
+ccd
+V
+td
+Figure 6.2:  Shear component for members with inclined chords 
+84 
+
+===== PDF p89 (printed p85) =====
+EN 1992-1-1:2004 (E)  
+(2) The shear resistance of a member with shear reinforcement is equal to: 
+V_Rd = V_Rd,s + V_ccd + V_td               (6.1) 
+(3)   In regions of the member where V_Ed≤V_Rd,c no calculated shear reinforcement is necessary.  
+V_Ed is the design shear force in the section considered resulting from external loading and 
+prestressing (bonded or unbonded).  
+(4)  When, on the basis of the design shear calculation, no shear reinforcement is required, 
+minimum shear reinforcement should nevertheless be provided according to 9.2.2. The 
+minimum shear reinforcement may be omitted in members such as slabs (solid, ribbed or 
+hollow core slabs) where transverse redistribution of loads is possible. Minimum reinforcement 
+may also be omitted in members of minor importance (e.g. lintels with span ≤ 2 m) which do not 
+contribute significantly to the overall resistance and stability of the structure. 
+(5)  In regions where V_Ed > V_Rd,c according to Expression (6.2), sufficient shear reinforcement 
+should be provided in order that V_Ed ≤V_Rd (see Expression (6.8)).  
+(6)  The sum of the design shear force and the contributions of the flanges, V_Ed - V_ccd - V_td, 
+should not exceed the permitted maximum value V_Rd,max (see 6.2.3), anywhere in the member. 
+(7)  The longitudinal tension reinforcement should be able to resist the additional tensile force 
+caused  by shear (see 6.2.3 (7)). 
+(8)  For members subject to predominantly uniformly distributed loading the design shear force  
+need not to be checked at a distance less than d from the face of the support.   Any shear 
+reinforcement required should continue to the support.  In addition it should be verified that  the 
+shear at the support does not exceed V_Rd,max (see also 6.2.2 (6) and 6.2.3 (8). 
+(9)  Where a load is applied near the bottom of a section, sufficient vertical reinforcement to 
+carry the load to the top of the section should be provided in addition to any reinforcement 
+required to resist shear. 
+6.2.2  Members not requiring design shear reinforcement 
+(1)  The design value for the shear resistance V_Rd,c is given by: 
+V_Rd,c = [C_Rd,ck(100 _l ρf_ck)^{1/3} + k_1_cpσ] b_wd (6.2.a) 
+with a minimum of  
+V_Rd,c = (v_min + k_1_cpσ) b_wd  (6.2.b) 
+where:  
+f_ck isin MPa 
+200
+k= 1+≤0,2 with d in mm 
+d
+A
+≤^{sl}
+ρ_ l= ,002
+bd
+w
+A_slis the area of the tensile reinforcement, which extends ≥ (l_bd + d) beyond the 
+section considered (see Figure 6.3). 
+85 
+
+===== PDF p90 (printed p86) =====

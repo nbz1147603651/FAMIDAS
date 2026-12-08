@@ -1,0 +1,59 @@
+﻿=== BDN 数据块：582 个 / 10.07 MB ===
+=== 1) V4/DB4 特征串扫描 ===
+  20260901.bdn!P1Manager                         {'默认计算资料': 3}
+=== 2) 取值回查 ===
+  工程名='demo'  模型名=['等高通用箱梁1', '左幅_0', '左幅_1']
+   model[0].constructionList          3
+   model[0].materialDefine            1
+   model[0].name                      等高通用箱梁1
+   model[0].nodesInGJ                 33
+   model[0].sectionList               1
+   model[0].tendons                   1
+   model[1].constructionList          2
+   model[1].materialDefine            1
+   model[1].name                      左幅_0
+   model[1].nodesInGJ                 60
+   model[1].sectionList               8
+   model[1].tendons                   0
+   model[2].constructionList          2
+   model[2].materialDefine            1
+   model[2].name                      左幅_1
+   model[2].nodesInGJ                 60
+   model[2].sectionList               7
+   model[2].tendons                   0
+--- 输入参数（预期在 BDN 里） ---
+  材料牌号         HPB300                   命中 27    ['20260901.acc']
+  材料类型         钢筋                       命中 8745  ['20260901.bdn!P1Manager', '20260901.bdn!属性汇总_T梁系统模板_100000083']
+  材料牌号         HRB400                   命中 45    ['20260901.acc']
+  材料牌号         RRB400                   命中 18    ['20260901.acc']
+  材料牌号         HRB500                   命中 36    ['20260901.acc']
+  材料牌号         D15.2-7（1860）            命中 331   ['20260901.bdn!P1Manager', '20260901.acc']
+  材料类型         预应力                      命中 1819  ['20260901.bdn!P1Manager', '20260901.sjf!YPH_DATROOT1/1/2/3/35']
+  材料牌号         C50                      命中 1439  ['20260901.bdn!P1Manager', '20260901.bdn!模板对象列表/模板对象列表']
+  材料类型         混凝土                      命中 4498  ['20260901.bdn!P1Manager', '20260901.bdn!模板对象列表/模板对象列表']
+  钢束名          N1@0710-BS               命中 0     []
+  钢束型号         18D15                    命中 188   ['20260901.bdn!P1Manager', '20260901.tsn!YPH_DATROOT1/1/111/18']
+  钢束名          N2@0710-BS               命中 0     []
+  钢束名          N3@0710-BS               命中 0     []
+  钢束材料         D15.2-7（1860）            命中 331   ['20260901.bdn!P1Manager', '20260901.acc']
+  钢束材料         _1                       命中 4203  ['20260901.bdn!P1Manager', '20260901.sjf!YPH_DATROOT1/1/2/6/26']
+  构件名          等高通用箱梁1                  命中 108   ['20260901.bdn!P1Manager', '20260901.tsn!YPH_DATROOT1/1/111/11']
+  梁段名          S0                       命中 7     ['20260901.bdn!P1Manager', '20260901.tsn!YPH_DATROOT1/1/60/61/']
+  截面名          箱梁截面                     命中 0     []
+  构件名          P0                       命中 446   ['20260901.bdn!P1Manager', '20260901.acc']
+  构件名          P1                       命中 725   ['20260901.bdn!P1Manager', '20260901.acc']
+--- 派生分析量（预期不在 BDN 里） ---
+  边界条件名        边界条件1-1                  命中 0     []
+  支座名          支座1                      命中 0     []
+  支座类型         一般支座                     命中 0     []
+  边界条件名        边界条件1-2                  命中 0     []
+  支座名          支座2                      命中 0     []
+  边界条件名        边界条件2-1                  命中 0     []
+  边界条件名        边界条件2-2                  命中 0     []
+  桥博截面模板       常规空间砼主梁                  命中 0     []
+  验算类型         现浇全预应力梁                  命中 0     []
+  参考坐标系        整体坐标系                    命中 0     []
+  节点约束位置       梁底                       命中 146   ['20260901.bdn!P1Manager', '20260901.bdn!模板对象列表/模板对象列表']
+  支座名          支座                       命中 6611  ['20260901.bdn!P1Manager', '20260901.bdn!属性汇总_T梁系统模板_100000083']
+  验算类型         钢筋砼梁                     命中 0     []
+report -> D:\VScode_mac\FAMIDAS\_poc_work\bdn_v4_probe.json

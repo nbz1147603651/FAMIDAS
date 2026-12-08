@@ -1,0 +1,32 @@
+{
+  "schema": "famidas/1",
+  "name": "三跨连续梁 · 欧标算例",
+  "description": "程序联调算例。直线、等截面现浇钢筋混凝土纵梁，跨径 12 + 16 + 12 m。作用值、配筋和支承为示例输入。",
+  "units": {"length": "m", "force": "kN", "temperature": "C"},
+  "spans": [12, 16, 12],
+  "mesh": {"max_length_m": 2, "support_length_m": 1, "support_zone_m": 2},
+  "materials": [
+    {"id": 1, "name": "C35/45", "type": "concrete", "e_kN_m2": 34000000, "poisson": 0.20, "weight_kN_m3": 25, "alpha_per_C": 0.00001, "fck_mpa": 35}
+  ],
+  "sections": [
+    {"id": 1, "name": "矩形主梁", "type": "rectangle", "material_id": 1, "width_m": 1.20, "height_m": 1.35,
+     "fck_mpa": 35, "d_bottom_mm": 1260, "d_top_mm": 1260}
+  ],
+  "supports": [
+    {"id": 1, "name": "A0 导向端", "station_m": 0, "restraint": "011100"},
+    {"id": 2, "name": "P1 固定支点", "station_m": 12, "restraint": "111000"},
+    {"id": 3, "name": "P2 活动支点", "station_m": 28, "restraint": "011000"},
+    {"id": 4, "name": "A3 导向端", "station_m": 40, "restraint": "011000"}
+  ],
+  "reinforcement": [
+    {"id": 1, "name": "下缘纵筋", "section_id": 1, "face": "bottom", "start_m": 0, "end_m": 40, "count": 12, "diameter_mm": 25, "fyk_mpa": 500, "grade": "B500B"},
+    {"id": 2, "name": "上缘纵筋", "section_id": 1, "face": "top", "start_m": 0, "end_m": 40, "count": 10, "diameter_mm": 25, "fyk_mpa": 500, "grade": "B500B"}
+  ],
+  "tendons": [],
+  "design_profile": {"national_annex": "", "equation": "6.10", "gamma_g_sup": 1.35, "gamma_g_inf": 1.0, "gamma_p": 1.0, "xi": 0.85},
+  "load_cases": [
+    {"name": "G1", "label": "结构自重", "kind": "permanent", "action": "self_weight", "type": "self_weight", "analysis": "ST", "source": "截面面积 × 材料容重"},
+    {"name": "G2", "label": "附加恒载", "kind": "permanent", "action": "superimposed", "type": "uniform", "analysis": "ST", "value": -6, "source": "示例输入，沿梁竖向 -6 kN/m"},
+    {"name": "Q1", "label": "养护均布荷载", "kind": "variable", "action": "maintenance", "type": "uniform", "analysis": "ST", "value": -8, "gamma_q": 1.5, "psi0": 0.7, "psi1": 0.5, "psi2": 0.3, "factor_reference": "程序演示假定值。实际养护施工设计状况须另行确定。", "source": "示例输入，沿梁竖向 -8 kN/m"}
+  ]
+}

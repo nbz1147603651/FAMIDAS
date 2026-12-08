@@ -1,0 +1,2517 @@
+
+===== PDF p16 (printed p12) =====
+EN 1992-2:2005 (E)
+σ_{cp}Compressive stress in the concrete from axial load or prestressing
+σ_{cu}Compressive stress in the concrete at the ultimate compressive strain _{cu}ε
+τTorsional shear stress
+φDiameter of a reinforcing bar or of a prestressing duct
+φ_{n}Equivalent diameter of a bundle of reinforcing bars
+ϕ(t,t_{0})Creep coefficient, defining creep between times t and t_{0}, related to elastic deformation at 28 days
+ϕ_{fat}Damage equivalent impact factor in fatigue
+ϕ(∞,t_{0})Final value of creep coefficient
+ψFactors defining representative values of variable actions
+ψ_{0}for combination values
+ψ_{1}for frequent values
+ψ_{2}for quasi-permanent values
+χAgeing coefficient
+12
+
+===== PDF p17 (printed p13) =====
+EN 1992-2:2005 (E)
+SECTION 2 Basis of Design
+All the clauses of EN 1992-1-1 apply.
+SECTION 3 Materials
+The following clauses of EN 1992-1-1 apply.
+3.1.1 (1)P
+3.1.8 (1)
+3.3.1 (1)P
+3.3.4 (5)
+3.1.1 (2)
+3.1.9 (1)
+3.3.1 (2)P
+3.3.5 (1)P
+3.1.2 (1)P
+3.1.9 (2)
+3.3.1 (3)
+3.3.5 (2)P
+3.1.2 (3)
+3.2.1 (1)P
+3.3.1 (4)
+3.3.6 (1)P
+3.1.2 (4)
+3.2.1 (2)P
+3.3.1 (5)P
+3.3.6 (2)
+3.1.2 (5)
+3.2.1 (3)P
+3.3.1 (6)
+3.3.6 (3)
+3.1.2 (6)
+3.2.1 (4)P
+3.3.1 (7)P
+3.3.6 (4)
+3.1.2 (7)P
+3.2.1 (5)
+3.3.1 (8)P
+3.3.6 (5)
+3.1.2 (8)
+3.2.2 (1)P
+3.3.1 (9)P
+3.3.6 (6)
+3.1.2 (9)
+3.2.2 (2)P
+3.3.1 (10)P
+3.3.6 (7)
+3.1.3 (1)
+3.2.2 (3)P
+3.3.1 (11)P
+3.3.7 (1)P
+3.1.3 (2)
+3.2.2 (4)P
+3.3.2 (1)P
+3.3.7 (2)P
+3.1.3 (3)
+3.2.2 (5)
+3.3.2 (2)P
+3.4.1.1 (1)P
+3.1.3 (4)
+3.2.2 (6)P
+3.3.2 (3)P
+3.4.1.1 (2)P
+3.1.3 (5)
+3.2.3 (1)P
+3.3.2 (4)P
+3.4.1.1 (3)P
+3.1.4 (1)P
+3.2.4 (2)
+3.3.2 (5)
+3.4.1.2.1 (1)P
+3.1.4 (2)
+3.2.5 (1)P
+3.3.2 (6)
+3.4.1.2.1 (2)
+3.1.4 (3)
+3.2.5 (2)P
+3.3.2 (7)
+3.4.1.2.2 (1)P
+3.1.4 (4)
+3.2.5 (3)P
+3.3.2 (8)
+3.4.2.1 (1)P
+3.1.4 (5)
+3.2.5 (4)
+3.3.2 (9)
+3.4.2.1 (2)P
+3.1.4 (6)
+3.2.6 (1)P
+3.3.3 (1)P
+3.4.2.1 (3)
+3.1.5 (1)
+3.2.7 (1)
+3.3.4 (1)P
+3.4.2.2 (1)
+3.1.7 (1)
+3.2.7 (2)
+3.3.4 (2)
+3.1.7 (2)
+3.2.7 (3)
+3.3.4 (3)
+3.1.7 (3)
+3.2.7 (4)
+3.3.4 (4)
+3.1 Concrete
+3.1.2Strength
+(102)P  The strength classes (C) in this code are denoted by the characteristic cylinder strength f_{ck}
+determined at 28 days with a minimum value of C_{min} and a maximum value of C_{max}.
+NOTEThe values of C_{min} and C_{max} for use in a Country may be found in its National Annex. The recommended
+values are C30/37 and C70/85 respectively.
+3.1.6Design compressive and tensile strengths
+(101)P  The value of the design compressive strength is defined as
+f_{cd} = _{cc}αf_{ck}_/_{C}γ(3.15)
+13
+
+===== PDF p18 (printed p14) =====
+EN 1992-2:2005 (E)
+where:
+γ_{C}is the partial safety factor for concrete, see 2.4.2.4, and
+α_{cc}is the coefficient taking account of long term effects on the compressive strength and of unfavourable
+effects resulting from the way the load is applied.
+NOTEThe value of _{cc}α for use in a Country should lie between 0,80 and 1,00 and may be found in its National
+Annex. The recommended value of _{cc}α is 0,85.
+(102)P  The value of the design tensile strength, f_{ctd}, is defined as:
+f = αf/γ
+ctdctctk,0,05C
+where:
+γ_{C}is the partial safety factor for concrete, see 2.4.2.4, and
+α_{ct}is a coefficient taking account of long term effects on the tensile strength and of unfavourable effects,
+resulting from the way the load is applied.
+NOTEThe value of _{ct}α for use in a Country should lie between 0,80 and 1,00 and may be found in its National
+Annex. The recommended value of _{ct}α is 1,0.
+3.2 Reinforcing steel
+3.2.4Ductility characteristics
+(101)P  The reinforcement shall have adequate ductility as defined by the ratio of tensile strength to the yield
+stress, (f_{t}/f_{y})_{k} and the elongation at maximum force, _{uk}ε.
+NOTEThe classes of reinforcement to be used in bridges in a Country may be found in its National Annex. The
+recommended classes are Class B and Class C.
+14
+
+===== PDF p19 (printed p15) =====
+EN 1992-2:2005 (E)
+SECTION 4 Durability and cover to reinforcement
+The following clauses of EN 1992-1-1 apply.
+4.1 (1)P
+4.2 (3)
+4.4.1.2 (4)
+4.4.1.2 (13)
+4.1 (2)P
+4.3 (1)P
+4.4.1.2 (5)
+4.4.1.3 (1)P
+4.1 (3)P
+4.3 (2)P
+4.4.1.2 (6)
+4.4.1.3 (2)
+4.1 (4)
+4.4.1.1 (1)P
+4.4.1.2 (7)
+4.4.1.3 (3)
+4.4.1.3 (4)
+4.1 (5)
+4.4.1.1 (2)P
+4.4.1.2 (8)
+4.1 (6)
+4.4.1.2 (1)P
+4.4.1.2 (10)
+4.2 (1)P
+4.4.1.2 (2)P
+4.4.1.2 (11)
+4.2 (2)
+4.4.1.2 (3)
+4.4.1.2 (12)
+4.2Environmental conditions
+(104)Water penetration or the possibility of leakage from the carriageway into the inside of voided
+structures should be considered in the design.
+(105)For a concrete surface protected by waterproofing the exposure class should be given in a Country’s
+National Annex.
+NOTEFor surfaces protected by waterproofing the exposure class for use in a Country may be found in its National
+Annex. The recommended exposure class for surfaces protected by waterproofing is XC3.
+(106)Where de-icing salt is used, all exposed concrete surfaces within x m of the carriageway horizontally
+or within y m above the carriageway should be considered as being directly affected by de-icing salts. Top
+surfaces of supports under expansion joints should also be considered as being directly affected by de-icing
+salts.
+NOTE 1The distances x and y for use in a Country may be found in its National Annex. The recommended value for x
+is 6m and the recommended value for y is 6m.
+NOTE 2The exposure classes for surfaces directly affected by de-icing salts for use in a Country may be found in its
+National Annex. The recommended classes for surfaces directly affected by de-icing salts are XD3 and XF2 or XF4, as
+appropriate, with covers given in Tables 4.4N and 4.5N for XD classes.
+4.3Requirements for durability
+(103)External prestressing tendons should comply with the requirements of National Authorities.
+4.4Methods of verifications
+4.4.1Concrete cover
+4.4.1.2Minimum cover, c_{min}
+(109)Where in-situ concrete is placed against an existing concrete surface (precast or in-situ) the
+requirements for cover to the reinforcement from the interface may be modified.
+NOTEThe requirements for use in a Country may be found in its National Annex.
+15
+
+===== PDF p20 (printed p16) =====
+EN 1992-2:2005 (E)
+The recommended requirement is that, provided the following conditions are met, the cover needs only satisfy the
+requirements for bond (see 4.4.1.2 (3) of EN 1992-1-1):
+⎯the existing concrete surface has not been subject to an outdoor environment for more than 28 days.
+⎯the existing concrete surface is rough.
+⎯the strength class of the existing concrete is at least C25/30.
+(114)Bare concrete decks of road bridges, without waterproofing or surfacing, should be classified as
+Abrasion Class XM2.
+(115)Where a concrete surface is subject to abrasion caused by ice or solid transportation in running
+water the cover should be increased by a minimum of 10 mm.
+16
+
+===== PDF p21 (printed p17) =====
+EN 1992-2:2005 (E)
+SECTION 5 Structural analysis
+The following clauses of EN 1992-1-1 apply.
+5.1.1 (1)P
+5.6.1 (3)P
+5.8.5 (2)
+5.10.1 (3)
+5.10.1 (4)
+5.1.1 (2)
+5.6.1 (4)
+5.8.5 (3)
+5.10.1 (5)P
+5.1.1 (3)
+5.6.2 (1)P
+5.8.5 (4)
+5.10.2.1 (1)P
+5.1.1 (4)P
+5.6.2 (3)
+5.8.6 (1)P
+5.10.2.1 (2)
+5.1.1 (5)
+5.6.2 (4)
+5.8.6 (2)P
+5.10.2.2 (1)P
+5.1.1 (6)P
+5.6.2 (5)
+5.8.6 (3)
+5.10.2.2 (2)P
+5.1.1 (7)
+5.6.3 (1)
+5.8.6 (4)
+5.10.2.2 (3)P
+5.1.2 (1)P
+5.6.3 (3)
+5.8.6 (5)
+5.10.2.2 (4)
+5.1.2 (2)
+5.6.3 (4)
+5.8.6 (6)
+5.10.2.2 (5)
+5.1.2 (3)
+5.6.4 (1)
+5.8.7.1 (1)
+5.10.2.3 (1)P
+5.1.2 (4)
+5.6.4 (2)
+5.8.7.1 (2)
+5.10.3 (1)P
+5.1.2 (5)
+5.6.4 (3)
+5.8.7.2 (1)
+5.10.3 (2)
+5.1.4 (1)P
+5.6.4 (4)
+5.8.7.2 (2)
+5.10.3 (3)
+5.1.4 (2)
+5.6.4 (5)
+5.8.7.2 (3)
+5.10.3 (4)
+5.1.4 (3)
+5.7 (1)
+5.8.7.2 (4)
+5.10.4 (1)
+5.2 (1)P
+5.7 (2)
+5.8.7.3 (1)
+5.10.5.1 (1)
+5.2 (2)P
+5.7 (3)
+5.8.7.3 (2)
+5.10.5.1 (2)
+5.2 (3)
+5.7 (4)P
+5.8.7.3 (3)
+5.10.5.2 (1)
+5.2 (7)
+5.8.1
+5.8.7.3 (4)
+5.10.5.2 (2)
+5.3.1 (1)P
+5.8.2 (1)P
+5.8.8.1 (1)
+5.10.5.2 (3)
+5.3.1 (3)
+5.8.2 (2)P
+5.8.8.1 (2)
+5.10.5.2 (4)
+5.3.1 (4)
+5.8.2 (3)P
+5.8.8.2 (1)
+5.10.5.3 (1)
+5.3.1 (5)
+5.8.2 (4)P
+5.8.8.2 (2)
+5.10.5.3 (2)
+5.3.1 (7)
+5.8.2 (5)P
+5.8.8.2 (3)
+5.10.6 (1)
+5.3.2.1 (1)P
+5.8.2 (6)
+5.8.8.2 (4)
+5.10.6 (2)
+5.3.2.1 (2)
+5.8.3.1 (1)
+5.8.8.3 (1)
+5.10.6 (3)
+5.3.2.1 (3)
+5.8.3.1 (2)
+5.8.8.3 (2)
+5.10.7 (1)
+5.3.2.1 (4)
+5.8.3.2 (1)
+5.8.8.3 (3)
+5.10.7 (2)
+5.3.2.2 (1)
+5.8.3.2 (2)
+5.8.8.3 (4)
+5.10.7 (3)
+5.3.2.2 (2)
+5.8.3.2 (3)
+5.8.9 (1)
+5.3.2.2 (3)
+5.10.7 (4)
+5.8.3.2 (4)
+5.8.9 (2)
+5.10.7 (5)
+5.4 (1)
+5.8.3.2 (5)
+5.8.9 (3)
+5.10.7 (6)
+5.4 (2)
+5.8.3.2 (6)
+5.8.9 (4)
+5.10.8 (1)
+5.4 (3)
+5.8.3.2 (7)
+5.9 (1)P
+5.10.8 (2)
+5.5 (1)P
+5.8.4 (1)P
+5.9 (2)
+5.10.9 (1)P
+5.5 (2)
+5.8.4 (2)
+5.9 (3)
+5.11 (1)P
+5.5 (3)
+5.8.4 (3)
+5.9 (4)
+5.11 (2)P
+5.5 (6)
+5.8.4 (4)
+5.10.1 (1)P
+5.6.1 (2)P
+5.8.5 (1)
+5.10.1 (2)
+17
+
+===== PDF p22 (printed p18) =====
+EN 1992-2:2005 (E)
+5.1 General
+5.1.1 General requirements
+(108)For the analysis of time dependent effects in bridges, recognised design methods may be applied.
+NOTEFurther information may be found in Annex KK.
+5.1.3Load cases and combinations
+(101)P  In considering the combinations of actions (see Section 6 and Annex A2 of EN 1990) the relevant load
+cases shall be considered to enable the critical design conditions to be established at all sections, within the
+structure or part of the structure considered.
+NOTESimplifications to the load arrangements for use in a Country may be found in its National Annex.
+Recommendations on simplifications are not given in this standard.
+5.2 Geometric imperfections
+(104)The provisions of (105) and (106) of this Part and (7) of EN 1992-1-1 apply to members with axial
+compression and structures with vertical load. Numerical values are related to normal execution deviations
+(Class 1 in EN 13670). Where other execution deviations apply numerical values should be adjusted
+accordingly.
+(105)Imperfections may be represented by an inclination, _{l}θ, given by
+θ_{l} = _{0}θ_{h}α(5.101)
+where
+θ_{0}is the basic value
+α_{h}is the reduction factor for length or height:_{h}α = 2l; _{h}α≤ 1
+lis the length or height [m]
+NOTEThe value of _{0}θ to use in a Country may be found in its National Annex. The recommended value is 1/200.
+(106)For arch bridges, the shape of imperfections in the horizontal and vertical planes should be based on
+the shape of the first horizontal and vertical buckling mode shape respectively. Each mode shape may be
+l
+idealised by a sinusoidal profile. The amplitude should be taken as a=θ, where l is the half wavelength.
+2^{l}
+(8) and (9) of EN 1992-1-1 do not apply.
+5.3 Idealisation of the structure
+5.3.1 Structural models for overall analysis
+(2) and (6) of EN 1992-1-1 do not apply
+5.3.2 Geometric data
+5.3.2.2Effective span of beams and slabs
+NOTE(1), (2) and (3) of EN 1992-1-1 apply despite the fact that the title of the clause refers to buildings.
+18
+
+===== PDF p23 (printed p19) =====
+EN 1992-2:2005 (E)
+(104)Where a beam or slab is continuous over a support which may be considered to provide no restraint
+to rotation (e.g. over walls) and the analysis assumes point support, the design support moment, calculated on
+the basis of a span equal to the centre-centre distance between supports, may be reduced by an amount
+∆M_{Ed} as follows:
+∆M_{Ed} = F_{Ed,sup}t/8(5.9)
+where:
+F_{Ed,sup}is the design support reaction
+NOTEThe value of t for use in a Country may be found in its National Annex. The recommended value is the breadth
+of the bearing.
+5.5Linear elastic analysis with limited redistribution
+(104)In continuous beams or slabs which:
+a) are predominantly subject to flexure and
+b) have the ratio of the lengths of adjacent spans in the range of 0,5 to 2
+redistribution of bending moments may be carried out without explicit check on the rotation capacity, provided
+that:
+δ≥k_{1} + k_{2}x_{u}/d for f_{ck}≤ 50 MPa(5.10a)
+δ≥k_{3} + k_{4}x_{u}/d for f_{ck} > 50 MPa(5.10b)
+δ≥k_{5} where Class B and Class C reinforcement is used (see Annex C)
+No redistribution is allowed for Class A steel (see Annex C)
+where:
+δis the ratio of the redistributed moment to the elastic bending moment
+x_{u}is the depth of the neutral axis at the ultimate limit state after redistribution
+dis the effective depth of the section
+NOTE 1The values of k_{1}, k_{2}, k_{3}, k_{4} and k_{5} for use in a Country may be found in its National Annex. The recommended
+value for k_{1} is 0,44, for k_{2} is 1,25(0,6+0,0014/_{cu}ε_{2}), for k_{3} is 0,54, for k_{4} is 1,25(0,6+0,0014/_{cu}ε_{2}) and for k_{5} is 0,85.
+NOTE 2The limits of EN 1992-1-1 may be used for the design of solid slabs.
+(105)Redistribution should not be carried out in circumstances where the rotation capacity cannot be
+defined with confidence (e.g. in curved and or skewed bridges).
+5.6Plastic analysis
+5.6.1General
+(101)P  Methods based on plastic analysis should only be used for the check at ULS and only when permitted
+by National Authorities.
+19
+
+===== PDF p24 (printed p20) =====
+EN 1992-2:2005 (E)
+5.6.2Plastic analysis for beams, frames and slabs
+(102)The required ductility may be deemed to be satisfied if all the following are fulfilled:
+i)the area of tensile reinforcement is limited such that, at any section
+x_{u}/d≤ 0,15 for concrete strength classes ≤ C50/60
+≤ 0,10 for concrete strength classes ≥ C55/67
+ii)reinforcing steel is either Class B or C
+iii)the ratio of the moments at intermediate supports to the moments in the span is between 0,5 and 2.
+NOTEThe limits of EN 1992-1-1 may be used for the design of solid slabs.
+5.6.3Rotation capacity
+(102)In regions of yield hinges, x_{u}/d should not exceed 0,30 for concrete strength classes less than or
+equal to C50/60, and 0,23 for concrete strength classes greater than or equal to C55/67.
+5.7Non-linear analysis
+(105)Non-linear analysis may be used provided that the model can appropriately cover all failure modes
+(e.g. bending, axial force, shear, compression failure affected by reduced effective concrete strength, etc.) and
+that the concrete tensile strength is not utilised as a primary load resisting mechanism.
+If one analysis is not sufficient to verify all the failure mechanisms, separate additional analyses should be
+carried out.
+NOTE 1The details of acceptable methods for non-linear analysis and safety format to be used in a Country may be
+found in its National Annex. The recommended details are as follows:
+When using non-linear analysis the following assumptions should be made:
+⎯For reinforcing steel, the stress-strain diagram to be used should be based on Figure 3.8, curve A. In this diagram, f_{yk}
+and kf_{yk} should be replaced by 1,1f_{yk} and 1,1kf_{yk}
+⎯For prestressing steel, the idealised stress-strain diagram given in 3.3.6 (Figure 3.10, curve A) should be used. In this
+diagram f_{pk} should be replaced with 1.1 f_{pk}
+⎯For concrete, the stress-strain diagram should be based on expression (3.14) in 3.1.5. In this expression, and in the
+k-value, f_{cm} should be replaced by _{cf}γ.f_{ck} with _{cf}γ = 1,1_{S}⋅γ/_{C}γ
+The following design format should be used:
+⎯The resistance should be evaluated for different levels of appropriate actions which should be increased from their
+serviceability values by incremental steps, such that the value of _{G}γ.G_{k} and _{Q}γ.Q_{k} are reached in the same step. The
+incrementing process should be continued until one region of the structure attains the ultimate strength, evaluated
+taking account of _{cc}α, or there is global failure of the structure. The corresponding load is referred to as q_{ud}.
+
+
+q
+ 
+
+R^{ud}_,
+⎯Apply an overall safety factor _{O}γ and obtain the corresponding strength  
+
+γ
+
+
+O
+⎯One of the following inequalities should be satisfied:
+
+
+q
+()
+ 
+
++≤_{O}
+γEγGγQR^{ud}(5.102 aN)
+ 
+
+γ^{Rd}^{G}^{Q}
+
+
+20
+
+===== PDF p25 (printed p21) =====
+EN 1992-2:2005 (E)
+or
+
+
+q
+()
+ 
+
++≤
+EγGγQR^{ud}(5.102 bN)
+ 
+
+⋅_{Rd}_{O}
+γ^{G}^{Q}γ
+
+
+
+
+q
+ 
+
+R^{ud}
+(i.e.)  
+
+γ
+
+
+O'
+or
+
+
+q
+()
+ 
+
++≤_{O}
+γγEγGγQR^{ud}_(5.102 cN)
+ 
+
+γ^{Rd}^{Sd}^{g}^{q}
+
+
+where:
+γ_{Rd}is the partial factor for model uncertainty for resistance, _{Rd}γ = 1,06,
+γ_{Sd}is the partial factor for model uncertainty for action/action effort, _{Sd}γ = 1,15,
+γ_{O}is the overall safety factor, _{O}γ = 1,20.
+Refer to Annex PP for further details.
+When model uncertainties _{Rd}γ and _{Sd}γ are not considered explicitly in the analysis (i.e. _{Rd}γ = _{Sd}γ = 1), _{O}γ_{′} = 1,27 should be
+used.
+NOTE 2If design properties of materials (e.g. as 5.8.6 of EN 1992-1-1) are used for non-linear analysis particular care
+should be exercised to allow for the effects of indirect actions (e.g. imposed deformations).
+5.8Analysis of second order effects with axial load
+5.8.3Simplified criteria for second order effects
+5.8.3.3Global second order effects in buildings
+This clause does not apply
+5.8.4Creep
+(105)A more refined approach to the evaluation of creep may be applied.
+NOTEFurther information may be found in Annex KK
+5.10Prestressed members and structures
+5.10.1General
+(106)Brittle failure should be avoided using the method described in 6.1 (109).
+5.10.8Effects of prestressing at ultimate limit state
+(103)If the stress increase in external tendons is calculated using the deformation state of the overall
+member non-linear analysis should be used. See 5.7.
+21
+
+===== PDF p26 (printed p22) =====
+EN 1992-2:2005 (E)
+SECTION 6 Ultimate Limit States (ULS)
+The following clauses of EN 1992-1-1 apply.
+6.1 (1)P
+6.2.4 (6)
+6.4.3 (1)P
+6.5.4 (9)
+6.1 (2)P
+6.2.4 (7)
+6.4.3 (2)
+6.6 (1)P
+6.1 (3)P
+6.2.5 (1)
+6.4.3 (3)
+6.6 (2)
+6.1 (4)
+6.2.5 (2)
+6.4.3 (4)
+6.6 (3)
+6.1 (5)
+6.2.5 (3)
+6.4.3 (5)
+6.7 (1)P
+6.1 (6)
+6.2.5 (4)
+6.4.3 (6)
+6.7 (2)
+6.1 (7)
+6.3.1 (1)P
+6.4.3 (7)
+6.7 (3)
+6.2.1 (1)P
+6.3.1 (2)
+6.4.3 (8)
+6.7 (4)
+6.2.1 (2)
+6.3.1 (3)
+6.4.3 (9)
+6.8.1 (1)P
+6.2.1 (3)
+6.3.1 (4)
+6.4.4 (1)
+6.8.2 (1)P
+6.2.1 (4)
+6.3.1 (5)
+6.4.4 (2)
+6.8.2 (2)P
+6.2.1 (5)
+6.3.2 (1)
+6.4.5 (1)
+6.8.2 (3)
+6.2.1 (6)
+6.3.2 (5)
+6.4.5 (2)
+6.8.3 (1)P
+6.2.1 (7)
+6.3.3 (1)
+6.4.5 (3)
+6.8.3 (2)P
+6.2.1 (8)
+6.3.3 (2)
+6.4.5 (4)
+6.8.3 (3)P
+6.2.1 (9)
+6.4.1 (1)P
+6.4.5 (5)
+6.8.4 (1)
+6.2.2 (2)
+6.4.1 (2)P
+6.5.1 (1)P
+6.8.4 (2)
+6.2.2 (3)
+6.4.1 (3)
+6.5.2 (1)
+6.8.4 (3)P
+6.2.2 (4)
+6.4.1 (4)
+6.5.2 (2)
+6.8.4 (4)
+6.2.2 (5)
+6.4.1 (5)
+6.5.2 (3)
+6.8.4 (5)
+6.2.2 (6)
+6.4.2 (1)
+6.5.3 (1)
+6.8.4 (6)P
+6.2.2 (7)
+6.4.2 (2)
+6.5.3 (2)
+6.8.5 (1)P
+6.8.5 (2)
+6.2.3 (1)
+6.4.2 (3)
+6.5.3 (3)
+6.8.5 (3)
+6.2.3 (2)
+6.4.2 (4)
+6.5.4 (1)P
+6.8.6 (1)
+6.2.3 (4)
+6.4.2 (5)
+6.5.4 (2)P
+6.8.6 (2)
+6.2.3 (5)
+6.4.2 (6)
+6.5.4 (3)
+6.8.7 (2)
+6.2.3 (6)
+6.4.2 (7)
+6.5.4 (4)
+6.8.7 (3)
+6.2.3 (8)
+6.4.2 (8)
+6.5.4 (5)
+6.8.7 (4)
+6.2.4 (1)
+6.4.2 (9)
+6.5.4 (6)
+6.2.4 (2)
+6.4.2 (10)
+6.5.4 (7)
+6.2.4 (4)
+6.4.2 (11)
+6.5.4 (8)
+6.1 Bending with or without axial force
+(108)For external prestressing tendons the strain in the prestressing steel between two consecutive fixed
+points is assumed to be constant. The strain in the prestressing steel is then equal to the remaining strain,
+after losses, increased by the strain resulting from the structural deformation between the fixed points
+considered.
+(109)For prestressed structures, 5(P) of 5.10.1 may be satisfied by any of the following methods:
+a)Verifying the load capacity using a reduced area of prestress. This verification should be undertaken as
+follows:
+i)Calculate the applied bending moment due to the frequent combination of actions.
+22
+
+===== PDF p27 (printed p23) =====
+EN 1992-2:2005 (E)
+ii)Determine the reduced area of prestress that results in the tensile stress reaching f_{ctm} at the extreme
+tension fibre when the section is subject to the bending moment calculated in i) above.
+iii)Using this reduced area of prestress, calculate the ultimate flexural capacity. It should be ensured
+that this exceeds the bending moment due to the frequent combination. Redistribution of internal
+actions within the structure may be taken into account for this verification and the ultimate bending
+resistance should be calculated using the material partial safety factors for accidental design
+situations given in Table 2.1N of 2.4.2.4.
+b)Providing a minimum reinforcing steel area according to the Expression (6.101a). Reinforcing steel
+provided for other purposes may be included in A_{s,min}.
+M
+rep
+A=(6.101a)
+s,min
+zf
+syk
+where:
+M_{rep}is the cracking bending moment calculated using an appropriate tensile strength, f_{ctx} at the extreme
+tension fibre of the section, ignoring any effect of prestressing. At the joint of segmental precast
+elements M_{rep} should be assumed to be zero.
+z_{s}is the lever arm at the ultimate limit state related to the reinforcing steel.
+NOTEThe value of f_{ctx} for use in a Country may be found in its National Annex. The recommended value for f_{ctx} is
+f_{ctm}.
+c)Agreeing an appropriate inspection regime with the relevant National Authority on the basis of satisfactory
+evidence.
+NOTEThe applicable method or methods (selected from a, b and c) for use in a Country may be given in its National
+Annex.
+(110)In cases where method b) in (109) above is chosen, the following rules apply:
+i)The minimum reinforcement steel area should be provided in regions where tensile stresses occur in the
+concrete under the characteristic combination of actions. In this check the parasitic effects of prestressing
+should be considered and the primary effects should be ignored.
+ii)For pretensioned members Expression (6.101a) should be applied using one of the alternative
+approaches a) or b) described below:
+a)Tendons with concrete cover at least k_{cm} times the minimum specified in 4.4.1.2 are considered as
+effective in A_{s,min}. A value of z_{s} based on the effective strands is used in the expression and f_{yk} is
+replaced with f_{p}_{0,1}_{k}.
+b)Tendons subject to stresses lower than 0,6 f_{pk} after losses under the characteristic combination of
+actions are considered as fully active. In this case Expression (6.101a) is replaced by:
+M
+rep
+Af+A∆σ≥(6.101b)
+s,minykpp
+z
+where _{p}∆σ is the smaller of 0,4f_{ptk} and 500 MPa.
+NOTEThe value of k_{cm} for use in a Country may be found in its National Annex. The recommended value for k_{cm} is
+2,0.
+23
+
+===== PDF p28 (printed p24) =====
+EN 1992-2:2005 (E)
+iii)To ensure adequate ductility the minimum reinforcing steel area A_{s,min}, defined in Expressions (6.101), in
+continuous beams should extend to the intermediate support of the span considered.
+However, this extension is not necessary if, at the ultimate limit state, the resisting tensile capacity
+provided by reinforcing and prestressing steel above the supports, calculated with the characteristic
+strength f_{yk} and f_{p}_{0}_{,}_{1}_{k} respectively, is less than the resisting compressive capacity of the bottom flange,
+which means that the failure of the compressive zone is not likely to occur:
+A_{s}f_{yk} + k_{p}A_{p}f_{p}_{0}_{,}_{1}_{k}<t_{inf}b_{0}_{cc}αf_{ck}(6.102)
+where:
+t_{inf}, b_{0}are, respectively, the thickness and the width of the bottom flange of the section. In case of T
+sections, t_{inf} is taken as equal to b_{0}.
+A_{s}, A_{p}denote respectively the area of reinforced and prestressing steel in the tensile zone at the
+ultimate limit state.
+NOTEThe value of k_{p} for use in a Country may be found in it's National Annex. The recommended value for k_{p} is 1,0.
+6.2 Shear
+6.2.2Members not requiring design shear reinforcement
+(101)The design value for the shear resistance V_{Rd,c} is given by:
+V_{Rd,c} = [C_{Rd,c}k(100 ρ_{l}f_{ck})^{1/3} + k_{1}_{cp}σ] b_{w}d(6.2.a)
+with a minimum of
+V_{Rd,c} = (v_{min} + k_{1}_{cp}σ) b_{w}d(6.2.b)
+where:
+f_{ck}is in MPa
+200
+k= 1+≤2,0 with d in mm
+d
+A
+sl
+ρ= ≤0,02
+b^{l}_{w}d
+A_{sl}is the area of the tensile reinforcement, which extends ≥ (l_{bd} + d) beyond the section considered (see
+Figure 6.3); the area of bonded prestressing steel may be included in the calculation of A_{sl}. In this
+case a weighted mean value of d may be used.
+b_{w}is the smallest width of the cross-section in the tensile area [mm]
+σ_{cp}= N_{Ed}/A_{c} < 0,2 f_{cd} [MPa]
+N_{Ed}is the axial force in the cross-section due to loading or to the acting effect of prestressing in Newtons
+(N_{Ed} > 0 for compression). The influence of imposed deformations on N_{Ed} may be ignored.
+24
+
+===== PDF p29 (printed p25) =====
+EN 1992-2:2005 (E)
+A_{C}is the area of concrete cross section [mm^{2}]
+V_{Rd,c}is Newtons.
+NOTEThe values of C_{Rd,c}, v_{min} and k_{1} for use in a Country may be found in its National Annex. The recommended
+value for C_{Rd,c} is 0,18/_{c}γ, that for v_{min} is given by Expression (6.3N) and that for k_{1} is 0,15.
+v_{min} = 0,035 k^{3/2 }^{⋅}f_{ck}^{1/2}(6.3N)
+ll
+ A 
+A
+bdbd
+V
+V
+sl
+Ed
+Ed
+45^{o}45^{o}
+d
+d
+45^{o}
+V
+AA
+l
+ A  A 
+slslEd
+bd
+A  – section considered
+Figure 6.3 — Definition of A_sl in Expression (6.2)
+6.2.3Members requiring design shear reinforcement
+(103)For members with vertical shear reinforcement, the shear resistance, V_{Rd} is the smaller value of:
+A
+V=^{sw}zfcotθ(6.8)
+s^{Rd,}^{s}^{ywd}
+NOTE 1If Expression (6.10) is used the value of f_{ywd} should be reduced to 0,8 f_{ywk} in Expression (6.8)
+and
+V_{Rd,max} = _{cw}αb_{w}z _{1}ν f_{cd}/(cotθ + tanθ )(6.9)
+where:
+A_{sw}is the cross-sectional area of the shear reinforcement
+sis the spacing of the stirrups
+f_{ywd}is the design yield strength of the shear reinforcement
+ν_{1}is a strength reduction factor for concrete cracked in shear
+α_{cw}is a coefficient taking account of the state of the stress in the compression chord
+25
+
+===== PDF p30 (printed p26) =====
+EN 1992-2:2005 (E)
+NOTE 2The value of _{1}νand_{cw}αfor use in a Country may be found in its National Annex. The recommended value of
+ν_{1}is ν. (See Expression (6.6N)).
+NOTE 3If the design stress of the shear reinforcement is below 80% of the characteristic yield stress f_{yk}, _{1}ν may be
+taken as:
+≤
+ν_{1}= 0,6for f_{ck} 60 MPa(6.10.aN)
+≥
+ν_{1}= 0,9 – f_{ck} /200 > 0,5for f_{ck} 60 MPa(6.10.bN)
+NOTE 4The recommended value of _{cw}αis as follows:
+1 for non-prestressed structures
+(1 + _{cp}σ/f_{cd})for 0 < _{cp}σ≤ 0,25 f_{cd}(6.11.aN)
+1,25for 0,25 f_{cd} < _{cp}σ≤ 0,5 f_{cd}(6.11.bN)
+2,5 (1 – _{cp}σ/f_{cd})for 0,5 f_{cd} < _{cp}σ < 1,0 f_{cd}(6.11.cN)
+where:
+σ_{cp}is the mean compressive stress, measured positive, in the concrete due to the design axial force. This should be
+obtained by averaging it over the concrete section taking account of the reinforcement. The value of _{cp}σ need
+not be calculated at a distance less than 0,5d cot θ  from the edge of the support.
+In the case of straight tendons, a high level of prestress (_{cp}σ/f_{cd} > 0,5) and thin webs, if the tension and the
+compression chords are able to carry the whole prestressing force and blocks are provided at the extremity of
+beams to disperse the prestressing force (see fig. 6.101), it may be assumed that the prestressing force is
+distributed between the chords. In these circumstances, the compression field due to shear only should be
+considered in the web (_{cw}α = 1).
+P
+d,c
+P =  P + P
+P_d
+dd,cd,t
+P
+d,t
+Figure 6.101 — Dispersion of prestressing by end blocks within the chords
+NOTE 5The maximum effective cross-sectional area of the shear reinforcement A_{sw,max} for cot θ = 1 is given by:
+Af
+sw,maxywd
+≤_{2}^{1}α_{1}ν(6.12)
+f
+cwcd
+bs
+w
+(107)The additional tensile force, ∆F_{td}, in the longitudinal reinforcement due to shear V_{Ed} may be
+calculated from:
+∆F_{td} = 0,5 V_{Ed} (cot θ – cot α )(6.18)
+(M_{Ed}/z) + ∆F_{td} should be taken not greater than M_{Ed,max}/z.
+NOTEGuidance on the superposition of different truss models for use in a Country may be found in its National
+Annex. The recommended guidance is as follows:
+26
+
+===== PDF p31 (printed p27) =====
+EN 1992-2:2005 (E)
+In the case of bonded prestressing, located within the tensile chord, the resisting effect of prestressing may be taken into
+account for carrying the total longitudinal tensile force. In the case of inclined bonded prestressing tendons in combination
+with other longitudinal reinforcement/tendons the shear strength may be evaluated, by a simplification, superimposing two
+different truss models with different geometry (Figure. 6.102N); a weighted mean value between _{1}θ and _{2}θ may be used
+for concrete stress field verification with Expression (6.9).
+θ_{2}
+θ_{1}
+Figure 6.102N: Superimposed resisting model for shear
+(109)In the case of segmental construction with precast elements and no bonded prestressing in the
+tension chord, the effect of opening of the joint should be considered. In these conditions, in the absence of a
+detailed analysis, the force in the tension chord should be assumed to remain unchanged after the joints have
+opened. In consequence, as the applied load increases and the joints open (Figure 6.103), the concrete stress
+field inclination within the web increases. The depth of concrete section available for the flow of the web
+compression field decreases to a value of h_{red}. The shear capacity can be evaluated in accordance with
+Expression 6.8 by assuming a value of θ derived from the minimum value of residual depth h_{red}.
+C
+A
+B 
+h
+red
+θθ
+minmax
+D
+E 
+ A   Axes of theoretical tension tie
+ B   Axes of theoretical compression struts
+ C   Tension chord of truss (external tendon)
+ D   Field A : arrangement of  stirrups with _{max}θ (cot θ = 1,0)
+ E   Field B : arrangement of stirrups with _{min}θ (cot θ = 2,5)
+Figure 6.103 — Diagonal stress fields across the joint in the web
+27
+
+===== PDF p32 (printed p28) =====
+EN 1992-2:2005 (E)
+V
+()
+h=^{Ed}+(6.103)
+cotθtanθ
+ν_{w}_{cd}
+b^{red}f
+Shear reinforcement stirrups, having the following area per unit length:
+AV
+=^{sw}^{Ed}(6.104)
+cotθ
+shf
+redywd
+should be provided within a distance h_{red} cotθ, but not greater than the segment length, from both edges of the
+joint.
+The prestressing force should be increased if necessary such that, at the ultimate limit state, under the
+combination of bending moment and shear, the joint opening is limited to the value h – h_{red} as calculated
+above.
+NOTEThe absolute minimum value of h_{red} to be used in a Country may be found in its National Annex. The
+recommended absolute minimum value for h_{red} is 0,5 h.
+6.2.4Shear between web and flanges of T-sections
+(103)The longitudinal shear stress, v_{Ed,} at the junction between one side of a flange and the web is
+determined by the change of the normal (longitudinal) force in the part of the flange considered, according to:
+v_{Ed} = ∆F_{d}/(h_{f}⋅∆x)(6.20)
+where:
+h_{f}is the thickness of flange at the junctions
+∆xis the length under consideration, see Figure 6.7
+∆F_{d}is the change of the normal force in the flange over the length ∆x.
+A
+F_{d}
+b
+F_{d}
+eff
+∆x
+s f
+θ^{f}
+ A ^{A}
+h_{f}
+ B 
+F   _{d}+ ∆_{d}F
+A
+sf
+F   _{d}+ ∆_{d}F
+b_{w}
+ A  – compressive struts  B  – longitudinal bar anchored beyond this projected point (see 6.2.4 (7))
+Figure 6.7 — Notations for the connection between flange and web
+28
+
+===== PDF p33 (printed p29) =====
+EN 1992-2:2005 (E)
+The maximum value that may be assumed for ∆x is half the distance between the section where the moment
+is 0 and the section where the moment is maximum. Where point loads are applied the length ∆x should not
+exceed the distance between point loads.
+Alternatively, considering a length ∆x of the beam, the shear transmitted from the web to the flange is V_{Ed}∆x/z
+and is divided into three parts: one remaining within the web breadth and the other two going out to the flange
+outstands. It should be generally assumed that the proportion of the force remaining within the web is the
+fraction b_{w}/b_{eff} of the total force. A greater proportion may be assumed if the full effective flange breadth is not
+required to resist the bending moment. In this case a check for cracks opening at SLS may be necessary.
+(105)In the case of combined shear between the flange and the web, and transverse bending, the area of
+steel should be the greater of that given by Expression (6.21) or half that given by Expression (6.21) plus that
+required for transverse bending.
+For the verification of concrete compression crushing according to Expression (6.22) of EN 1992-1-1 h_{f} should
+be reduced by the depth of compression considered in the bending assessment.
+NOTEIf this verification is not satisfied the refined method given in Annex MM may be used.
+6.2.5Shear at the interface between concrete cast at different times
+(105)For fatigue or dynamic verifications, the values for c in 6.2.5 (1) in EN 1992-1-1 should be taken as
+zero.
+6.2.106Shear and transverse bending
+(101)Due to the presence of compressive stress fields arising from shear and bending, the interaction
+between longitudinal shear and transverse bending in the webs of box girder sections should be considered in
+the design.
+When V_{Ed}/V_{Rd,max} < 0,2 or M_{Ed}/M_{Rd,max} < 0,1 this interaction can be disregarded; where V_{Rd,max} and M_{Rd,max}
+represent respectively the maximum web capacity for longitudinal shear and transverse bending.
+NOTEFurther information on the interaction between shear and transverse bending may be found in Annex MM.
+6.3 Torsion
+6.3.2Design procedure
+(102)The effects of torsion and shear for both hollow and solid members may be superimposed, assuming
+the same value for the strut inclination θ. The limits for θ given in 6.2.3 (2) are also fully applicable for the case
+of combined shear and torsion.
+The maximum bearing capacity of a member loaded in shear and torsion follows from 6.3.2 (4).
+For box sections, each wall should be verified separately, for the combination of shear forces derived from
+shear and torsion (Figure 6.104).
+29
+
+===== PDF p34 (printed p30) =====
+EN 1992-2:2005 (E)
+A  BC
+ A Torsion
+ B Shear
+ C Combination
+Figure 6.104 — Internal actions combination within the different walls of a box section
+(103)The required area of the longitudinal reinforcement for torsion ΣA_{sl} may be calculated from
+Expression (6.28):
+ 
+Af
+slydT
+Ed
+=(6.28)
+cot_{k}θ
+2
+uA
+k
+where
+u_{k}is the perimeter of the area A_{k}
+f_{yd}is the design yield stress of the longitudinal reinforcement A_{sl}
+θis the angle of compression struts (see Figure 6.5).
+In compressive chords, the longitudinal reinforcement may be reduced in proportion to the available
+compressive force. In tensile chords the longitudinal reinforcement for torsion should be added to the other
+reinforcement. The longitudinal reinforcement should generally be distributed over the length of side, z_{i}, but for
+smaller sections it may be concentrated at the ends of this length.
+Bonded prestressing tendons can be taken into account limiting their stress increase to _{p}∆σ≤ 500 MPa. In that
+case, ΣA_{sl}f_{yd} in Expression (6.28) is replaced by ΣA_{sl}f_{yd} + A_{p}_{p}∆σ.
+(104)The maximum resistance of a member subjected to torsion and shear is limited by the capacity of the
+concrete struts. In order not to exceed this resistance the following condition should be satisfied:
+⎯ for solid cross-sections:
+T_{Ed}/T_{Rd,max} + V_{Ed}/V_{Rd,max}≤ 1,0(6.29)
+where:
+T_{Ed}is the design torsional moment
+V_{Ed}is the design transverse force
+30
+
+===== PDF p35 (printed p31) =====
+EN 1992-2:2005 (E)
+T_{Rd,max}is the design torsional resistance moment according to
+T_{Rd,max} = 2_{cw}ναf_{cd}A_{k}t_{ef,i} sinθ cosθ(6.30)
+whereν follows from 6.2.2 (6.6) of EN 1992-1-1 and _{cw}α from Expression (6.9)
+V_{Rd,max}is the maximum design shear resistance according to Expressions (6.9) or (6.14). In solid cross-
+sections the full width of the web may be used to determine V_{Rd,max}
+⎯ for box sections:
+Each wall should be designed separately for combined effects of shear and torsion. The ultimate limit
+state for concrete should be checked with reference to the design shear resistance V_{Rd,max}.
+(106)In the case of segmental construction with precast box elements and no internal bonded prestressing
+in the tension region, the opening of a joint to an extension greater than the thickness of the corresponding
+flange entails a substantial modification of the torsional resisting mechanism if the relevant shear keys are not
+able to transfer the local shear due to torsion. It changes from Bredt circulatory torsion to a combination of
+warping torsion and De Saint Venant torsion, with the first mechanism prevailing over the second
+(Figure 6.105). As a consequence, the web shear due to torsion is practically doubled and significant
+distortion of the section takes place. In these circumstances, the capacity at the ultimate limit state should be
+verified in the most heavily stressed web according to the procedure in Annex MM taking into account the
+combination of bending, shear and torsion.
+31
+
+===== PDF p36 (printed p32) =====
+EN 1992-2:2005 (E)
+A B
+Qb_0Qb_0
+2h_{0}2h_{0}
+Qb_{0}
+Qb_0
+QQ
+Q
+Q
+2h_{0}
+2h_{0}
+2
+2
+22
+b   ^{0}
+Q  Q  
+Q
+Qb_{0}
+D =^{2}^{2}
+D
+2
+2h_{0}
+D
+h  _{0}
+C D
+a_{0}Qb(1-α)Qb_{0}
+(1-α)_{0}Qb(1-α)Qb
+0
+b_{0}
+b
+0
+≅
+QQ
+α ≅ 0
+A   Bredt
+B   Self balanced
+C   De Saint Venant
+D   Warping
+Figure 6.105 — Variation in torsional behaviour from closed to opened joint
+6.7Partially loaded areas
+(105)The design of bearing zones for bridges should be carried out using recognised methods.
+NOTEFurther information may be found in Annex J
+6.8Fatigue
+6.8.1Verification conditions
+(102)A fatigue verification should be carried out for structures and structural components which are
+subjected to regular load cycles.
+NOTEA fatigue verification is generally not necessary for the following structures and structural elements:
+a)footbridges, with the exception of structural components very sensitive to wind action;
+b)buried arch and frame structures with a minimum earth cover of 1.00 m and 1.50 m respectively for road and railway
+bridges;
+c)foundations;
+d)piers and columns which are not rigidly connected to superstructures;
+32
+
+===== PDF p37 (printed p33) =====
+EN 1992-2:2005 (E)
+e)retaining walls of embankments for roads and railways;
+f)abutments of road and railway bridges which are not rigidly connected to superstructures, except the slabs of hollow
+abutments;
+g)prestressing and reinforcing steel, in regions where, under the frequent combination of actions and P, only
+,^{k}
+compressive stresses occur at the extreme concrete fibres.
+The National Annex may define additional rules.
+6.8.4Verification procedure for reinforcing and prestressing steel
+(107) Fatigue verification for external and unbonded tendons, lying within the depth of the concrete section, is
+not necessary.
+6.8.7Verification of concrete under compression or shear
+(101)The verification should be carried out using traffic data, S-N curves and load models specified by the
+National Authorities. A simplified approach based on λ values may be used for the verification for railway
+bridges; see Annex NN.
+m
+n
+ 
+≤
+ where:^{i}
+Miner’s rule should be applied for the verification of concrete; accordingly 1
+N
+i
+=1
+i
+m =number of intervals with constant amplitude
+n_{i} =actual number of constant amplitude cycles in interval “i”
+N_{i} = ultimate number of constant amplitude cycles in interval “i” that can be carried before failure. N_{i} may
+be given by National Authorities (S-N curves) or calculated on a simplified basis using Expression
+6.72 of EN 1992-1-1 substituting the coefficient 0,43 with (logN_{i})/14 and transforming the inequality in
+the expression.
+Then a satisfactory fatigue resistance may be assumed for concrete under compression, if the following
+condition is fulfilled:
+m
+n
+ 
+≤
+(6.105)^{i}
+1
+N
+ii
+=1
+where:
+
+
+
+
+E
+ 
+
+,i
+ 
+
+=−
+N10exp141^{cd,}^{max}(6.106)
+ 
+
+i
+ 
+
+−_{i}
+1
+R
+
+
+
+
+E
+i
+cd,min,
+=(6.107)
+R
+i
+E
+i
+cd,max,
+σ
+cd,min,i
+E=(6.108)
+cd,min,i
+f
+cd,fat
+σ
+cd,max,i
+E=(6.109)
+cd,max,i
+f
+cd,fat
+where:
+33
+
+===== PDF p38 (printed p34) =====
+EN 1992-2:2005 (E)
+R_{i}is the stress ratio
+E_{cd,min,}_{i}is the minimum compressive stress level
+E_{cd,max,}_{i}is the maximum compressive stress level
+f_{cd,fat}is the design fatigue strength of concrete according to (6.76)
+σ_{cd,max,}_{i}is the upper stress in a cycle
+σ_{cd,min,}_{i}is the lower stress in a cycle
+f
+f = kβ(t) f1−^{ck} (6.76)
+250^{cd,fat}^{1}^{cc}^{0}^{cd}
+where:
+β_{cc}(t_{0})is a coefficient for concrete strength at first load application (see 3.1.2 (6) of EN 1992-1-1)
+t_{0}is the time of the start of the cyclic loading on concrete in days
+NOTE 1The value of k_{1} for use in a Country may be found in its National Annex. The recommended value is 0,85.
+NOTE 2See also Annex NN for further information.
+6.109Membrane elements
+(101) Membrane elements may be used for the design of two-dimensional concrete elements subject to a
+combination of internal forces evaluated by means of a linear finite element analysis. Membrane elements are
+subjected only to in plane forces, namely _{Edx}σ, _{Edy}σ, τ_{Edxy} as shown in Figure 6.106.
+σ
+Edy
+τ
+Edxy
+τ
+σ
+Edxy 
+Edx
+σ
+Edx
+ τ
+Edxy 
+τ
+Edxy 
+σ
+Edy
+Figure 6.106 — Membrane element
+(102)Membrane elements may be designed by application of the theory of plasticity using a lower bound
+solution.
+(103)The maximum value for compressive stress field strength should be defined as a function of the
+principal stress values:
+i)If the principal stresses are both compressive, the maximum compression in the concrete stress field is:
+α
++,
+1380
+σ
+=,f(6.110)
+085
+cdmaxcd
+(_1)^{2}
+α
++
+34
+
+===== PDF p39 (printed p35) =====
+EN 1992-2:2005 (E)
+where α≤ 1 is the ratio between the two principal stresses.
+ii)Where a plastic analysis has been carried out with θ = _{el}θ and at least one principal stress is in tension
+and no reinforcement yields, the maximum compression in the concrete stress field is given by:
+
+
+σ
+() 
+fs(6.111)
+
+σ=0,85−_{yd}0,85−ν
+cdmaxcd
+f
+ 
+
+where σ_{s} is the maximum tensile stress in the reinforcement, and ν is defined in 6.2.2 (6) of EN 1992-1-1.
+iii)Where a plastic analysis has been carried out and there is yielding of any reinforcement, the maximum
+compression in the concrete stress field is:
+σ_{cd max} = νf_{cd} (1 – 0,032 |θ – _{el}θ|)(6.112)
+where:
+θ_{el}(in degrees) is the inclination to the x axis of the principal compression stress in the elastic
+analysis.
+θ(in degrees) is the angle of the plastic compression field (principal compressive stress) at ULS,
+to the x axis.
+In Expression (6.112) |θ – _{el}θ| should be limited to 15 degrees.
+35
+
+===== PDF p40 (printed p36) =====
+EN 1992-2:2005 (E)
+SECTION 7 Serviceability Limit States (SLS)
+The following clauses of EN 1992-1-1 apply.
+7.1 (1)P
+7.3.1 (4)
+7.3.3 (3)
+7.4.3 (1)P
+7.1 (2)
+7.3.1 (6)
+7.3.3 (4)
+7.4.3 (2)P
+7.2 (1)P
+7.3.1 (7)
+7.3.4 (2)
+7.4.3 (3)
+7.2 (3)
+7.3.1 (8)
+7.3.4 (3)
+7.4.3 (4)
+7.2 (4)P
+7.3.1 (9)
+7.3.4 (4)
+7.4.3 (5)
+7.2 (5)
+7.3.2 (1)P
+7.3.4 (5)
+7.4.3 (6)
+7.4.3 (7)
+7.3.1 (1)P
+7.3.2 (3)
+7.4.1 (1)P
+7.3.1 (2)P
+7.3.2 (4)
+7.4.1 (2)
+7.3.1 (3)
+7.3.3 (2)
+7.2Stresses
+(102)Longitudinal cracks may occur if the stress level under the characteristic combination of loads
+exceeds a critical value. Such cracking may lead to a reduction of durability. In the absence of other
+measures, such as an increase in the cover to reinforcement in the compressive zone or confinement by
+transverse reinforcement, it may be appropriate to limit the compressive stress to a value k_{1}f_{ck} in areas
+exposed to environments of exposure classes XD, XF and XS (see Table 4.1 of EN1992-1-1).
+NOTEThe value of k_{1} for use in a Country may be found in its National Annex. The recommended value is 0,6. The
+maximum increase in the stress limit above k_{1}f_{ck} in the presence of confinement may also be found in a country's National
+Annex. The recommended maximum increase is 10 %.
+7.3Crack control
+7.3.1General considerations
+(105)A limiting calculated crack width w_{max}, taking account of the proposed function and nature of the
+structure and the costs of limiting cracking, should be established. Due to the random nature of the cracking
+phenomenon, actual crack widths cannot be predicted. However, if the crack widths calculated in accordance
+with the models given in this Standard are limited to the values given in Table 7.101N, the performance of the
+structure is unlikely to be impaired.
+NOTEThe value of w_{max} and the definition of decompression and its application for use in a country may be found in
+its National Annex. The recommended value for w_{max} and the application of the decompression limit are given in
+Table 7.101N. The recommended definition of decompression is noted in the text under the Table.
+36
+
+===== PDF p41 (printed p37) =====
+EN 1992-2:2005 (E)
+Table 7.101N — Recommended values of w_{max} and relevant combination rules
+Reinforced members and prestressedPrestressed members with
+Exposure Class
+members without bonded tendonsbonded tendons
+Quasi-permanent load combinationFrequent load combination
+X0, XC10,3^{a}0,2
+XC2, XC3, XC40,2^{b}
+0,3
+XD1, XD2, XD3 XS1, XS2,
+Decompression
+XS3
+For X0, XC1 exposure classes, crack width has no influence on durability and this limit is set to guarantee acceptable appearance.^{a}
+In the absence of appearance conditions this limit may be relaxed.
+For these exposure classes, in addition, decompression should be checked under the quasi-permanent combination of loads.^{b}
+The decompression limit requires that all concrete within a certain distance of bonded tendons or their ducts
+should remain in compression under the specified loading.
+NOTEThe value of the distance considered to be used in a Country may be found in its National Annex. The
+recommended value is 100 mm.
+(110)In some cases it may be necessary to check and control shear cracking in webs.
+NOTEFurther information may be found in Annex QQ.
+7.3.2Minimum reinforcement areas
+(102)Unless a more rigorous calculation shows lesser areas to be adequate, the required minimum areas
+of reinforcement may be calculated as follows. In profiled cross sections like T-beams and box girders,
+minimum reinforcement should be determined for the individual parts of the section (webs, flanges).
+Aσ = kkfA(7.1)
+s,minscct,effct
+where:
+A_{s,min}is the minimum area of reinforcing steel within the tensile zone
+A_{ct}is the area of concrete within tensile zone. The tensile zone is that part of the section which is
+calculated to be in tension just before formation of the first crack
+In flanged cross sections such as T-beams and box girders the division into parts should be as indicated in
+Figure 7.101.
+37
+
+===== PDF p42 (printed p38) =====
+EN 1992-2:2005 (E)
+Stress distribution for plain bending: Cross sectional stresses
+A
+AA
+CD
+ff
+ct,effct,eff
+σ
+c,flange
+SS
+S^{flange}
+flangeflange
+S^{m}
+S^{m}
+σ
+c,web
+S
+web
+B
+S
+web
+B
++
+ A Component section “Flange”
+ B Component section “Web”
+ C “Web”
+ D “Flange”
+Figure 7.101 — Example for a division of a flanged cross-section for analysis of cracking
+σ_{s}is the absolute value of the maximum stress permitted in the reinforcement immediately after
+formation of the crack. This may be taken as the yield strength of the reinforcement, f_{yk}. A lower
+value may, however, be needed to satisfy the crack width limits according to the maximum bar size
+or the maximum bar spacing (see 7.3.3 (2) of EN 1992-1-1)
+f_{ct,eff}is the mean value of the tensile strength of the concrete effective at the time when the cracks may
+first be expected to occur:
+f_{ct,eff} = f_{ctm} or lower, (f_{ctm}(t)), if cracking is expected earlier than 28 days
+kis the coefficient which allows for the effect of non-uniform self-equilibrating stresses, which lead to
+a reduction of restraint forces
+= 1,0for webs with h ≤ 300 mm or flanges with widths less than 300 mm
+= 0,65 for webs with h≥ 800 mm or flanges with widths greater than 800 mm
+intermediate values may be interpolated
+k_{c}is a coefficient which takes account of the stress distribution within the section immediately prior to
+cracking and of the change of the lever arm:
+For pure tension k_{c} = 1,0
+For bending or bending combined with axial forces:
+—For rectangular sections and webs of box sections and T-sections:
+
+
+σ
+
+=⋅−
+041 ≤1
+k,^{c}(7.2)
+∗
+k^{c}(h/h)f
+ _{1}
+
+ct,eff
+38
+
+===== PDF p43 (printed p39) =====
+EN 1992-2:2005 (E)
+—For flanges of box sections and T-sections:
+F
+k=^{cr}≥(7.3)
+0,90,5
+A^{c}f
+ctct,eff
+where
+σ_{c}is the mean stress of the concrete acting on the part of the section under consideration:
+N
+σ=^{Ed}(7.4)
+bh^{c}
+N_{Ed}is the axial force at the serviceability limit state acting on the part of the cross-section
+under consideration (compressive force positive). N_{Ed} should be determined considering
+the characteristic values of prestress and axial forces under the relevant combination of
+actions
+h*h* = hfor h < 1,0 m
+h* = 1,0 mfor h≥ 1,0 m
+k_{1}is a coefficient considering the effects of axial forces on the stress distribution:
+k_{1} = 1,5if N_{Ed} is a compressive force
+2h^{∗}
+k=if N is a tensile force
+3^{1}h^{Ed}
+F_{cr}is the absolute value of the tensile force within the flange immediately prior to cracking
+due to the cracking moment calculated with f_{ct,eff}
+(105)For bridges, in calculating the minimum reinforcement to cater for shrinkage, f_{ct,eff} in Expression (7.1)
+of EN 1992-1-1 should be taken as the greater of 2,9 MPa or f_{ctm}(t).
+7.3.3Control of cracking without direct calculation
+(101)The control of cracking without direct calculation may be performed by means of simplified methods.
+NOTEDetails of a simplified method for control of cracking without calculation may be found in a Country’s National
+Annex. The recommended method is given in EN 1992-1-1 7.3.3 (2) to (4).
+7.3.4Calculation of crack widths
+(101)The evaluation of crack width may be performed using recognised methods.
+NOTEDetails of recognisedmethods for crack width control may be found in a Country’s National Annex. The
+recommended method is that in EN 1992-1-1, 7.3.4.
+7.4Deflection control
+7.4.1General considerations
+(3), (4), (5) and (6) of EN 1992-1-1 do not apply.
+7.4.2Cases where calculations may be omitted
+This clause does not apply.
+39
+
+===== PDF p44 (printed p40) =====
+EN 1992-2:2005 (E)
+SECTION 8 Detailing of reinforcement and prestressing tendons — General
+The following clauses of EN 1992-1-1 apply.
+8.1 (1)P
+8.7.5.1 (2)
+8.10.3 (3)
+8.1 (2)P
+8.7.5.1 (3)
+8.10.3 (5)
+8.1 (3)
+8.7.5.1 (4)
+8.10.4 (1)P
+8.1 (4)
+8.7.5.1 (5)
+8.10.4 (2)P
+8.2 (1)P
+8.7.5.1 (6)
+8.10.4 (3)
+8.2 (2)
+8.7.5.1 (7)
+8.10.4 (4)
+8.2 (3)
+8.7.5.2 (1)
+8.10.5 (1)P
+8.2 (4)
+8.8 (1)
+8.10.5 (2)P
+8.3 (1)P
+8.8 (2)
+8.10.5 (3)P
+8.10.5 (4)
+8.3 (2)
+8.8 (3)
+8.3 (3)
+8.8 (4)
+8.4.1 (1)P
+8.8 (5)
+8.4.1 (2)
+8.8 (6)
+8.4.1 (3)
+8.8 (7)
+8.4.1 (4)
+8.8 (8)
+8.4.1 (5)
+8.9.1 (2)
+8.4.1 (6)
+8.9.1 (3)
+8.4.2 (1)P
+8.9.1 (4)
+8.4.2 (2)
+8.9.2 (1)
+8.4.3 (1)P
+8.9.2 (2)
+8.4.3 (2)
+8.9.2 (3)
+8.4.3 (3)
+8.9.3 (1)
+8.4.3 (4)
+8.9.3 (2)
+8.4.4 (1)
+8.9.3 (3)
+8.4.4 (2)
+8.10.1.1 (1)P
+8.5 (1)
+8.10.1.2 (1)
+8.5 (2)
+8.10.1.2 (2)
+8.6 (1)
+8.10.1.3 (1)P
+8.6 (2)
+8.10.1.3 (2)
+8.6 (3)
+8.10.1.3 (3)
+8.6 (4)
+8.10.2.1 (1)
+8.6 (5)
+8.10.2.2 (1)
+8.7.1 (1)P
+8.10.2.2 (2)
+8.7.2 (1)P
+8.10.2.2 (3)
+8.7.2 (2)
+8.10.2.2 (4)
+8.7.2 (3)
+8.10.2.2 (5)
+8.7.2 (4)
+8.10.2.3 (1)
+8.7.3 (1)
+8.10.2.3 (2)
+8.7.4.1 (1)
+8.10.2.3 (3)
+8.7.4.1 (2)
+8.10.2.3 (4)
+8.7.4.1 (3)
+8.10.2.3 (5)
+8.7.4.1 (4)
+8.10.2.3 (6)
+8.7.4.2 (1)
+8.10.3 (1)
+8.7.5.1 (1)
+8.10.3 (2)
+40
+
+===== PDF p45 (printed p41) =====
+EN 1992-2:2005 (E)
+8.9Bundled bars
+8.9.1General
+(101)Unless otherwise stated, the rules for individual bars also apply for bundles of bars. In a bundle, all
+the bars should be of the same characteristics (type and grade). Bars of different sizes may be bundled
+provided that the ratio of diameters does not exceed 1,7.
+NOTEDetails of restrictions on the use of bundled bars for use in a Country may be found in its National Annex. No
+additional restrictions are recommended in this standard.
+8.10Prestressing tendons
+8.10.3Anchorage zones of post-tensioned members
+(104)Tensile forces due to concentrated forces should be assessed by a strut and tie model, or other
+appropriate representation (see 6.5). Reinforcement should be detailed assuming that it acts at its design
+strength. If the stress in this reinforcement is limited to 250 MPa no check of crackwidths is necessary.
+(106)Particular consideration should be given to the design of anchorage zones where two or more
+tendons are anchored.
+NOTEFurther information may be found in Annex J.
+8.10.4Anchorages and couplers for prestressing tendons
+(105)The placing of couplers on more than X % of the tendons at one cross-section should be avoided
+unless:
+⎯ continuous minimum reinforcement according to Expression 7.1 of EN 1992-1-1 (Section 7.3.2) is
+provided, or
+⎯ there is a minimum residual compressive stress of 3 MPa at the cross-section under the characteristic
+combination of actions.
+NOTEThe value of X and the maximum percentage of tendons to be coupled at a section in a Country may be found
+in its National Annex. The recommended values are 50 % and 67 % respectively.
+Where a proportion of tendons are joined with couplers at a particular cross section, remaining tendons may
+not be joined with couplers within distance ‘a’ of the that cross section.
+NOTEThe distance “a” to be used in a Country may be found in its National Annex. The recommended value of a is
+given in Table 8.101N.
+Table 8.101N — Minimum distance between sections at which tendons are joined with couplers
+Construction depth hDistance a
+≤ 1,5 m1,5 m
+1,5 m < h < 3,0 ma = h
+≥ 3,0 m3,0 m
+41
+
+===== PDF p46 (printed p42) =====
+EN 1992-2:2005 (E)
+(106)lf slabs are transversely prestressed, special consideration should be given to the arrangement of
+prestressing, to achieve a reasonably uniform distribution of prestress.
+(107)In an aggressive environment openings and pockets which are necessary to apply the prestress to
+the tendons should be avoided on the upper side of carriageway slabs. Where, in exceptional circumstances,
+openings and pockets are provided on the upper side of carriageway slabs appropriate precautions should be
+taken to ensure durability.
+NOTEAdditional rules relating to the provision of openings and pockets on the upper side of carriageway slabs for
+use in a Country may be found in its National Annex. No additional rules are recommended in this standard.
+(108)If tendons are anchored at a construction joint or within a concrete member (whether on an external
+rib, within a pocket or entirely inside the member), it should be checked that a minimum residual compressive
+stress of at least 3 MPa is present in the direction of the anchored prestressing force, under the frequent load
+combination. If the minimum residual stress is not present, reinforcement should be provided to cater for the
+local tension behind the anchor. The check for residual stress is not required if the tendon is coupled at the
+anchorage considered.
+42
+
+===== PDF p47 (printed p43) =====
+EN 1992-2:2005 (E)
+SECTION 9 Detailing of members and particular rules
+The following clauses of EN 1992-1-1 apply.
+9.1 (1)P
+9.2.3 (1)
+9.4.2 (1)
+9.8.1 (1)
+9.1 (2)
+9.2.3 (2)
+9.4.3 (1)
+9.8.1 (2)
+9.2.1.1 (1)
+9.2.3 (3)
+9.4.3 (2)
+9.8.1 (4)
+9.2.1.1 (2)
+9.2.3 (4)
+9.4.3 (3)
+9.8.1 (5)
+9.2.1.1 (3)
+9.2.4 (1)
+9.4.3 (4)
+9.8.2.1 (1)
+9.2.1.1 (4)
+9.2.5 (1)
+9.5.1 (1)
+9.8.2.1 (2)
+9.2.1.2 (1)
+9.2.5 (2)
+9.5.2 (1)
+9.8.2.1 (3)
+9.2.1.2 (2)
+9.3 (1)
+9.5.2 (2)
+9.8.2.2 (1)
+9.2.1.2 (3)
+9.3.1.1 (1)
+9.5.2 (3)
+9.8.2.2 (2)
+9.2.1.3 (1)
+9.3.1.1 (2)
+9.5.2 (4)
+9.8.2.2 (3)
+9.2.1.3 (2)
+9.3.1.1 (3)
+9.5.3 (2)
+9.8.2.2 (4)
+9.2.1.3 (3)
+9.3.1.1 (4)
+9.5.3 (3)
+9.8.2.2 (5)
+9.2.1.3 (4)
+9.3.1.2 (1)
+9.5.3 (4)
+9.8.3 (1)
+9.2.1.4 (1)
+9.3.1.2 (2)
+9.5.3 (5)
+9.8.3 (2)
+9.2.1.4 (2)
+9.3.1.3 (1)
+9.5.3 (6)
+9.8.4 (1)
+9.2.1.4 (3)
+9.3.1.4 (1)
+9.6.1 (1)
+9.8.4 (2)
+9.2.1.5 (1)
+9.3.1.4 (2)
+9.6.2 (1)
+9.8.5 (1)
+9.2.1.5 (2)
+9.3.2 (1)
+9.6.2 (2)
+9.8.5 (2)
+9.2.1.5 (3)
+9.3.2 (2)
+9.6.2 (3)
+9.8.5 (3)
+9.2.2 (3)
+9.3.2 (3)
+9.6.3 (1)
+9.8.5 (4)
+9.2.2 (4)
+9.3.2 (4)
+9.6.3 (2)
+9.9 (1)
+9.9 (2)P
+9.2.2 (5)
+9.3.2 (5)
+9.6.4 (1)
+9.2.2 (6)
+9.4.1 (1)
+9.6.4 (2)
+9.2.2 (7)
+9.4.1 (2)
+9.7 (1)
+9.2.2 (8)
+9.4.1 (3)
+9.7 (3)
+9.1 General
+(103)Minimum areas of reinforcement are given in order to prevent a brittle failure, wide cracks and also to
+resist forces arising from restrained actions.
+NOTEAdditional rules concerning the minimum thickness of structural elements and the minimum reinforcement for
+all surfaces of members in bridges, with minimum bar diameter and maximum bar spacing for use in a Country may be
+found in its National Annex. No additional rules are recommended in this standard.
+9.2 Beams
+9.2.2Shear reinforcement
+(101)The shear reinforcement should form an angle α of between 45° and 90° to the longitudinal axis of
+the structural element.
+NOTEDetails of the form of shear reinforcement permitted for use in a Country may be found in its National Annex.
+The recommended forms are:
+⎯links enclosing the longitudinal tension reinforcement and the compression zone (see Figure 9.5 of EN 1992-1-1);
+⎯bent-up bars;
+⎯or a combination of the two.
+43
+
+===== PDF p48 (printed p44) =====
+EN 1992-2:2005 (E)
+(2) of EN 1992-1-1 does not apply.
+9.5Columns
+9.5.3Transverse reinforcement
+(101)The diameter of the transverse reinforcement (links, loops or helical spiral reinforcement) should not
+be less than _{min}φ or one quarter of the maximum diameter of the longitudinal bars, whichever is the greater.
+The diameter of the wires of welded mesh fabric for transverse reinforcement should not be less than
+φ_{min,mesh}.
+NOTEThe minimum diameter of transverse reinforcement for use in a Country may be found in its National Annex.
+The recommended values are _{min}φ = 6 mm and _{min,mesh}φ = 5 mm.
+9.7Deep beams
+(102)The distance between two adjacent bars of the mesh should not exceed s_{mesh}.
+NOTEThe maximum spacing of adjacent bars for use in a Country may be found in its National Annex. The
+recommended value of s_{mesh} is the lesser of the web thickness or 300 mm.
+9.8Foundations
+9.8.1Pile caps
+(103)The main tensile reinforcement to resist the action effects should be concentrated in the stress zones
+between the tops of the piles. A minimum bar diameter d_{min} should be provided. If the area of this
+reinforcement is at least equal to the minimum reinforcement, evenly distributed bars along the bottom surface
+of the member may be omitted.
+NOTEThe value of d_{min} for use in a Country may be found in its National Annex. The recommended value is 12 mm.
+9.10Tying systems
+This clause does not apply.
+44
+
+===== PDF p49 (printed p45) =====
+EN 1992-2:2005 (E)
+SECTION 10 Additional rules for precast concrete elements and structures
+The following clauses of EN 1992-1-1 apply.
+10.1.1
+10.9.2 (1)
+10.9.4.2 (1)P
+10.9.5.1 (5)P
+10.2 (1)P
+10.9.2 (2)
+10.9.4.2 (2)P
+10.9.5.2 (1)
+10.2 (2)
+10.9.3 (1)P
+10.9.4.2 (3)
+10.9.5.2 (2)
+10.2 (3)
+10.9.3 (2)P
+10.9.4.3 (1)
+10.9.5.2 (3)
+10.3.1.1 (1)
+10.9.3 (3)P
+10.9.4.3 (2)
+10.9.5.3 (1)P
+10.3.1.1 (2)
+10.9.3 (4)
+10.9.4.3 (3)
+10.9.5.3 (2)P
+10.3.1.1 (3)
+10.9.3 (5)
+10.9.4.3 (4)
+10.9.5.3 (3)P
+10.3.1.2 (1)
+10.9.3 (6)
+10.9.4.3 (5)
+10.9.6.1 (1)P
+10.3.1.2 (2)
+10.9.3 (7)
+10.9.4.3 (6)
+10.9.6.2 (1)
+10.3.1.2 (3)
+10.9.3 (8)
+10.9.4.4 (1)
+10.9.6.2 (2)
+10.3.2.2 (1)P
+10.9.3 (9)
+10.9.4.5 (1)P
+10.9.6.2 (3)
+10.3.2.2 (2)
+10.9.3 (10)
+10.9.4.5 (2)
+10.9.6.3 (1)
+10.5.1 (1)P
+10.9.3 (11)
+10.9.4.6 (1)
+10.9.6.3 (2)
+10.5.1 (2)
+10.9.3 (12)
+10.9.4.7 (1)
+10.9.6.3 (3)
+10.5.1 (3)
+10.9.4.1 (1)P
+10.9.5.1 (1)P
+10.5.2 (1)
+10.9.4.1 (2)P
+10.9.5.1 (2)P
+10.9.1 (1)
+10.9.4.1 (3)P
+10.9.5.1 (3)
+10.9.1 (2)
+10.9.4.1 (4)P
+10.9.5.1 (4)P
+10.1 General
+(101)PThe rules in this section apply to structures made partly or entirely of precast concrete elements, and
+are supplementary to the rules in other sections. Additional matters related to detailing, production and
+assembly are covered by specific product standards.
+10.9Particular rules for design and detailing
+10.9.7Tying systems
+This clause does not apply.
+45
+
+===== PDF p50 (printed p46) =====
+EN 1992-2:2005 (E)
+SECTION 11 Lightweight aggregate concrete structures
+The following clauses of EN 1992-1-1 apply.
+11.1 (1)P
+11.3.2 (1)
+11.3.7 (1)
+11.6.4.2 (1)
+11.1.1 (1)P
+11.3.2 (2)
+11.4.1 (1)
+11.6.4.2 (2)
+11.1.1 (2)P
+11.3.3 (1)
+11.4.2 (1)P
+11.6.5 (1)
+11.1.1 (3)
+11.3.3 (2)
+11.5.1
+11.6.6 (1)
+11.1.1 (4)P
+11.3.3 (3)
+11.6.1 (1)
+11.7 (1)P
+11.1.2 (1)P
+11.3.4 (1)
+11.6.1 (2)
+11.8.1 (1)
+11.2 (1)P
+11.3.5 (1)P
+11.6.2 (1)
+11.8.2 (1)
+11.10 (1)P
+11.3.1 (1)P
+11.3.5 (2)P
+11.6.3.1 (1)
+11.3.1 (2)
+11.3.6 (1)
+11.6.4.1 (1)
+11.3.1 (3)
+11.3.6 (2)
+11.6.4.1 (2)
+11.9Detailing of members and particular rules
+(101)The diameter of bars embedded in LWAC should not normally exceed 32 mm. For LWAC bundles of
+bars should not consist of more than two bars and the equivalent diameter should not exceed 45 mm.
+NOTEThe use of bundled bars may be restricted by the National Annex.
+SECTION 12 Plain and lightly reinforced concrete structures
+All the clauses of EN 1992-1-1 apply.
+46
+
+===== PDF p51 (printed p47) =====
+EN 1992-2:2005 (E)
+SECTION 113 Design for the execution stages
+113.1General
+(101)For bridges built in stages, the design should take account of the construction procedure in the
+following circumstances:
+a) Where forces, other than those produced on the completed structure, occur in any structural section
+during the phases of construction (e.g. deck erection by incremental launching, piers of bridges built by
+balanced cantilever).
+b) Where redistribution of forces due to rheological effects is originated by changes to the structural
+arrangement during the construction process (e.g. continuous bridges built span by span on falsework or
+by cantilever).
+c) Where redistribution of stresses due to rheological effects is originated by changes to structural sections
+during the construction process (e.g. decks consisting of precast beams and an insitu slab).
+d) Where the erection or casting sequence may have an influence on: the stability of the structure during
+construction, the forces in the completed structure, or the geometry of the completed structure.
+(102)For structures in which any of the circumstances described in paragraphs (101) a) to d) apply, the
+serviceability limit states and ultimate limit states should be verified at construction stages.
+(103)For structures in which the circumstances described in paragraphs (101) b) or c) apply, long term
+values of forces or stresses should determined from an analysis of redistribution effects. Step by step or
+approximate methods may be used in these calculations.
+(104)For structures in which the circumstances described in paragraph (101) d) apply, erection and
+casting sequences/procedures should be indicated on drawings or detailed in a construction procedure
+document.
+113.2Actions during execution
+(101)The actions to be taken into account during execution are given in EN 1991-1-6 and annexes.
+(102)For the ultimate limit state verification of structural equilibrium for segmental bridges built by
+balanced cantilever, unbalanced wind pressure should be considered. An uplift or horizontal pressure of at
+least x N/m^{2}acting on one of the cantilevers should be considered.
+NOTEThe x value to be used in a Country may be found in its National Annex. The recommended value of x is
+200 N/m^{2}.
+(103)For verification of ultimate limit states in bridges built by in-situ balanced cantilever, an accidental
+action arising from a fall of formwork should be considered. The action should include for dynamic effects. The
+fall may occur in any construction stage. (traveller movement, casting, etc.)
+(104)For balanced cantilever construction with precast segments, an accidental fall of one segment should
+be taken into account.
+(105)For incrementally launched decks imposed deformations should be taken into account.
+113.3Verification criteria
+113.3.1Ultimate limit states
+(101)See EN 1992-2 section 6.
+47
+
+===== PDF p52 (printed p48) =====
+EN 1992-2:2005 (E)
+113.3.2Serviceability limit states
+(101)The verifications for the execution stage should be the same as those for the completed structure,
+with the following exceptions.
+(102)Serviceability criteria for the completed structure need not be applied to intermediate execution
+stages, provided that durability and final appearance of the completed structure are not affected (e.g.
+deformations).
+(103)Even for bridges or elements of bridges in which the limit-state of decompression is checked under
+the quasi-permanent or frequent combination of actions on the completed structure, tensile stresses less than
+k.f_{ctm}(t) under the quasi-permanent combination of actions during execution are permitted.
+NOTEThe value of k to be used in a Country may be found in its National Annex. The recommended value of k is
+1,0.
+(104)For bridges or elements of bridges in which the limit-state of cracking is checked under frequent
+combination on the completed structure, the limit state of cracking should be verified under the quasi-
+permanent combination of actions during execution.
+48
+
+===== PDF p53 (printed p49) =====
+EN 1992-2:2005 (E)
+ANNEX A
+(informative)
+Modification of partial factors for materials
+All the clauses of EN 1992-1-1 apply.
+ANNEX B
+(informative)
+Creep and shrinkage strain
+The following clauses of EN 1992-1-1 apply for ordinary concrete, except for particular thick sections (see
+below).
+B.1(1)
+B.1(2)
+B.1(3)
+B.2(1)
+Section B.103 specifically applies to high performance concrete, made with Class R cements, of strength
+greater than C50/60 with or without silica fume. In general, the methods given in Section B.103 are preferred
+to those given in EN 1992-1-1 for the concretes referred to above and for thick members, in which the kinetics
+of basic creep and drying creep are quite different. It should be noted that the guidance in this Annex has
+been verified by site trials and measurements. For background information reference can be made to the
+following:
+Le Roy, R., De Larrard, F., Pons, G. (1996) The AFREM code type model for creep and shrinkage of high
+performance concrete.
+Toutlemonde,  F., De Larrard,  F., Brazillier, D. (2002) Structural application of HPC: a survey of recent
+research in France.
+Le Roy, R., Cussac, J. M., Martin, O. (1999) Structures sensitive to creep :from laboratory experimentation to
+structural design - The case of the Avignon high-speed rail viaduct.
+B.100General
+(101)This Annex may be used for calculating creep and shrinkage, including development with time.
+However, typical experimental values can exhibit a scatter of ± 30 % around the values of creep and
+shrinkage predicted in accordance with this Annex. Where greater accuracy is required due to the structural
+sensitivity to creep and/or shrinkage, an experimental assessment of these effects and of the development of
+delayed strains with time should be undertaken. Section B.104 includes guidelines for the experimental
+determination of creep and shrinkage coefficients.
+49
+
+===== PDF p54 (printed p50) =====
+EN 1992-2:2005 (E)
+(102)For High Strength Concrete (f_{ck} > 50MPa) an alternative approach to the evaluation of creep and
+shrinkage is given in Section B.103. The alternative approach takes account of the effect of adding silica fume
+and significantly improves the precision of the prediction.
+(103)Furthermore, the expressions for creep in Sections B.1 and B.103 are valid when the the mean value
+of the concrete cylinder strength at the time of loading f_{cm}(t_{0}) is greater that 0,6f_{cm} (f_{cm}(t_{0}) > 0,6 f_{cm}).
+When concrete is to be loaded at earlier ages, with significant strength development at the beginning of the
+loading period, specific determination of the creep coefficient should be undertaken. This should be based on
+an experimental approach and the determination of a mathematical expression for creep should be based on
+the guidelines included in Section B.104.
+(104)Creep and shrinkage formulae and experimental determinations are based on data collected over
+limited time periods. Extrapolating such results for very long-term evaluations (e.g. one hundred years) results
+in the introduction of additional errors associated with the mathematical expressions used for the
+extrapolation. When safety would be increased by overestimation of delayed strains, and when it is relevant in
+the project, the creep and shrinkage predicted on the basis of the formulae or experimental determinations
+should be multiplied by a safety factor, as indicated in Section B.105.
+B.103High Strength Concrete
+(101)In the case of high strength concrete (HSC), namely for concrete strength classes greater than or
+equal to C55/67, the model described in this clause should be used to obtain better consistency with
+experimental data when the information required to utilise the model is available. For HSC without silica fume,
+creep is generally greater than predicted in the average expressions of Section B.1. Formulae proposed in this
+section should not be used without verification when the aggregate fraction is lower than 67 %, which may be
+more frequently the case for self-consolidating concrete.
+(102)The model makes a distinction between strains occurring in sealed concrete and additional
+deformation due to drying. Two expressions for shrinkage and two for creep, are given in this clause. The
+time-dependant strain components are:
+⎯ autogeneous shrinkage,
+⎯ drying shrinkage,
+⎯ basic creep,
+⎯ drying creep.
+This distinguishes phenomena which are governed by different physical mechanisms. The autogeneous
+shrinkage is related to the hydration process whereas the drying shrinkage, due to humidity exchanges, is
+associated with the structure’s environment.
+(103)Specific formulae are given for silica-fume concrete (SFC). For the purpose of this clause, SFC is
+considered as concrete containing an amount of silica fume of at least 5 % of the cementitious content by
+weight.
+B.103.1Autogeneous shrinkage
+(101)The hydration rate governs the kinetics of autogeneous shrinkage. Therefore the hardening rate
+controls the progress of the phenomenon. The ratio f_{cm}(t)/f_{ck}, known as the maturity of young concrete, is
+taken as the main variable before 28 days. Shrinkage appears to be negligible for maturity less than 0,1. For
+ages beyond 28 days, the variable governing the evolution of autogeneous shrinkage is time.
+The model for evaluation of autogeneous shrinkage is as follows:
+50
+
+===== PDF p55 (printed p51) =====
+EN 1992-2:2005 (E)
+⎯ for t < 28 days,
+( )
+ft
+<^{cm}ε (t) = 0(B.113)
+if _{ck}0,1
+f^{ca}
+()
+
+()
+ft
+ft
+
+≥^{cm}ε (t) = (f – 20)2202 10^{−}^{6}
+(B.114)^{cm}
+,_{ck}−,
+if _{ck}0,1
+ _ca_ck
+
+f
+f
+
+where _{ca}ε is the autogeneous shrinkage occurring between setting and time t. In cases where this strength
+f_{cm}(t) is not known, it can be evaluated in accordance with 3.1.2(6) of EN 1992-1-1.
+⎯ for t≥ 28 days,
+ε_{ca} (t) = (f_{ck} – 20) [2,8 – 1,1 exp (–t /96)] 10^{–6}(B.115)
+Therefore, according to this model, 97 % of total autogeneous shrinkage has occurred after 3 months.
+B.103.2Drying shrinkage
+The formulae in 103.2 apply to RH values of up to 80 %.
+(101)The expression for drying shrinkage is as follows:
+[] ()
+6
+−+−−^{−}
+()72exp(,0046)7510
+KffRHtt
+cks
+ck
+ε
+=(B.116)
+()
+t
+cd
+2
+−+
+()
+ttβh
+cd0
+s
+with:K(f_{ck}) = 18if f_{ck}≤ 55 MPa
+K(f_{ck}) = 30 – 0,21 f_{ck}if f_{ck} > 55 MPa.
+,0007forsilica−fumeconcrete
+β= 
+,0^{cd}021fornonsilica−fumeconcrete
+B.103.3Creep
+The formulae in 103.3 apply to RH values of up to 80%.
+(101)The delayed stress dependent strain, _{cc}ε(t,t_{0}), i.e. the sum of basic and drying creep, can be
+calculated by the following expression:
+()
+σt
+()_{c}[_{b}(_{0})_{d}(_{0})]
+εt,t=^{0}ϕt,t+ϕt,t(B.117)
+E^{cc}^{0}
+B.103.4Basic creep
+(101)The final basic creep coefficient of silica fume concrete has been found to depend on the strength at
+loading f_{cm}(t_{0}). Furthermore, the younger the concrete at loading, the faster the deformation. However this
+tendency has not been observed for non silica-fume concrete. For this material, the creep coefficient is
+assumed to remain constant at a mean value of 1,4. The kinetics term is therefore a function of the maturity,
+expressed by the quantity f_{cm}(t)/f_{ck}. The equation is:
+−
+tt
+()
+0
+=
+ϕ,ϕ
+tt(B.118)
+[]
+b0b0
+−+β
+tt
+0bc
+51
+
+===== PDF p56 (printed p52) =====
+EN 1992-2:2005 (E)
+with:
+
+6,3
+ 
+−
+forsilicafumeconcrete
+()
+ 
+ft^{0}^{,}^{37}
+=
+ϕ_{b}_{0}^{cm}^{0}(B.119)
+ 
+ 
+ 
+−
+4,1fornonsilicafumeconcrete
+
+and
+
+()
+
+
+ft
+0
+ 
+cm
+ 
+−
+03728forsilicafumeconcrete
+,exp,
+
+ 
+ 
+f
+
+
+ck
+ 
+=
+β(B.120)
+bc
+ 
+()
+
+
+ft
+ 
+0
+cm
+ 
+−
+0431fornonsilicafumeconcrete
+,exp,
+
+ 
+ 
+f
+
+
+
+ck
+B.103.5Drying creep
+The formulae in 103.5 apply to RH values of up to 80%.
+(101)The drying creep, which is very low for silica fume concrete, is evaluated with reference to the drying
+shrinkage occurring during the same period. The drying creep coefficient may be expressed by the following
+simplified equation:
+ϕ_{d}(t, t_{0}) = _{d}ϕ_{0} [_{cd}ε(t) – _{cd}ε(t_{0})](B.121)
+with:
+
+1000
+forsilica-fumeconcrete
+ 
+=
+ϕ
+ 
+d0
+ 
+3200
+fornonsilica-fumeconcrete
+
+B.104Experimental identification procedure
+(101)In order to evaluate delayed strains with greater precision, it may be necessary to identify the
+parameters included in the models describing creep and shrinkage from experimental measurements. The
+following procedure, based on the experimental determination of coefficients altering the formulae of
+Section B.103, may be used.
+(102)Experimental data may be obtained from appropriate shrinkage and creep tests both in autogeneous
+and drying conditions. The measurements should be obtained under controlled conditions and recorded for at
+least 6 months.
+B.104.1Autogeneous shrinkage
+(101)The autogeneous shrinkage model has to be separated in to two parts.
+⎯ for t < 28 days,
+
+
+()
+()
+ft
+( )^{f}^{cm}_{f}^{t}_≥()^{6}
+ ^{cm}^{−}
+
+εt=βf−−(B.122)
+202,22,010
+if _{ck}0,1
+ _ca_ca_1_ck
+
+f
+
+
+ck
+52
+
+===== PDF p57 (printed p53) =====
+EN 1992-2:2005 (E)
+The parameter _{ca}β_{1} has to be chosen in order to minimise the sum of the squares of the differences between
+the model estimation and the experimental results from the beginning of the measurement to 28 days.
+⎯ for t≥ 28 days,
+ε_{ca} (t) = _{ca}β_{1} (f_{ck} – 20)[_{ca}β_{2} – _{ca}β_{3}exp(–t/_{ca}β_{4})] 10^{–6}(B.123)
+The other parameters _{ca}β_{2}, _{ca}β_{3}, _{ca}β_{4} are then chosen using the same method.
+B.104.2Drying shrinkage
+The formulae in 104.2 apply to RH values of up to 80%.
+(101)The expression for drying shrinkage is as follows,
+[]()
+6
+K−+−−^{−}
+()72exp(,0046)7510
+ffRHtt
+ckcks
+εtβ
+=(B.124)
+()
+cdcd1
+2
+−+β
+()
+tth
+scd20
+The parameters _{cd}β_{1}, _{cd}β_{2} have to be chosen in order to minimise the sum of the squares of the differences
+between the model estimation and the experimental results.
+B.104.3Basic creep
+(101)Two parameters have to be identified, a global one _{cd}β_{1} which is applied to the entire expression for
+basic creep,
+−
+tt
+(())
+0
+=
+ϕ,,,βϕ
+ttfft(B.125)
+b0ckcm0cd1b0
+[]
+−+β
+tt
+0bc
+and _{bc}β_{2} which is included in _{bc}β:
+
+()
+
+
+ft
+ 
+0
+cm
+ 
+−
+β
+28forsilicafumeconcrete
+exp,
+
+ 
+2
+bc
+ 
+f
+
+
+ck
+ 
+=
+β(B.126)
+bc
+ 
+()
+
+
+ft
+ 
+0
+cm
+ 
+−
+β
+31fornonsilicafumeconcrete
+exp,
+
+ 
+ 
+2
+bc
+f
+
+
+
+ck
+These two parameters have to be determined by minimising the sum of the square of the difference between
+experimental results and model estimation.
+B.104.4Drying creep
+The formulae in 104.4 apply to RH values of up to 80%.
+(101)Only the global parameter _{d}ϕ_{0} has to be identified.
+ϕ_{d} (t) = _{d}ϕ_{0}[_{cd}ε(t) – _{cd}ε(t_{0})](B.127)
+This parameter has to be determined by minimising the sum of the squares of the differences between
+experimental results and model estimation.
+53
+
+===== PDF p58 (printed p54) =====
+EN 1992-2:2005 (E)
+B.105Long term delayed strain estimation
+(101)Creep and shrinkage formulae and experimental determinations are based on data collected over
+limited periods of time. Extrapolating such results for very long-term evaluations (e.g. one hundred years)
+results in the introduction of additional errors associated with the mathematical expressions used for the
+extrapolation.
+(102)The formulae given in Sections B.1, B.2 and B.103 of this Annex provide a satisfactory average
+estimation of delayed strains extrapolated to the long-term. However, when safety would be increased by
+overestimation of delayed strains, and when it is relevant in the project, the creep and shrinkage predicted on
+the basis of the formulae or experimental determinations should be multiplied by a safety factor.
+(103)In order to take into account uncertainty regarding the real long term delayed strains in concrete (ie.
+uncertainty related to the validity of extrapolating mathematical formulae fitting creep and shrinkage
+measurements on a relatively short period), the following safety factor γ_{lt} can be included. Values for γ_{lt} are
+given in Table B.101
+Table B.101 — Safety factor for long-term extrapolation of delayed strains, when relevant
+t (age of concrete for estimating the
+γ
+delayed strains)^{lt}
+t < 1 year1
+t = 5 years1,07
+t = 10 years1,1
+t = 50 years1,17
+t = 100 years1,20
+t = 300 years1,25
+which corresponds to the following mathematical expression:
+
+≤=
+γ
+1year1
+t
+lt
+ 
+
+t
+(B.128)
+
+=
+≥=+
+γ
+1year101with1year
+t,logt
+
+
+ 
+ltref
+t
+
+
+ref
+For concrete aged less than one year the B1, B2 and B103 expressions can be used directly, since they
+correspond to the duration of the experiments used for formulae calibration.
+For concrete aged 1 year or more, and thus especially for long-term evaluations of deformations, the values
+given in by Expressions (B.1) and (B.11) of EN 1991-1-1 and by Expressions (B.16) and (B.118) of EN 1991-
+2(amplitude of delayed strains at time t) have to be multiplied by _{lt}γ.
+54
+
+===== PDF p59 (printed p55) =====
+EN 1992-2:2005 (E)
+ANNEX C
+(normative)
+Properties of reinforcement suitable for use with this Eurocode
+All the clauses of EN 1992-1-1 apply.
+ANNEX D
+(informative)
+Detailed calculation method for prestressing steel relaxation losses
+All the clauses of EN 1992-1-1 apply.
+Annex E
+(informative)
+Indicative strength classes for durability
+All the clauses of EN 1992-1-1 apply.
+55
+
+===== PDF p60 (printed p56) =====
+EN 1992-2:2005 (E)
+Annex F
+(Informative)
+Tension reinforcement expressions for in-plane stress conditions
+NOTEThe sign convention used in this Annex follows that in EN 1992-1-1 and is different to that used in Section 6.9,
+Annex LL and Annex MM of this standard.
+The following clauses of EN 1992-1-1 apply.
+F.1 (1)
+F.1 (2)
+F.1 (3)
+F.1 (5)
+F.1General
+(104)In locations where _{Edy}σ is tensile or _{Edx}σ⋅_{Edy}σ≤^{2}τ_{Edxy}, reinforcement is required.
+The optimum reinforcement, corresponding to θ = 45°, is indicated by superscript ′, and related concrete
+stress are determined by:
+For _{Edx}σ≤|_{Edxy}τ|
+f _{tdx}′ = |_{Edxy}τ| – _{Edx}σ(F.2)
+f _{tdy}′ = |_{Edxy}τ| – _{Edy}σ(F.3)
+σ_{cd} = 2|_{Edxy}τ|(F.4)
+For _{Edx}σ >|_{Edxy}τ|
+f _{tdx}′ = 0(F.5)
+τ^{2}
+Edxy
+f′=−(F.6)
+σ
+tdy
+Edy
+σ
+Edx
+
+
+2
+
+
+τ
+ 
+
+Edxy
+ 
+
+=+
+σσ(F.7)
+1
+ 
+
+ 
+
+cdEdx
+σ
+
+
+Edx
+
+
+The concrete stress, _{cd}σ, should be checked with a realistic model of cracked sections (see Section 6.109
+‘Membrane elements’ in EN 1992-2).
+NOTEThe minimum reinforcement is obtained if the directions of reinforcement are identical to the directions of the
+principal stresses.
+56

@@ -1,0 +1,868 @@
+{
+ "source": "D:\\VScode_mac\\FAMIDAS\\_poc_work\\20260901.bdn",
+ "inner_ole": "20260901.bdn",
+ "ole_entries": 65,
+ "p1manager_bytes": 1643142,
+ "class_tag_count": 48,
+ "classes": [
+  "CP1_RoadLine",
+  "CP1_StructLine",
+  "CP1_Observer",
+  "CP1_BridgeFu",
+  "CP1_PierLine",
+  "CP1_YXXL",
+  "CTHCSArc2",
+  "CTHCSLine2",
+  "CTHCSBSpline2",
+  "CP1_ThinWalledAbut",
+  "CP1_PilesAbut",
+  "CP1_MatSumTab",
+  "CPU_MatSumTab",
+  "CAffiliateStructP1",
+  "CAffiliateStructPU",
+  "CP1_BridgePosGraph",
+  "CPU_BridgePosGraph",
+  "CP1_PileCoordTab",
+  "CPU_PileCoordTab",
+  "CP1_BeamLayout",
+  "CPU_BeamLayout",
+  "CP1_GWAWGraph",
+  "CPU_GWAWGraph",
+  "CGeneralSteelRefDataObject",
+  "CP1_Thickness",
+  "CPU_Thickness",
+  "CP1_PileCapacity",
+  "CPU_PileCapacity",
+  "CP1_GLTab",
+  "CPU_GLTab",
+  "CP1_Price",
+  "CPU_Price",
+  "CStrP0_PadData",
+  "CMaterialStatisSet",
+  "CSchemeInfo",
+  "CBridgeTableItem",
+  "CZFLTableItem",
+  "CJCBGBTableItem",
+  "CObserverItem",
+  "CBridgeTagItem",
+  "CSubCalcTableItem",
+  "CNormalStatisSet",
+  "CStrP0_RoadLine",
+  "CStrP0_RoadLineUI",
+  "CStrP0_BridgeTableData",
+  "CQiaoDefineData",
+  "CAdjustBlock",
+  "CPaperInfo"
+ ],
+ "object_count": 42,
+ "bridges": [
+  {
+   "bridge_name": "KOH NOREA-MEKONG QUAY BRIDGE",
+   "side_map": "左幅#左幅;右幅#右幅",
+   "side_pairs": [
+    [
+     "左幅",
+     "左幅"
+    ],
+    [
+     "右幅",
+     "右幅"
+    ]
+   ],
+   "head": [
+    "KOH NOREA-MEKONG QUAY BRIDGE",
+    "0710",
+    "左右幅",
+    "374.682",
+    "(42.7)",
+    "103,P",
+    "1#等高通用箱梁\\20260625柬埔寨\\预应力箱梁",
+    "0#桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础;1#桥台\\20260630柬埔寨43.5m\\10 半幅桩柱式台",
+    "设计指导书\\桥梁模板\\柬埔寨42.5m 桥梁模板",
+    "左幅#左幅;右幅#右幅"
+   ],
+   "upper": [
+    "1#等高通用箱梁\\20260625柬埔寨\\预应力箱梁"
+   ],
+   "lower": [
+    "0#桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础;1#桥台\\20260630柬埔寨43.5m\\10 半幅桩柱式台"
+   ],
+   "component_cfg": [
+    "1#等高通用箱梁\\20260625柬埔寨\\预应力箱梁",
+    "0#桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础;1#桥台\\20260630柬埔寨43.5m\\10 半幅桩柱式台"
+   ],
+   "off": 1404122,
+   "sides": [
+    {
+     "name": "左幅",
+     "oid": 20768,
+     "off": 290587,
+     "cls": "CP1_BridgeFu",
+     "cls_src": "类标记",
+     "components": [
+      {
+       "name": "等高通用箱梁1",
+       "oid": 20774,
+       "cls": "CP1_YXXL",
+       "cls_src": "类标记",
+       "type": "上部结构（预应力箱梁类）",
+       "part": "上部结构",
+       "kind": "等高通用箱梁",
+       "side": "左幅",
+       "side_hits": {
+        "左幅": 3
+       },
+       "design_method": "设计方法库\\上部结构\\等高通用箱梁\\20260625柬埔寨\\PC通用箱梁",
+       "size": 103887,
+       "off": 304407
+      },
+      {
+       "name": "薄壁桥台1",
+       "oid": 20775,
+       "cls": "CP1_ThinWalledAbut",
+       "cls_src": "类标记",
+       "type": "薄壁桥台",
+       "part": "桥台",
+       "kind": "薄壁桥台",
+       "side": "左幅",
+       "side_hits": {
+        "左幅": 1
+       },
+       "design_method": "设计方法库\\桥台\\薄壁桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础",
+       "size": 57869,
+       "off": 511545
+      },
+      {
+       "name": "桩柱式桥台2",
+       "oid": 20776,
+       "cls": "CP1_PilesAbut",
+       "cls_src": "类标记",
+       "type": "桩柱式桥台",
+       "part": "桥台",
+       "kind": "桩柱式桥台",
+       "side": "左幅",
+       "side_hits": {
+        "左幅": 1
+       },
+       "design_method": "设计方法库\\桥台\\桩柱式桥台\\半幅桩柱式台",
+       "size": 39716,
+       "off": 569439
+      }
+     ]
+    },
+    {
+     "name": "右幅",
+     "oid": 20771,
+     "off": 294427,
+     "cls": "CP1_BridgeFu",
+     "cls_src": "体指纹推断 pre2=1280（相似度 0.93，次优 0.13）",
+     "components": [
+      {
+       "name": "等高通用箱梁2",
+       "oid": 20777,
+       "cls": "CP1_YXXL",
+       "cls_src": "体指纹推断 pre2=1a80（相似度 0.86，次优 0.20）",
+       "type": "上部结构（预应力箱梁类）",
+       "part": "上部结构",
+       "kind": "等高通用箱梁",
+       "side": "右幅",
+       "side_hits": {
+        "右幅": 3
+       },
+       "design_method": "设计方法库\\上部结构\\等高通用箱梁\\20260625柬埔寨\\PC通用箱梁",
+       "size": 103201,
+       "off": 408319
+      },
+      {
+       "name": "薄壁桥台3",
+       "oid": 20778,
+       "cls": "CP1_ThinWalledAbut",
+       "cls_src": "体指纹推断 pre2=5381（相似度 1.00，次优 0.81）",
+       "type": "薄壁桥台",
+       "part": "桥台",
+       "kind": "薄壁桥台",
+       "side": "右幅",
+       "side_hits": {
+        "右幅": 1
+       },
+       "design_method": "设计方法库\\桥台\\薄壁桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础",
+       "size": 47628,
+       "off": 609180
+      },
+      {
+       "name": "桩柱式桥台4",
+       "oid": 20779,
+       "cls": "CP1_PilesAbut",
+       "cls_src": "体指纹推断 pre2=5581（相似度 1.00，次优 0.75）",
+       "type": "桩柱式桥台",
+       "part": "桥台",
+       "kind": "桩柱式桥台",
+       "side": "右幅",
+       "side_hits": {
+        "右幅": 1
+       },
+       "design_method": "设计方法库\\桥台\\桩柱式桥台\\半幅桩柱式台",
+       "size": 31805,
+       "off": 656833
+      }
+     ]
+    }
+   ],
+   "consistency": [
+    {
+     "side": "左幅",
+     "cfg_upper": 1,
+     "act_upper": 1,
+     "cfg_lower": 2,
+     "act_lower": 2,
+     "unclassified": 0,
+     "ok": true
+    },
+    {
+     "side": "右幅",
+     "cfg_upper": 1,
+     "act_upper": 1,
+     "cfg_lower": 2,
+     "act_lower": 2,
+     "unclassified": 0,
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "sides": [
+  {
+   "name": "左幅",
+   "oid": 20768,
+   "off": 290587,
+   "cls": "CP1_BridgeFu",
+   "cls_src": "类标记",
+   "components": [
+    {
+     "name": "等高通用箱梁1",
+     "oid": 20774,
+     "cls": "CP1_YXXL",
+     "cls_src": "类标记",
+     "type": "上部结构（预应力箱梁类）",
+     "part": "上部结构",
+     "kind": "等高通用箱梁",
+     "side": "左幅",
+     "side_hits": {
+      "左幅": 3
+     },
+     "design_method": "设计方法库\\上部结构\\等高通用箱梁\\20260625柬埔寨\\PC通用箱梁",
+     "size": 103887,
+     "off": 304407
+    },
+    {
+     "name": "薄壁桥台1",
+     "oid": 20775,
+     "cls": "CP1_ThinWalledAbut",
+     "cls_src": "类标记",
+     "type": "薄壁桥台",
+     "part": "桥台",
+     "kind": "薄壁桥台",
+     "side": "左幅",
+     "side_hits": {
+      "左幅": 1
+     },
+     "design_method": "设计方法库\\桥台\\薄壁桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础",
+     "size": 57869,
+     "off": 511545
+    },
+    {
+     "name": "桩柱式桥台2",
+     "oid": 20776,
+     "cls": "CP1_PilesAbut",
+     "cls_src": "类标记",
+     "type": "桩柱式桥台",
+     "part": "桥台",
+     "kind": "桩柱式桥台",
+     "side": "左幅",
+     "side_hits": {
+      "左幅": 1
+     },
+     "design_method": "设计方法库\\桥台\\桩柱式桥台\\半幅桩柱式台",
+     "size": 39716,
+     "off": 569439
+    }
+   ]
+  },
+  {
+   "name": "右幅",
+   "oid": 20771,
+   "off": 294427,
+   "cls": "CP1_BridgeFu",
+   "cls_src": "体指纹推断 pre2=1280（相似度 0.93，次优 0.13）",
+   "components": [
+    {
+     "name": "等高通用箱梁2",
+     "oid": 20777,
+     "cls": "CP1_YXXL",
+     "cls_src": "体指纹推断 pre2=1a80（相似度 0.86，次优 0.20）",
+     "type": "上部结构（预应力箱梁类）",
+     "part": "上部结构",
+     "kind": "等高通用箱梁",
+     "side": "右幅",
+     "side_hits": {
+      "右幅": 3
+     },
+     "design_method": "设计方法库\\上部结构\\等高通用箱梁\\20260625柬埔寨\\PC通用箱梁",
+     "size": 103201,
+     "off": 408319
+    },
+    {
+     "name": "薄壁桥台3",
+     "oid": 20778,
+     "cls": "CP1_ThinWalledAbut",
+     "cls_src": "体指纹推断 pre2=5381（相似度 1.00，次优 0.81）",
+     "type": "薄壁桥台",
+     "part": "桥台",
+     "kind": "薄壁桥台",
+     "side": "右幅",
+     "side_hits": {
+      "右幅": 1
+     },
+     "design_method": "设计方法库\\桥台\\薄壁桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础",
+     "size": 47628,
+     "off": 609180
+    },
+    {
+     "name": "桩柱式桥台4",
+     "oid": 20779,
+     "cls": "CP1_PilesAbut",
+     "cls_src": "体指纹推断 pre2=5581（相似度 1.00，次优 0.75）",
+     "type": "桩柱式桥台",
+     "part": "桥台",
+     "kind": "桩柱式桥台",
+     "side": "右幅",
+     "side_hits": {
+      "右幅": 1
+     },
+     "design_method": "设计方法库\\桥台\\桩柱式桥台\\半幅桩柱式台",
+     "size": 31805,
+     "off": 656833
+    }
+   ]
+  }
+ ],
+ "components": [
+  {
+   "name": "等高通用箱梁1",
+   "oid": 20774,
+   "cls": "CP1_YXXL",
+   "cls_src": "类标记",
+   "type": "上部结构（预应力箱梁类）",
+   "part": "上部结构",
+   "kind": "等高通用箱梁",
+   "side": "左幅",
+   "side_hits": {
+    "左幅": 3
+   },
+   "design_method": "设计方法库\\上部结构\\等高通用箱梁\\20260625柬埔寨\\PC通用箱梁",
+   "size": 103887,
+   "off": 304407
+  },
+  {
+   "name": "等高通用箱梁2",
+   "oid": 20777,
+   "cls": "CP1_YXXL",
+   "cls_src": "体指纹推断 pre2=1a80（相似度 0.86，次优 0.20）",
+   "type": "上部结构（预应力箱梁类）",
+   "part": "上部结构",
+   "kind": "等高通用箱梁",
+   "side": "右幅",
+   "side_hits": {
+    "右幅": 3
+   },
+   "design_method": "设计方法库\\上部结构\\等高通用箱梁\\20260625柬埔寨\\PC通用箱梁",
+   "size": 103201,
+   "off": 408319
+  },
+  {
+   "name": "薄壁桥台1",
+   "oid": 20775,
+   "cls": "CP1_ThinWalledAbut",
+   "cls_src": "类标记",
+   "type": "薄壁桥台",
+   "part": "桥台",
+   "kind": "薄壁桥台",
+   "side": "左幅",
+   "side_hits": {
+    "左幅": 1
+   },
+   "design_method": "设计方法库\\桥台\\薄壁桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础",
+   "size": 57869,
+   "off": 511545
+  },
+  {
+   "name": "桩柱式桥台2",
+   "oid": 20776,
+   "cls": "CP1_PilesAbut",
+   "cls_src": "类标记",
+   "type": "桩柱式桥台",
+   "part": "桥台",
+   "kind": "桩柱式桥台",
+   "side": "左幅",
+   "side_hits": {
+    "左幅": 1
+   },
+   "design_method": "设计方法库\\桥台\\桩柱式桥台\\半幅桩柱式台",
+   "size": 39716,
+   "off": 569439
+  },
+  {
+   "name": "薄壁桥台3",
+   "oid": 20778,
+   "cls": "CP1_ThinWalledAbut",
+   "cls_src": "体指纹推断 pre2=5381（相似度 1.00，次优 0.81）",
+   "type": "薄壁桥台",
+   "part": "桥台",
+   "kind": "薄壁桥台",
+   "side": "右幅",
+   "side_hits": {
+    "右幅": 1
+   },
+   "design_method": "设计方法库\\桥台\\薄壁桥台\\20260630柬埔寨43.5m\\06 半幅薄壁台-承台桩基础",
+   "size": 47628,
+   "off": 609180
+  },
+  {
+   "name": "桩柱式桥台4",
+   "oid": 20779,
+   "cls": "CP1_PilesAbut",
+   "cls_src": "体指纹推断 pre2=5581（相似度 1.00，次优 0.75）",
+   "type": "桩柱式桥台",
+   "part": "桥台",
+   "kind": "桩柱式桥台",
+   "side": "右幅",
+   "side_hits": {
+    "右幅": 1
+   },
+   "design_method": "设计方法库\\桥台\\桩柱式桥台\\半幅桩柱式台",
+   "size": 31805,
+   "off": 656833
+  }
+ ],
+ "subcalc_keys": [
+  "43.5m桥右幅",
+  "43.5m桥左幅"
+ ],
+ "others": [
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE",
+   "oid": 18469,
+   "cls": "CP1_RoadLine",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 34,
+   "size": 138794
+  },
+  {
+   "name": "0710",
+   "oid": 20642,
+   "cls": "CP1_RoadLine",
+   "cls_src": "体指纹推断 pre2=0180（相似度 0.67，次优 0.05）",
+   "side": null,
+   "side_hits": {},
+   "off": 138858,
+   "size": 141247
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-左幅外侧",
+   "oid": 20203,
+   "cls": "CP1_StructLine",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 280135,
+   "size": 1358
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-左幅内侧",
+   "oid": 20204,
+   "cls": "CP1_StructLine",
+   "cls_src": "体指纹推断 pre2=0480（相似度 0.26，次优 0.10）",
+   "side": null,
+   "side_hits": {},
+   "off": 281523,
+   "size": 926
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-右幅内侧",
+   "oid": 20205,
+   "cls": "CP1_StructLine",
+   "cls_src": "体指纹推断 pre2=0480（相似度 0.26，次优 0.10）",
+   "side": null,
+   "side_hits": {},
+   "off": 282479,
+   "size": 926
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-右幅外侧",
+   "oid": 20206,
+   "cls": "CP1_StructLine",
+   "cls_src": "体指纹推断 pre2=0480（相似度 0.26，次优 0.10）",
+   "side": null,
+   "side_hits": {},
+   "off": 283435,
+   "size": 1466
+  },
+  {
+   "name": "0710-左幅外侧",
+   "oid": 20645,
+   "cls": "CP1_StructLine",
+   "cls_src": "体指纹推断 pre2=0480（相似度 0.26，次优 0.10）",
+   "side": null,
+   "side_hits": {},
+   "off": 284931,
+   "size": 1286
+  },
+  {
+   "name": "0710-左幅内侧",
+   "oid": 20646,
+   "cls": "CP1_StructLine",
+   "cls_src": "体指纹推断 pre2=0480（相似度 0.26，次优 0.10）",
+   "side": null,
+   "side_hits": {},
+   "off": 286247,
+   "size": 854
+  },
+  {
+   "name": "0710-右幅内侧",
+   "oid": 20647,
+   "cls": "CP1_StructLine",
+   "cls_src": "体指纹推断 pre2=0480（相似度 0.26，次优 0.10）",
+   "side": null,
+   "side_hits": {},
+   "off": 287131,
+   "size": 854
+  },
+  {
+   "name": "0710-右幅外侧",
+   "oid": 20648,
+   "cls": "CP1_StructLine",
+   "cls_src": "体指纹推断 pre2=0480（相似度 0.26，次优 0.10）",
+   "side": null,
+   "side_hits": {},
+   "off": 288015,
+   "size": 1414
+  },
+  {
+   "name": "A",
+   "oid": 20780,
+   "cls": "CP1_Observer",
+   "cls_src": "类标记",
+   "side": "左幅",
+   "side_hits": {
+    "左幅": 1
+   },
+   "off": 289459,
+   "size": 247
+  },
+  {
+   "name": "B",
+   "oid": 20781,
+   "cls": "CP1_Observer",
+   "cls_src": "体指纹推断 pre2=0d80（相似度 0.56，次优 0.33）",
+   "side": "左幅",
+   "side_hits": {
+    "左幅": 1
+   },
+   "off": 289736,
+   "size": 247
+  },
+  {
+   "name": "A",
+   "oid": 20782,
+   "cls": "CP1_Observer",
+   "cls_src": "体指纹推断 pre2=0d80（相似度 0.56，次优 0.33）",
+   "side": "右幅",
+   "side_hits": {
+    "右幅": 1
+   },
+   "off": 290013,
+   "size": 247
+  },
+  {
+   "name": "B",
+   "oid": 20783,
+   "cls": "CP1_Observer",
+   "cls_src": "体指纹推断 pre2=0d80（相似度 0.56，次优 0.33）",
+   "side": "右幅",
+   "side_hits": {
+    "右幅": 1
+   },
+   "off": 290290,
+   "size": 267
+  },
+  {
+   "name": "0",
+   "oid": 20769,
+   "cls": "CP1_PierLine",
+   "cls_src": "类标记",
+   "side": "左幅",
+   "side_hits": {
+    "左幅": 1
+   },
+   "off": 298285,
+   "size": 1497
+  },
+  {
+   "name": "1",
+   "oid": 20770,
+   "cls": "CP1_PierLine",
+   "cls_src": "体指纹推断 pre2=1580（相似度 0.95，次优 0.15）",
+   "side": "左幅",
+   "side_hits": {
+    "左幅": 1
+   },
+   "off": 299812,
+   "size": 1497
+  },
+  {
+   "name": "0",
+   "oid": 20772,
+   "cls": "CP1_PierLine",
+   "cls_src": "体指纹推断 pre2=1580（相似度 0.95，次优 0.15）",
+   "side": "右幅",
+   "side_hits": {
+    "右幅": 1
+   },
+   "off": 301339,
+   "size": 1497
+  },
+  {
+   "name": "1",
+   "oid": 20773,
+   "cls": "CP1_PierLine",
+   "cls_src": "体指纹推断 pre2=1580（相似度 0.95，次优 0.15）",
+   "side": "右幅",
+   "side_hits": {
+    "右幅": 1
+   },
+   "off": 302866,
+   "size": 1511
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-工程图纸-材料数量表",
+   "oid": 20163,
+   "cls": "CP1_MatSumTab",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 688663,
+   "size": 1307
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-工程图纸-其他附属图",
+   "oid": 20164,
+   "cls": "CAffiliateStructP1",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 690000,
+   "size": 29129
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-工程图纸-桥位图",
+   "oid": 20165,
+   "cls": "CP1_BridgePosGraph",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 719159,
+   "size": 2626
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-工程图纸-桩位坐标表",
+   "oid": 20166,
+   "cls": "CP1_PileCoordTab",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 721815,
+   "size": 7010
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-工程图纸-梁板布置图",
+   "oid": 20167,
+   "cls": "CP1_BeamLayout",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 728855,
+   "size": 3415
+  },
+  {
+   "name": "KOH NOREA-MEKONG QUAY BRIDGE-工程图纸-桥型图",
+   "oid": 20168,
+   "cls": "CP1_GWAWGraph",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {
+    "左幅": 14,
+    "右幅": 6
+   },
+   "off": 732300,
+   "size": 583143
+  },
+  {
+   "name": "桥面铺装查询",
+   "oid": 937,
+   "cls": "CP1_Thickness",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 1315473,
+   "size": 677
+  },
+  {
+   "name": "单桩承载力查询",
+   "oid": 651,
+   "cls": "CP1_PileCapacity",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 1316180,
+   "size": 473
+  },
+  {
+   "name": null,
+   "oid": 18438,
+   "cls": "CP1_GLTab",
+   "cls_src": "体指纹推断 pre2=5981（相似度 0.39，次优 0.37）",
+   "side": null,
+   "side_hits": {},
+   "off": 1316683,
+   "size": 547
+  },
+  {
+   "name": null,
+   "oid": 17875,
+   "cls": "CP1_BridgePosGraph",
+   "cls_src": "体指纹推断 pre2=6181（相似度 0.86，次优 0.28）",
+   "side": null,
+   "side_hits": {},
+   "off": 1317260,
+   "size": 2394
+  },
+  {
+   "name": null,
+   "oid": 17876,
+   "cls": "CP1_PileCoordTab",
+   "cls_src": "体指纹推断 pre2=6d81（相似度 0.21，次优 0.21）",
+   "side": null,
+   "side_hits": {},
+   "off": 1319684,
+   "size": 41830
+  },
+  {
+   "name": null,
+   "oid": 17877,
+   "cls": "CP1_PileCoordTab",
+   "cls_src": "体指纹推断 pre2=6581（相似度 0.38，次优 0.31）",
+   "side": null,
+   "side_hits": {},
+   "off": 1361544,
+   "size": 6431
+  },
+  {
+   "name": null,
+   "oid": 17697,
+   "cls": "CP1_BeamLayout",
+   "cls_src": "体指纹推断 pre2=6981（相似度 0.58，次优 0.15）",
+   "side": null,
+   "side_hits": {},
+   "off": 1368005,
+   "size": 2966
+  },
+  {
+   "name": null,
+   "oid": 18449,
+   "cls": "CAffiliateStructP1",
+   "cls_src": "体指纹推断 pre2=5d81（相似度 0.35，次优 0.16）",
+   "side": null,
+   "side_hits": {},
+   "off": 1371001,
+   "size": 28487
+  },
+  {
+   "name": "构造参数表",
+   "oid": 689,
+   "cls": "CP1_GLTab",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {},
+   "off": 1399518,
+   "size": 533
+  },
+  {
+   "name": "造价估算表",
+   "oid": 44,
+   "cls": "CP1_Price",
+   "cls_src": "类标记",
+   "side": null,
+   "side_hits": {
+    "左幅": 27,
+    "右幅": 27
+   },
+   "off": 1400081,
+   "size": 243031
+  }
+ ],
+ "verify": {
+  "export_dir": "D:\\WorkDocuments\\ZJIC\\B.PROJECTS\\17.柬埔寨湄公河大桥\\20260828校审记录单与图纸改动\\20260901金银岛中桥\\20260901\\构件计算",
+  "json_files": [
+   {
+    "file": "右幅/2 静力计算/桩柱式桥台4-静力计算模型.json",
+    "side": "右幅",
+    "matched_component": "桩柱式桥台4",
+    "expected_side": "右幅"
+   },
+   {
+    "file": "右幅/2 静力计算/等高通用箱梁2.json",
+    "side": "右幅",
+    "matched_component": "等高通用箱梁2",
+    "expected_side": "右幅"
+   },
+   {
+    "file": "右幅/2 静力计算/薄壁桥台3-静力计算模型.json",
+    "side": "右幅",
+    "matched_component": "薄壁桥台3",
+    "expected_side": "右幅"
+   },
+   {
+    "file": "左幅/2 静力计算/桩柱式桥台2-静力计算模型.json",
+    "side": "左幅",
+    "matched_component": "桩柱式桥台2",
+    "expected_side": "左幅"
+   },
+   {
+    "file": "左幅/2 静力计算/等高通用箱梁1.json",
+    "side": "左幅",
+    "matched_component": "等高通用箱梁1",
+    "expected_side": "左幅"
+   },
+   {
+    "file": "左幅/2 静力计算/薄壁桥台1-静力计算模型.json",
+    "side": "左幅",
+    "matched_component": "薄壁桥台1",
+    "expected_side": "左幅"
+   }
+  ],
+  "matched": 6,
+  "total": 6,
+  "side_consistent": 6
+ },
+ "audit": {
+  "component_rule_checked": 42,
+  "component_rule_mismatch": [],
+  "components_total": 6,
+  "components_in_sides": 6,
+  "components_unattributed": [],
+  "duplicate_component_names": [],
+  "side_attribution_complete": true
+ }
+}

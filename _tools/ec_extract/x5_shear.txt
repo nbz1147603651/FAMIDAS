@@ -1,0 +1,176 @@
+### EN1992-1-1 L2390 :: ^6\.2\.1\s+General
+6.2.1 General verification procedure 
+(1)P  For the verification of the shear resistance the following symbols are defined: 
+V_Rd,c is the design shear resistance of the member without shear reinforcement. 
+V_Rd,s  is the design value of the shear force which can be sustained by the yielding shear 
+reinforcement. 
+V_Rd,max is the design value of the maximum shear force which can be sustained by the 
+member, limited by crushing of the compression struts. 
+In members with inclined chords the following additional values are defined (see Figure 6.2): 
+V_ccdis the design value of the shear component of the force in the compression area, in 
+the case of an inclined compression chord. 
+V_tdis the design value of the shear component of the force in the tensile reinforcement, 
+in the case of an inclined tensile chord. 
+V
+ccd
+V
+td
+Figure 6.2:  Shear component for members with inclined chords 
+84 
+
+===== PDF p89 (printed p85) =====
+EN 1992-1-1:2004 (E)  
+(2) The shear resistance of a member with shear reinforcement is equal to: 
+V_Rd = V_Rd,s + V_ccd + V_td               (6.1) 
+(3)   In regions of the member where V_Ed≤V_Rd,c no calculated shear reinforcement is necessary.  
+V_Ed is the design shear force in the section considered resulting from external loading and 
+prestressing (bonded or unbonded).  
+(4)  When, on the basis of the design shear calculation, no shear reinforcement is required, 
+minimum shear reinforcement should nevertheless be provided according to 9.2.2. The 
+minimum shear reinforcement may be omitted in members such as slabs (solid, ribbed or 
+hollow core slabs) where transverse redistribution of loads is possible. Minimum reinforcement 
+may also be omitted in members of minor importance (e.g. lintels with span ≤ 2 m) which do not 
+contribute significantly to the overall resistance and stability of the structure. 
+(5)  In regions where V_Ed > V_Rd,c according to Expression (6.2), sufficient shear reinforcement 
+should be provided in order that V_Ed ≤V_Rd (see Expression (6.8)).  
+(6)  The sum of the design shear force and the contributions of the flanges, V_Ed - V_ccd - V_td, 
+should not exceed the permitted maximum value V_Rd,max (see 6.2.3), anywhere in the member. 
+(7)  The longitudinal tension reinforcement should be able to resist the additional tensile force 
+caused  by shear (see 6.2.3 (7)). 
+(8)  For members subject to predominantly uniformly distributed loading the design shear force  
+need not to be checked at a distance less than d from the face of the support.   Any shear 
+reinforcement required should continue to the support.  In addition it should be verified that  the 
+shear at the support does not exceed V_Rd,max (see also 6.2.2 (6) and 6.2.3 (8). 
+(9)  Where a load is applied near the bottom of a section, sufficient vertical reinforcement to 
+carry the load to the top of the section should be provided in addition to any reinforcement 
+required to resist shear. 
+6.2.2  Members not requiring design shear reinforcement 
+(1)  The design value for the shear resistance V_Rd,c is given by: 
+V_Rd,c = [C_Rd,ck(100 _l ρf_ck)^{1/3} + k_1_cpσ] b_wd (6.2.a) 
+with a minimum of  
+V_Rd,c = (v_min + k_1_cpσ) b_wd  (6.2.b) 
+where:  
+f_ck isin MPa 
+200
+k= 1+≤0,2 with d in mm 
+d
+A
+≤^{sl}
+ρ_ l= ,002
+bd
+w
+A_slis the area of the tensile reinforcement, which extends ≥ (l_bd + d) beyond the 
+section considered (see Figure 6.3). 
+85 
+
+===== PDF p90 (printed p86) =====
+EN 1992-1-1:2004 (E)
+b_wis the smallest width of the cross-section in the tensile area [mm] 
+σ_cp = N_Ed/A_c  < 0,2 f_cd   [MPa] 
+N_Ed is theaxial force in the cross-section due to loading or prestressing [in N] (N_Ed>0 
+for compression). The influence of imposed deformations on N_E may be ignored. 
+A_Cis the area of concrete cross section [mm^{2}] 
+V_{Note:}_{recommended value for }_{v}_{min}_{ =0,035}_{  The values of }_Rd,c_{k}_{3/2 }_{⋅}_{f}_{ck}_{1/2 } is [N] _{C}_{Rd,c}_{C}_{, v}_{Rd,c}_{min}_{ is 0,18/}_{ and }_{k}_{γ}_{1}_{ for use in a Country may be found in its National Annex. The }_{c}_{, that for }_{v}_{min}_{ is given by Expression (6.3N) and that for }_{k}_{1}_{ is 0,15. }_{    (6.3N) }
+ll
+ A 
+A
+V
+bdbd
+V
+sl
+Ed
+Ed
+45^{o}45^{o}
+d
+d
+45^{o}
+V
+AA
+l
+ A  A 
+slslEd
+bd
+ A   -  section considered 
+Figure 6.3:  Definition of A_sl in Expression (6.2) 
+(2)  In prestressed single span members without shear reinforcement, the shear resistance of 
+the regions cracked in bending may be calculated using Expression (6.2a). In regions 
+uncracked in bending (where the flexural tensile stress is smaller than f_ctk,0,05/_cγ) the shear 
+resistance should be limited by the tensile strength of the concrete.  In these regions the shear 
+resistance is given by: 
+Ι⋅b
+()
+V=^{w}f^{2}+ασf               (6.4) 
+S^{Rd,c}^{ctd}^{l}^{cp}^{ctd}
+where 
+Ιis the second moment of area  
+b_wis the width of the cross-section at the centroidal axis, allowing for the presence of 
+ducts in accordance with Expressions (6.16) and (6.17)
+Sis the first moment of area above and about the centroidal axis 
+α_I= l_x/l_pt2 ≤ 1,0 for pretensioned tendons 
+= 1,0 for other types of prestressing 
+l_x is the distance of section considered from the starting point of the  transmission 
+length 
+ l_pt2 is the upper bound value of the transmission length of the prestressing element 
+according to Expression (8.18).  
+σ_cpis the concrete compressive stress at the centroidal axis due to axial loading 
+and/or  prestressing  (_cpσ = N_Ed /A_c in MPa, N_Ed > 0 in compression) 
+For cross-sections where the width varies over the height, the maximum principal stress may 
+occur on an axis other than the centroidal axis. In such a case the minimum value of the shear 
+resistance should be found by calculating V_Rd,c at various axes in the cross-section. 
+86 
+
+===== PDF p91 (printed p87) =====
+EN 1992-1-1:2004 (E)  
+(3)  The calculation of the shear resistance according to Expression (6.4) is not required for 
+cross-sections that are nearer to the support than the point which is the intersection of the 
+elastic centroidal axis and a line inclined from the inner edge of the support at an angle of 45^{o}.  
+(4)  For the general case of members subjected to a bending moment and an axial force, which 
+can be shown to be uncracked in flexure at the ULS, reference is made to 12.6.3. 
+(5)  For the design of the longitudinal reinforcement, in the region cracked in flexure, the M_Ed -
+line should be shifted over a distance a_l = d in the unfavourable direction (see 9.2.1.3 (2)). 
+(6)  For members with loads applied on the upper side within a distance 0,5d≤a_v≤ 2d from 
+the edge of a support (or centre of bearing where flexible bearings are used), the contribution 
+of this load to the shear force V_Ed may be multiplied by  β = a_v/2d. This reduction may be 
+applied for checking V_Rd,c in Expression (6.2.a). This is only valid provided that the 
+longitudinal reinforcement is fully anchored at the support. For a_v≤ 0,5d the value a_v = 0,5d
+should be used. 
+The shear force V_Ed, calculated without reduction by β, should however always satisfy the 
+condition 
+V_Ed≤ 0,5 b_wd ν f_cd    (6.5) 
+where _{Note:}_{from:  }_{ The value }ν_{ν}_{for use in a Country may be found in its National Annex. The recommended value follows } is a strength reduction factor for concrete cracked in shear 
+⎤
+⎡−f
+ν=6,01^{ck}
+(f in MPa)     (6.6N) 
+⎢⎣
+⎥⎦
+250^{ck}
+a^{v}
+d
+d
+a^{v}
+   (a)  Beam with direct support    (b)  Corbel 
+Figure 6.4:  Loads near supports 
+(7)  Beams with loads near to supports and corbels may alternatively be designed with strut and 
+tie models. For this alternative, reference is made to 6.5. 
+87 
+
+===== PDF p92 (printed p88) =====
+EN 1992-1-1:2004 (E)
+6.2.3 Members requiring design shear reinforcement 
+(1)  The design of members with shear reinforcement is based on a truss model (Figure 6.5). 
+Limiting values for the angle θ of the inclined struts in the web are given in 6.2.3 (2).  
+In Figure 6.5 the following notations are shown: 
+αis the angle between shear reinforcement and the beam axis perpendicular to the 
+shear force (measured positive as shown in Figure 6.5) 
+θis the angle between the concrete compression strut and the beam axis 
+perpendicular to the shear force 
+F_td is the design value of the tensile force in the longitudinal reinforcement 
+F_cd is the design value of the concrete compression force in the direction of the 
+longitudinal member axis. 
+b_w is the minimum width between tension and compression chords 
+zis the inner lever arm, for a member with constant depth, corresponding to the 
+bending moment in the element under consideration. In the shear analysis of 
+reinforced concrete without axial force, the approximate value z = 0,9d may normally 
+be used.  
+In elements with inclined prestressing tendons, longitudinal reinforcement at the tensile chord 
