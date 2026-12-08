@@ -5,6 +5,7 @@ import {api, hints, post, projectUrl, titles, type Bundle, type Catalog, type Co
 import {Overview, ImportPage, ModelPage, LoadPage, ReportPage, ConnectionPage} from './WorkbenchPages'
 import {HydroPage} from './hydro/HydroPages'
 import {BridgePage} from './components/BridgePage'
+import {ChecksPage} from './components/ChecksPage'
 import {Notice} from './components/ui'
 import {PageHead, Shell, type NavGroup} from './components/Shell'
 import './styles/tokens.css'
@@ -155,8 +156,7 @@ function App() {
             : page === 'model' ? <ModelPage key={data.project.id} {...base} task={task} busy={busy}
                                             connected={connection.connected} activate={activate}/>
             : page === 'loads' ? <LoadPage {...base} change={nextStandard} task={task} activate={activate}/>
-            : page === 'checks' ? <ModelPage key={data.project.id} {...base} task={task}
-                                            busy={busy} connected={connection.connected} activate={activate}/>
+            : page === 'checks' ? <ChecksPage {...base}/>
             : <ReportPage {...base} busy={busy} connected={connection.connected}
                 run={() => task(async () => { await post(projectUrl(id, standard, 'run')); setTick(n => n + 1) })}/>
           ) : <p className="muted" role="status">{error ? '请核对本机服务并重新加载。' : '正在读取项目…'}</p>}

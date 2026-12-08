@@ -1,21 +1,22 @@
-fix: 修正规范计算的单位与调用错误，并补齐规范覆盖测试
+feat(前端): 新增真正的验算结果页并接通公式推导
 
-审计发现的三个真实缺陷：
+此前「验算结果」页直接复用「模型检查」页，后端算出的
+rules.checks 从来没有显示过；ui.tsx 里的 Trace 组件因此从未被使用。
 
-- codes/eurocode/g2.py 扭转承载力把 MPa·m³ 换算成 kN·m 时用了 /1000，
-  按全库惯例（其余各处均为 *1000）应为 *1000，误差达 10^6 倍
-- g1.py 与 g2.py 的冲切验算调用 positive(value, label, 0.0)，
-  而 positive 只接受两个参数，调用必然抛 TypeError；
-  section_checks.punching_check 捕获后一律返回「待补资料」，
-  冲切验算因此从未真正算过。改用 finite(value, label, 0.0)
-- 两处 `* 0.0 +` 的死算式把已实现的限值公式乘成 0，
-  改为直接写出有效项并注明依据
+- 新增 components/ChecksPage.tsx：验算概览、按类别筛选的明细表、
+  逐项说明（需求/抗力/利用率/控制组合）与验算覆盖范围
+- main.tsx 的 checks 路由改指向新页面，不再重复模型检查页
+- 后端 verification._fibre_result 建立 Trace 并随检查结果返回，
+  前端逐项渲染公式、代入值、结果与条款出处
 
-同时：
+同时修复公式推导链条上三个此前从未被触发过的缺陷：
 
-- 补齐 assembly/core/ingest/solver 的 __init__.py
-- 删除被 bridge_loads 取代的 self_weight_case / uniform_beam_load，
-  以及其余在全仓库无任何引用的应用层辅助函数
-- 新增 tests/test_code_clauses.py 与 tests/test_kernel_surface.py，
-  覆盖欧标/美标/中国规范条款、公式登记表、单位换算、钢束层与冲切验算，
-  使规范库不再是无测试覆盖的悬空接口
+- core/formula.py 的 Formula.evaluate 按符号名查值，而所有调用方
+  传的是参数键（如 c_rd_c），导致 trace.add 必然抛 KeyError；
+  改为按 inputs 映射的参数键取值
+- core/formula.py 的 _format 把 30.0 打印成 "3"（对整数尾零做了
+  rstrip），计算书里的代入值会失真；改为只有小数部分才去尾零
+- codes/eurocode/g1.py 的无箍筋抗剪没有记录公式，g1.py 也缺少
+  core.formula 的导入；补齐后两代欧标都能给出推导
+
+新增 tests/test_formula_trace.py 覆盖上述三条。

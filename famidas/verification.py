@@ -323,6 +323,7 @@ def _needs_fibre(section, project):
 
 def _fibre_result(kind, label, element, station, section, material, project, samples):
     """Run one check on the general fibre kernel."""
+    from .core.formula import Trace
     from .section_checks import axial_bending_check, section_from_project, shear_check
     try:
         fibre_section = section_from_project(section, material,
@@ -330,11 +331,19 @@ def _fibre_result(kind, label, element, station, section, material, project, sam
     except (ValueError, TypeError, KeyError) as exc:
         return {"kind": kind, "item": label, "element_id": element.get("id"),
                 "station_m": station, "status": "待补资料", "detail": str(exc)}
+    # The trace records which formula produced the result, so that a reviewer
+    # can read the derivation instead of only the verdict.
+    trace = Trace(title=f"{label} · {kind}")
     if kind == "flexure":
-        return axial_bending_check(fibre_section, samples, label, element.get("id"), station)
-    worst = max(samples, key=lambda s: abs(s["v"])) if samples else None
-    return shear_check(fibre_section, worst, label, element.get("id"), station,
-                       code=project.get("eurocode_edition", "G2"))
+        point = axial_bending_check(fibre_section, samples, label, element.get("id"),
+                                    station, trace=trace)
+    else:
+        worst = max(samples, key=lambda s: abs(s["v"])) if samples else None
+        point = shear_check(fibre_section, worst, label, element.get("id"), station,
+                            code=project.get("eurocode_edition", "G2"), trace=trace)
+    if len(trace):
+        point["trace"] = trace.as_dict()
+    return point
 
 
 def check_model(project, model, combinations, results):

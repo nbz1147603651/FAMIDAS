@@ -143,7 +143,7 @@ def shear_check(section, sample, label, element_id, station_m, code=None,
                                                     sigma_cp_mpa, trace=trace)
         else:
             result = g1.shear_without_reinforcement(d, width, rho_l, section.fck_mpa,
-                                                    sigma_cp_mpa)
+                                                    sigma_cp_mpa, trace=trace)
     except (ValueError, TypeError, KeyError) as exc:
         point.update(status="待补资料", detail=str(exc))
         return point

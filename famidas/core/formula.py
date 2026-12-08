@@ -50,10 +50,16 @@ class Formula:
     also: tuple = ()
 
     def evaluate(self, values, output=None, unit=None):
-        missing = [name for name in self.inputs if name not in values]
+        """Substitute the values and return the recorded step.
+
+        `inputs` maps the symbolic name that appears in the expression to the
+        key the caller uses, so the values are looked up by that key and the
+        step records the symbol together with the number.
+        """
+        missing = [key for key in self.inputs.values() if key not in values]
         if missing:
             raise KeyError(f"公式 {self.key} 缺少输入：{'、'.join(missing)}")
-        substituted = {name: values[name] for name in self.inputs}
+        substituted = {symbol: values[key] for symbol, key in self.inputs.items()}
         return Step(self, substituted, output or self.output,
                     unit or self.unit, values.get("__result__"))
 
@@ -102,7 +108,12 @@ def _format(value):
             return "0"
         if abs(value) >= 1e5 or abs(value) < 1e-3:
             return f"{value:.4g}"
-        return f"{value:.6g}".rstrip("0").rstrip(".")
+        text = f"{value:.6g}"
+        # Only a fractional part may lose its trailing zeros: 30,0 must not
+        # be printed as 3.
+        if "." in text:
+            text = text.rstrip("0").rstrip(".")
+        return text
     return str(value)
 
 

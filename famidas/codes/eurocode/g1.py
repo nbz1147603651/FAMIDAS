@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import math
 
+from ...core.formula import Trace, get
 from ...core.provenance import Citation, Evidence
 from ...core.units import finite, positive
 
@@ -54,7 +55,7 @@ def stress_block(fck_mpa):
 
 
 def shear_without_reinforcement(d_m, bw_m, rho_l, fck_mpa, sigma_cp_mpa=0.0,
-                                gamma_c=1.5, k1=0.15):
+                                gamma_c=1.5, k1=0.15, trace=None):
     """EN 1992-1-1:2004 6.2.2, Expressions (6.2.a) and (6.2.b)."""
     d = positive(d_m, "有效高度 d")
     bw = positive(bw_m, "腹板宽度")
@@ -70,6 +71,13 @@ def shear_without_reinforcement(d_m, bw_m, rho_l, fck_mpa, sigma_cp_mpa=0.0,
     base = c_rd_c * k * (100.0 * rho * fck) ** (1.0 / 3.0)
     axial = finite(k1, "k1") * finite(sigma_cp_mpa, "sigma_cp")
     v_rd_c = max(base, v_min) + axial
+    if trace is not None:
+        trace.add(get("EN1992.vrd.c.g1"),
+                  {"c_rd_c": c_rd_c, "k": k, "rho_l": rho, "fck_mpa": fck,
+                   "v_min_mpa": v_min, "k1": k1, "sigma_cp_mpa": sigma_cp_mpa,
+                   "bw_m": bw, "d_m": d},
+                  result=v_rd_c,
+                  remark=f"d = {d*1000:.0f} mm，bw = {bw*1000:.0f} mm")
     return {
         "v_rd_c_mpa": v_rd_c,
         "v_rd_c_kN": v_rd_c * bw * d * 1000.0,
